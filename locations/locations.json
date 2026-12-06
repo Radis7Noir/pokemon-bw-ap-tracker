@@ -82,7 +82,7 @@
                             "@Player's House Access"
                         ],
                         "visibility_rules": [
-                            "show_items"
+                            "show_items,starting_town_nuvema"
                         ]
                     },
                     {
@@ -90,10 +90,10 @@
                         "chest_unopened_img": "images/locations/mom_townmap.png",
                         "chest_opened_img": "images/locations/cleared/mom_townmap_cleared.png",
                         "access_rules": [
-                            "@Nuvema Town Access"
+                            "@Nuvema Town Access, starting_town_nuvema"
                         ],
                         "visibility_rules": [
-                            "show_items"
+                            "show_items,starting_town_nuvema"
                         ]
                     },
                     {
@@ -140,7 +140,7 @@
                             "@Player's House Access,defeatghetsis"
                         ],
                         "visibility_rules": [
-                            "show_items"
+                            "show_items,starting_town_nuvema"
                         ]
                     }
                 ],
@@ -159,6 +159,28 @@
                     ""
                 ],
                 "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "chest_unopened_img": "images/locations/mom_xtransceiver.png",
+                        "chest_opened_img": "images/locations/cleared/mom_xtransceiver_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_accumula"
+                        ]
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "chest_unopened_img": "images/locations/mom_townmap.png",
+                        "chest_opened_img": "images/locations/cleared/mom_townmap_cleared.png",
+                        "access_rules": [
+                            "@Nuvema Town Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_accumula"
+                        ]
+                    },
                     {
                         "name": "PkMn Trainer N (Seensanity)",
                         "item_count": 6,
@@ -182,6 +204,17 @@
                         "visibility_rules": [
                             "show_items"
                         ]
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "chest_unopened_img": "images/locations/looker_superrod.png",
+                        "chest_opened_img": "images/locations/cleared/looker_superrod_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access,defeatghetsis"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_accumula"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -199,6 +232,28 @@
                     ""
                 ],
                 "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "chest_unopened_img": "images/locations/mom_xtransceiver.png",
+                        "chest_opened_img": "images/locations/cleared/mom_xtransceiver_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_striaton"
+                        ]
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "chest_unopened_img": "images/locations/mom_townmap.png",
+                        "chest_opened_img": "images/locations/cleared/mom_townmap_cleared.png",
+                        "access_rules": [
+                            "@Nuvema Town Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_striaton"
+                        ]
+                    },
                     {
                         "name": "South item",
                         "access_rules": [
@@ -388,6 +443,17 @@
                         ]
                     },
                     {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "chest_unopened_img": "images/locations/looker_superrod.png",
+                        "chest_opened_img": "images/locations/cleared/looker_superrod_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access,defeatghetsis"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_striaton"
+                        ]
+                    },
+                    {
                         "name": "Surf Encounters",
                         "item_count": 5,
                         "chest_unopened_img": "images/locations/surf.png",
@@ -455,6 +521,28 @@
                     ""
                 ],
                 "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "chest_unopened_img": "images/locations/mom_xtransceiver.png",
+                        "chest_opened_img": "images/locations/cleared/mom_xtransceiver_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_nacrene"
+                        ]
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "chest_unopened_img": "images/locations/mom_townmap.png",
+                        "chest_opened_img": "images/locations/cleared/mom_townmap_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_nacrene"
+                        ]
+                    },
                     {
                         "name": "Items from Cheren",
                         "item_count": 3,
@@ -661,6 +749,17 @@
                         ],
                         "visibility_rules": [
                             "dynamic_version,show_items"
+                        ]
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "chest_unopened_img": "images/locations/looker_superrod.png",
+                        "chest_opened_img": "images/locations/cleared/looker_superrod_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access,defeatghetsis"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_nacrene"
                         ]
                     },
                     {
@@ -890,6 +989,28 @@
                     ""
                 ],
                 "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "chest_unopened_img": "images/locations/mom_xtransceiver.png",
+                        "chest_opened_img": "images/locations/cleared/mom_xtransceiver_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_castelia"
+                        ]
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "chest_unopened_img": "images/locations/mom_townmap.png",
+                        "chest_opened_img": "images/locations/cleared/mom_townmap_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_castelia"
+                        ]
+                    },
                     {
                         "name": "Thumb Pier - Item from scientist at Thumb Pier",
                         "chest_unopened_img": "images/locations/scientist_firestone.png",
@@ -1226,6 +1347,17 @@
                         ],
                         "visibility_rules": [
                             "show_items"
+                        ]
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "chest_unopened_img": "images/locations/looker_superrod.png",
+                        "chest_opened_img": "images/locations/cleared/looker_superrod_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access,defeatghetsis"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_castelia"
                         ]
                     }
                 ],
@@ -1598,6 +1730,28 @@
                 ],
                 "sections": [
                     {
+                        "name": "Item from Mom after first fight",
+                        "chest_unopened_img": "images/locations/mom_xtransceiver.png",
+                        "chest_opened_img": "images/locations/cleared/mom_xtransceiver_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_nimbasa"
+                        ]
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "chest_unopened_img": "images/locations/mom_townmap.png",
+                        "chest_opened_img": "images/locations/cleared/mom_townmap_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_nimbasa"
+                        ]
+                    },
+                    {
                         "name": "Team Plasma Grunt (Seensanity)",
                         "item_count": 6,
                         "chest_unopened_img": "images/locations/trainer_teams/plasmagruntm.png",
@@ -1848,6 +2002,17 @@
                         "visibility_rules": [
                             "show_items"
                         ]
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "chest_unopened_img": "images/locations/looker_superrod.png",
+                        "chest_opened_img": "images/locations/cleared/looker_superrod_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access,defeatghetsis"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_nimbasa"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -1902,6 +2067,28 @@
                     ""
                 ],
                 "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "chest_unopened_img": "images/locations/mom_xtransceiver.png",
+                        "chest_opened_img": "images/locations/cleared/mom_xtransceiver_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_driftveil"
+                        ]
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "chest_unopened_img": "images/locations/mom_townmap.png",
+                        "chest_opened_img": "images/locations/cleared/mom_townmap_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_driftveil"
+                        ]
+                    },
                     {
                         "name": "Item from man for seeing more than 50 pokémon",
                         "chest_unopened_img": "images/locations/oldman_shellbell.png",
@@ -2136,6 +2323,17 @@
                         ]
                     },
                     {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "chest_unopened_img": "images/locations/looker_superrod.png",
+                        "chest_opened_img": "images/locations/cleared/looker_superrod_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access,defeatghetsis"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_driftveil"
+                        ]
+                    },
+                    {
                         "name": "Surf Encounters",
                         "item_count": 5,
                         "chest_unopened_img": "images/locations/surf.png",
@@ -2227,6 +2425,28 @@
                     ""
                 ],
                 "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "chest_unopened_img": "images/locations/mom_xtransceiver.png",
+                        "chest_opened_img": "images/locations/cleared/mom_xtransceiver_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_mistralton"
+                        ]
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "chest_unopened_img": "images/locations/mom_townmap.png",
+                        "chest_opened_img": "images/locations/cleared/mom_townmap_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_mistralton"
+                        ]
+                    },
                     {
                         "name": "Item from veteran in Cargo Service building",
                         "chest_unopened_img": "images/locations/veteranf_sharpbeak.png",
@@ -2409,6 +2629,17 @@
                         "visibility_rules": [
                             "show_items"
                         ]
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "chest_unopened_img": "images/locations/looker_superrod.png",
+                        "chest_opened_img": "images/locations/cleared/looker_superrod_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access,defeatghetsis"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_mistralton"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -2426,6 +2657,28 @@
                     ""
                 ],
                 "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "chest_unopened_img": "images/locations/mom_xtransceiver.png",
+                        "chest_opened_img": "images/locations/cleared/mom_xtransceiver_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_icirrus"
+                        ]
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "chest_unopened_img": "images/locations/mom_townmap.png",
+                        "chest_opened_img": "images/locations/cleared/mom_townmap_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_icirrus"
+                        ]
+                    },
                     {
                         "name": "Hidden item in large water puddle",
                         "chest_unopened_img": "images/locations/hidden.png",
@@ -2702,6 +2955,17 @@
                         ]
                     },
                     {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "chest_unopened_img": "images/locations/looker_superrod.png",
+                        "chest_opened_img": "images/locations/cleared/looker_superrod_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access,defeatghetsis"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_icirrus"
+                        ]
+                    },
+                    {
                         "name": "Land Encounters (Spring)",
                         "item_count": 12,
                         "chest_unopened_img": "images/locations/puddle.png",
@@ -2964,6 +3228,28 @@
                     ""
                 ],
                 "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "chest_unopened_img": "images/locations/mom_xtransceiver.png",
+                        "chest_opened_img": "images/locations/cleared/mom_xtransceiver_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_opelucid"
+                        ]
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "chest_unopened_img": "images/locations/mom_townmap.png",
+                        "chest_opened_img": "images/locations/cleared/mom_townmap_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_opelucid"
+                        ]
+                    },
                     {
                         "name": "Drayden's House 2F - Item from linebacker in Drayden's house",
                         "chest_unopened_img": "images/locations/linebacker_floatstone.png",
@@ -3293,6 +3579,17 @@
                         "visibility_rules": [
                             "show_items"
                         ]
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "chest_unopened_img": "images/locations/looker_superrod.png",
+                        "chest_opened_img": "images/locations/cleared/looker_superrod_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access,defeatghetsis"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_opelucid"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -3310,6 +3607,28 @@
                     ""
                 ],
                 "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "chest_unopened_img": "images/locations/mom_xtransceiver.png",
+                        "chest_opened_img": "images/locations/cleared/mom_xtransceiver_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_lacunosa"
+                        ]
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "chest_unopened_img": "images/locations/mom_townmap.png",
+                        "chest_opened_img": "images/locations/cleared/mom_townmap_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_lacunosa"
+                        ]
+                    },
                     {
                         "name": "Item from girl for showing a Shaymin",
                         "chest_unopened_img": "images/locations/lass_gracidea.png",
@@ -3355,6 +3674,17 @@
                         "visibility_rules": [
                             "show_items"
                         ]
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "chest_unopened_img": "images/locations/looker_superrod.png",
+                        "chest_opened_img": "images/locations/cleared/looker_superrod_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access,defeatghetsis"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_lacunosa"
+                        ]
                     }
                 ],
                 "map_locations": [
@@ -3372,6 +3702,28 @@
                     ""
                 ],
                 "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "chest_unopened_img": "images/locations/mom_xtransceiver.png",
+                        "chest_opened_img": "images/locations/cleared/mom_xtransceiver_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_undella"
+                        ]
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "chest_unopened_img": "images/locations/mom_townmap.png",
+                        "chest_opened_img": "images/locations/cleared/mom_townmap_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_undella"
+                        ]
+                    },
                     {
                         "name": "Item from man in Pokémon Center",
                         "chest_unopened_img": "images/locations/man_prismscale.png",
@@ -3397,7 +3749,7 @@
                     {
                         "name": "Cynthia (Event)",
                         "access_rules": [
-                            "@Undella Town Caitlin's Villa Access"
+                            "@Undella Town Caitlin's Villa Access, $cynthia_requirements"
                         ],
                         "visibility_rules": [
                             "goal_cynthia_on,show_items"
@@ -3424,6 +3776,17 @@
                         ],
                         "visibility_rules": [
                             "show_teams"
+                        ]
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "chest_unopened_img": "images/locations/looker_superrod.png",
+                        "chest_opened_img": "images/locations/cleared/looker_superrod_cleared.png",
+                        "access_rules": [
+                            "@Player's House Access,defeatghetsis"
+                        ],
+                        "visibility_rules": [
+                            "show_items,starting_town_undella"
                         ]
                     },
                     {
@@ -7665,7 +8028,7 @@
                         ]
                     },
                     {
-                        "name": "Rock Smash Dwebble",
+                        "name": "Rock Smash Encounter",
                         "chest_unopened_img": "images/events/dwebble.png",
                         "chest_opened_img": "images/events/cleared/dwebble_cleared.png",
                         "access_rules": [
@@ -9157,7 +9520,8 @@
                             "@Liberty Garden Basement Access"
                         ],
                         "visibility_rules": [
-                            "goal_legendary_hunt_on,show_items"
+                            "goal_legendary_hunt_on,show_items",
+                            "add_ssticket_true,show_items"
                         ],
                         "hosted_item": "catchdefeatvictini_hosted"
                     }
@@ -9410,7 +9774,7 @@
                         ]
                     },
                     {
-                        "name": "Basement - Rock Smash Dwebble",
+                        "name": "Basement - Rock Smash Encounter",
                         "chest_unopened_img": "images/events/dwebble.png",
                         "chest_opened_img": "images/events/cleared/dwebble_cleared.png",
                         "access_rules": [
@@ -9581,7 +9945,7 @@
                     {
                         "name": "1F - North east item",
                         "access_rules": [
-                            "@Wellspring Cave Entrance Access"
+                            "@Wellspring Cave Entrance Access,$breakable_rocks|add_cave_connection_true"
                         ],
                         "visibility_rules": [
                             "show_items"
@@ -9610,7 +9974,7 @@
                         "chest_unopened_img": "images/locations/hidden.png",
                         "chest_opened_img": "images/locations/hidden_open.png",
                         "access_rules": [
-                            "@Wellspring Cave Entrance Access,^$hidden"
+                            "@Wellspring Cave Entrance Access,^$hidden,$breakable_rocks|add_cave_connection_true"
                         ],
                         "visibility_rules": [
                             "show_items"
@@ -9790,15 +10154,14 @@
                         ]
                     },
                     {
-                        "name": "1F - Rock Smash Dwebble",
+                        "name": "1F - Rock Smash Encounter",
                         "chest_unopened_img": "images/events/dwebble.png",
                         "chest_opened_img": "images/events/cleared/dwebble_cleared.png",
                         "access_rules": [
-                            "@Wellspring Cave Entrance Access,$can_rock_smash,^$static_encounter"
+                            "@Wellspring Cave Entrance Access,$breakable_rocks|add_cave_connection_true,^$static_encounter"
                         ],
                         "visibility_rules": [
-                            "add_rocksmash_true,show_mons,show_statics",
-                            "add_rocksmash_musharna,show_mons,show_statics"
+                            "add_cave_connection_true,show_mons,show_statics"
                         ]
                     },
                     {
@@ -10568,7 +10931,7 @@
                         "chest_opened_img": "images/locations/trainer_teams/cleared/schoolkidm_cleared.png",
                         "clear_as_group": false,
                         "access_rules": [
-                            "@Pinwheel Forest West Access,^$trainer_team"
+                            "@Pinwheel Forest Center South Access,^$trainer_team"
                         ],
                         "visibility_rules": [
                             "show_teams"
@@ -10581,7 +10944,7 @@
                         "chest_opened_img": "images/locations/trainer_teams/cleared/schoolkidf_cleared.png",
                         "clear_as_group": false,
                         "access_rules": [
-                            "@Pinwheel Forest West Access,^$trainer_team"
+                            "@Pinwheel Forest Center North Access,^$trainer_team"
                         ],
                         "visibility_rules": [
                             "show_teams"
@@ -10620,7 +10983,7 @@
                         "chest_opened_img": "images/locations/trainer_teams/cleared/lass_cleared.png",
                         "clear_as_group": false,
                         "access_rules": [
-                            "@Pinwheel Forest West Access,^$trainer_team"
+                            "@Pinwheel Forest Center South Access,^$trainer_team"
                         ],
                         "visibility_rules": [
                             "show_teams"
@@ -14832,7 +15195,8 @@
                         "chest_opened_img": "images/locations/cleared/tower_cleared.png",
                         "clear_as_group": false,
                         "access_rules": [
-                            "@Dragonspiral Tower 2F Access"
+                            "@Dragonspiral Tower 2F Access",
+                            "@Dragonspiral Tower 2F South Entrance Access"
                         ],
                         "visibility_rules": [
                             "show_mons"
@@ -15453,7 +15817,7 @@
                     {
                         "name": "B1F - South item",
                         "access_rules": [
-                            "@Challenger's Cave B1F Access"
+                            "@Challenger's Cave B1F Access,$breakable_rocks|add_cave_connection_true"
                         ],
                         "visibility_rules": [
                             "show_items"
@@ -15686,15 +16050,14 @@
                         ]
                     },
                     {
-                        "name": "B1F - Rock Smash Dwebble",
+                        "name": "B1F - Rock Smash Encounter",
                         "chest_unopened_img": "images/events/dwebble.png",
                         "chest_opened_img": "images/events/cleared/dwebble_cleared.png",
                         "access_rules": [
-                            "@Challenger's Cave B1F Access,$can_rock_smash,^$static_encounter"
+                            "@Challenger's Cave B1F Access,$breakable_rocks|add_cave_connection_true,^$static_encounter"
                         ],
                         "visibility_rules": [
-                            "add_rocksmash_true,show_mons,show_statics",
-                            "add_rocksmash_musharna,show_mons,show_statics"
+                            "add_cave_connection_true,show_mons,show_statics"
                         ]
                     },
                     {
@@ -16096,7 +16459,8 @@
                         "chest_opened_img": "images/locations/trainer_teams/cleared/doctor_cleared.png",
                         "clear_as_group": false,
                         "access_rules": [
-                            "@Victory Road 4F Left Cave West Access,^$trainer_team"
+                            "@Victory Road 4F Left Cave West Access,^$trainer_team",
+                            "@Victory Road 4F Left Cave Southwest Access,^$trainer_team"
                         ],
                         "visibility_rules": [
                             "show_teams"
@@ -16486,7 +16850,8 @@
                         "chest_opened_img": "images/locations/cleared/cave_cleared.png",
                         "clear_as_group": false,
                         "access_rules": [
-                            "@Victory Road 4F Left Cave West Access"
+                            "@Victory Road 4F Left Cave West Access",
+                            "@Victory Road 4F Left Cave Southwest Access"
                         ],
                         "visibility_rules": [
                             "show_mons"
@@ -16499,7 +16864,8 @@
                         "chest_opened_img": "images/locations/cleared/dustcloud_cleared.png",
                         "clear_as_group": false,
                         "access_rules": [
-                            "@Victory Road 4F Left Cave West Access,triobadge"
+                            "@Victory Road 4F Left Cave West Access,triobadge",
+                            "@Victory Road 4F Left Cave Southwest Access,triobadge"
                         ],
                         "visibility_rules": [
                             "show_mons"

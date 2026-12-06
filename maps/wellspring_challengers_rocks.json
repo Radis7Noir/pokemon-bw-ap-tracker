@@ -1,0 +1,14 @@
+[
+    {
+        "name": "wellspringcave1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/wellspringcave1f_rocks.png"
+    },
+    {
+        "name": "challengerscaveb1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/challengerscaveb1f_rocks.png"
+    }
+]

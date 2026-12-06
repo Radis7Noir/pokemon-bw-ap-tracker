@@ -41,14 +41,14 @@
                                 "hm05waterfall",
                                 "hm06dive",
                                 "tm70flash",
-                                "ownedtms"
+                                "tm94rocksmash"
                             ],
                             [
                                 "parcel",
                                 "lootsackdragonskull",
                                 "machinepart",
                                 "tidalbell",
-                                "dynamicstone",
+                                "lightstone",
                                 "oaksletter",
                                 "gbsounds",
                                 "bluecard"
@@ -56,11 +56,12 @@
                             [
                                 "basementkey",
                                 "lockcapsule",
-                                "libertypass",
+                                "ssticketlibertypass",
                                 "explorerkitsilverwing",
                                 "redchain",
                                 "gram",
-                                "dowsingmchn"
+                                "dowsingmchn",
+                                "ownedtms"
                             ]
                         ]
                     }
@@ -110,26 +111,27 @@
                                 "hm05waterfall",
                                 "hm06dive",
                                 "tm70flash",
-                                "ownedtms"
+                                "tm94rocksmash"
                             ],
                             [
                                 "parcel",
-                                "lootsack",
-                                "dragonskull",
+                                "lootsackdragonskull",
                                 "machinepart",
                                 "tidalbell",
-                                "dynamicstone",
+                                "lightstone",
                                 "oaksletter",
+                                "gbsounds",
                                 "bluecard"
                             ],
                             [
                                 "basementkey",
                                 "lockcapsule",
-                                "libertypass",
-                                "explorerkit",
+                                "ssticketlibertypass",
+                                "explorerkitsilverwing",
                                 "redchain",
                                 "gram",
-                                "dowsingmchn"
+                                "dowsingmchn",
+                                "ownedtms"
                             ]
                         ]
                     }

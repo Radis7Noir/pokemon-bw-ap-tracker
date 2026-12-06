@@ -74,6 +74,138 @@
                     {
                         "name": "Item from Looker after beating Ghetsis",
                         "ref": "Unova Locations/Nuvema Town/Item from Looker after beating Ghetsis"
+                    },
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Accumula Town/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Accumula Town/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Accumula Town/Item from Looker after beating Ghetsis"
+                    },
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Striaton City/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Striaton City/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Striaton City/Item from Looker after beating Ghetsis"
+                    },
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Nacrene City/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Nacrene City/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Nacrene City/Item from Looker after beating Ghetsis"
+                    },
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Castelia City/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Castelia City/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Castelia City/Item from Looker after beating Ghetsis"
+                    },
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Nimbasa City/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Nimbasa City/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Nimbasa City/Item from Looker after beating Ghetsis"
+                    },
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Driftveil City/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Driftveil City/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Driftveil City/Item from Looker after beating Ghetsis"
+                    },
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Mistralton City/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Mistralton City/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Mistralton City/Item from Looker after beating Ghetsis"
+                    },
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Icirrus City/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Icirrus City/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Icirrus City/Item from Looker after beating Ghetsis"
+                    },
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Opelucid City/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Opelucid City/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Opelucid City/Item from Looker after beating Ghetsis"
+                    },
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Lacunosa Town/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Lacunosa Town/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Lacunosa Town/Item from Looker after beating Ghetsis"
+                    },
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Undella Town/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Undella Town/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Undella Town/Item from Looker after beating Ghetsis"
                     }
                 ],
                 "map_locations": [
@@ -81,6 +213,270 @@
                         "map": "playershouse",
                         "x": 146,
                         "y": 94
+                    }
+                ]
+            },
+            {
+                "name": "Player's House\u200b\u200b",
+                "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Accumula Town/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Accumula Town/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Accumula Town/Item from Looker after beating Ghetsis"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "accumulatown",
+                        "x": 424,
+                        "y": 101
+                    }
+                ]
+            },
+            {
+                "name": "Player's House\u200b\u200b\u200b",
+                "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Striaton City/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Striaton City/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Striaton City/Item from Looker after beating Ghetsis"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "striatoncity",
+                        "x": 110,
+                        "y": 278
+                    }
+                ]
+            },
+            {
+                "name": "Player's House\u200b\u200b\u200b\u200b",
+                "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Nacrene City/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Nacrene City/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Nacrene City/Item from Looker after beating Ghetsis"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "nacrenecity",
+                        "x": 808,
+                        "y": 302
+                    }
+                ]
+            },
+            {
+                "name": "Player's House\u200b\u200b\u200b\u200b\u200b",
+                "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Castelia City/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Castelia City/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Castelia City/Item from Looker after beating Ghetsis"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "casteliacity",
+                        "x": 296,
+                        "y": 683
+                    }
+                ]
+            },
+            {
+                "name": "Player's House\u200b\u200b\u200b\u200b\u200b\u200b",
+                "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Nimbasa City/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Nimbasa City/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Nimbasa City/Item from Looker after beating Ghetsis"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "nimbasacity",
+                        "x": 248,
+                        "y": 701
+                    }
+                ]
+            },
+            {
+                "name": "Player's House\u200b\u200b\u200b\u200b\u200b\u200b\u200b",
+                "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Driftveil City/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Driftveil City/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Driftveil City/Item from Looker after beating Ghetsis"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "driftveilcity_w",
+                        "x": 440,
+                        "y": 570
+                    }
+                ]
+            },
+            {
+                "name": "Player's House\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b",
+                "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Mistralton City/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Mistralton City/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Mistralton City/Item from Looker after beating Ghetsis"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "mistraltoncity_c",
+                        "x": 488,
+                        "y": 233
+                    }
+                ]
+            },
+            {
+                "name": "Player's House\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b",
+                "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Icirrus City/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Icirrus City/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Icirrus City/Item from Looker after beating Ghetsis"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "icirruscity_w",
+                        "x": 408,
+                        "y": 265
+                    }
+                ]
+            },
+            {
+                "name": "Player's House\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b",
+                "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Opelucid City/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Opelucid City/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Opelucid City/Item from Looker after beating Ghetsis"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "opelucidcity",
+                        "x": 232,
+                        "y": 456
+                    }
+                ]
+            },
+            {
+                "name": "Player's House\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b",
+                "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Lacunosa Town/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Lacunosa Town/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Lacunosa Town/Item from Looker after beating Ghetsis"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "lacunosatown",
+                        "x": 136,
+                        "y": 374
+                    }
+                ]
+            },
+            {
+                "name": "Player's House\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b",
+                "sections": [
+                    {
+                        "name": "Item from Mom after first fight",
+                        "ref": "Unova Locations/Undella Town/Item from Mom after first fight"
+                    },
+                    {
+                        "name": "Item #2 from Mom",
+                        "ref": "Unova Locations/Undella Town/Item #2 from Mom"
+                    },
+                    {
+                        "name": "Item from Looker after beating Ghetsis",
+                        "ref": "Unova Locations/Undella Town/Item from Looker after beating Ghetsis"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "undellatown",
+                        "x": 520,
+                        "y": 180
                     }
                 ]
             },
@@ -3244,7 +3640,7 @@
                     {
                         "map": "icirruscity_w",
                         "x": 375,
-                        "y": 81
+                        "y": 85
                     }
                 ]
             },
@@ -3264,7 +3660,7 @@
                     {
                         "map": "icirruscity_w",
                         "x": 152,
-                        "y": 261
+                        "y": 265
                     }
                 ]
             },
@@ -4201,7 +4597,7 @@
                     {
                         "map": "lacunosatown",
                         "x": 440,
-                        "y": 82
+                        "y": 83
                     }
                 ]
             },
@@ -4217,7 +4613,7 @@
                     {
                         "map": "lacunosatown",
                         "x": 328,
-                        "y": 376
+                        "y": 375
                     }
                 ]
             },
@@ -18751,7 +19147,14 @@
                     {
                         "map": "libertygarden",
                         "x": 536,
-                        "y": 387
+                        "y": 387,
+                        "force_invisibility_rules": ["add_ssticket_true,catchdefeatvictini"]
+                    },
+                    {
+                        "map": "libertygarden",
+                        "x": 520,
+                        "y": 362,
+                        "restrict_visibility_rules": ["add_ssticket_true,catchdefeatvictini"]
                     }
                 ]
             },
@@ -18852,6 +19255,79 @@
                 ]
             },
             {
+                "name": "\u200bUndella Town Ferry",
+                "access_rules": [
+                    "ssticket"
+                ],
+                "sections": [
+                    {
+                        "name": "Obtain the S.S. Ticket",
+                        "hosted_item": "ssticket",
+                        "visibility_rules": [
+                            "show_items"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "libertygarden",
+                        "x": 536,
+                        "y": 387,
+                        "restrict_visibility_rules": ["add_ssticket_true,catchdefeatvictini"],
+                        "force_invisibility_rules": ["libertypass,ssticket"]
+                    }
+                ]
+            },
+            {
+                "name": "\u200bUndella Town",
+                "sections": [
+                    {
+                        "name": "Item from man in Pokémon Center",
+                        "ref": "Unova Locations/Undella Town/Item from man in Pokémon Center"
+                    },
+                    {
+                        "name": "TM from girl",
+                        "ref": "Unova Locations/Undella Town/TM from girl"
+                    },
+                    {
+                        "name": "Cynthia (Event)",
+                        "ref": "Unova Locations/Undella Town/Cynthia (Event)"
+                    },
+                    {
+                        "name": "Behind the hedges of The Riches' Mansion",
+                        "ref": "Unova Locations/Undella Town/Behind the hedges of The Riches' Mansion"
+                    },
+                    {
+                        "name": "Surf Encounters",
+                        "ref": "Unova Locations/Undella Town/Surf Encounters"
+                    },
+                    {
+                        "name": "Surf Phenomena",
+                        "ref": "Unova Locations/Undella Town/Surf Phenomena"
+                    },
+                    {
+                        "name": "Rod Encounters",
+                        "ref": "Unova Locations/Undella Town/Rod Encounters"
+                    },
+                    {
+                        "name": "Rod Phenomena",
+                        "ref": "Unova Locations/Undella Town/Rod Phenomena"
+                    },
+                    {
+                        "name": "Backer requesting a Cinccino (Trade)",
+                        "ref": "Unova Locations/Undella Town/Backer requesting a Cinccino (Trade)"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "libertygarden",
+                        "x": 536,
+                        "y": 387,
+                        "restrict_visibility_rules": ["add_ssticket_true,catchdefeatvictini,libertypass,ssticket"]
+                    }
+                ]
+            },
+            {
                 "name": "\u200bPokémon League",
                 "sections": [
                     {
@@ -18948,6 +19424,224 @@
                         "map": "pokemonleaguechampionsroom",
                         "x": 255,
                         "y": 180
+                    }
+                ]
+            },
+            {
+                "name": "\u200bStriaton City Roadblock",
+                "access_rules": [
+                    "parcel"
+                ],
+                "sections": [
+                    {
+                        "name": "Obtain the Parcel to go further",
+                        "hosted_item": "parcel",
+                        "visibility_rules": [
+                            "show_items"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "striatongarden",
+                        "x": 264,
+                        "y": 104,
+                        "force_invisibility_rules": ["parcel"]
+                    }
+                ]
+            },
+            {
+                "name": "\u200bPinwheel Forest South Roadblock",
+                "access_rules": [
+                    "lootsack",
+                    "defeatlenora"
+                ],
+                "sections": [
+                    {
+                        "name": "Defeat Lenora OR obtain the Loot Sack to go further",
+                        "hosted_item": "defeatlenora, lootsack",
+                        "visibility_rules": [
+                            "show_items,pinwheel_forest_access_lenora"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "pinwheelforest",
+                        "x": 1200,
+                        "y": 791,
+                        "force_invisibility_rules": [
+                            "lootsack",
+                            "defeatlenora"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "\u200b\u200bPinwheel Forest South Roadblock",
+                "access_rules": [
+                    "lootsack",
+                    "defeatlenora"
+                ],
+                "sections": [
+                    {
+                        "name": "Obtain the Loot Sack to go further",
+                        "hosted_item": "lootsack",
+                        "visibility_rules": [
+                            "show_items,pinwheel_forest_access_sack"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "pinwheelforest",
+                        "x": 1200,
+                        "y": 791,
+                        "force_invisibility_rules": [
+                            "lootsack"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "\u200b\u200b\u200bPinwheel Forest East Roadblock",
+                "access_rules": [
+                    "lootsack",
+                    "defeatlenora"
+                ],
+                "sections": [
+                    {
+                        "name": "Obtain the Loot Sack to go further",
+                        "hosted_item": "lootsack",
+                        "visibility_rules": [
+                            "show_items,pinwheel_forest_access_cut"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "pinwheelforest",
+                        "x": 1016,
+                        "y": 705,
+                        "force_invisibility_rules": [
+                            "lootsack"
+                        ]
+                    },
+                    {
+                        "map": "pinwheelforest",
+                        "x": 1274,
+                        "y": 350,
+                        "force_invisibility_rules": [
+                            "lootsack"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "\u200b\u200b\u200bPinwheel Forest Roadblock",
+                "access_rules": [
+                    "lootsack"
+                ],
+                "sections": [
+                    {
+                        "name": "Obtain the Loot Sack to go further",
+                        "hosted_item": "lootsack",
+                        "visibility_rules": [
+                            "show_items,pinwheel_forest_access_cut"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "pinwheelforest",
+                        "x": 1016,
+                        "y": 705,
+                        "force_invisibility_rules": [
+                            "lootsack"
+                        ]
+                    },
+                    {
+                        "map": "pinwheelforest",
+                        "x": 1272,
+                        "y": 350,
+                        "force_invisibility_rules": [
+                            "lootsack"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "\u200bPinwheel Forest East Roadblock",
+                "access_rules": [
+                    "helpdaycareman"
+                ],
+                "sections": [
+                    {
+                        "name": "Help the Day-Care old man in Nimbasa City to go further",
+                        "hosted_item": "helpdaycareman",
+                        "visibility_rules": [
+                            "show_items"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "pinwheelforest",
+                        "x": 1304,
+                        "y": 350,
+                        "force_invisibility_rules": [
+                            "helpdaycareman"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "\u200bPinwheel Forest North Roadblock",
+                "access_rules": [
+                    "dragonskull"
+                ],
+                "sections": [
+                    {
+                        "name": "Obtain the Dragon Skull to go further",
+                        "hosted_item": "dragonskull",
+                        "visibility_rules": [
+                            "show_items"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "pinwheelforest",
+                        "x": 1088,
+                        "y": 188,
+                        "force_invisibility_rules": [
+                            "dragonskull"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "\u200bDreamyard Basement Roadblock",
+                "access_rules": [
+                    "basementkey"
+                ],
+                "sections": [
+                    {
+                        "name": "Obtain the Basement Key to go further",
+                        "hosted_item": "basementkey",
+                        "visibility_rules": [
+                            "show_items"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "dreamyard",
+                        "x": 584,
+                        "y": 237,
+                        "force_invisibility_rules": [
+                            "basementkey"
+                        ]
                     }
                 ]
             }

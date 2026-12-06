@@ -363,13 +363,14 @@
         "stages": [
             {
                 "name": "Flash Requirement - OFF",
-                "img": "/images/settings/flash_false.png",
+                "img": "/images/items/hms/tm70_flash.png",
+                "img_mods": "@disabled",
                 "codes": "require_flash,require_flash_false",
                 "inherit_codes": false
             },
             {
                 "name": "Flash Requirement - ON",
-                "img": "/images/settings/flash_true.png",
+                "img": "/images/items/hms/tm70_flash.png",
                 "codes": "require_flash,require_flash_true",
                 "inherit_codes": false
             }
@@ -384,14 +385,21 @@
         "stages": [
             {
                 "name": "Dowsing MCHN Requirement - OFF",
-                "img": "/images/settings/dowsingmchn_false.png",
-                "codes": "require_dowsingmachn,require_dowsingmchn_false",
+                "img": "/images/settings/dowsingmchn_true.png",
+                "img_mods": "@disabled",
+                "codes": "require_dowsingmchn,require_dowsingmchn_false",
                 "inherit_codes": false
             },
             {
                 "name": "Dowsing MCHN Requirement - ON",
                 "img": "/images/settings/dowsingmchn_true.png",
                 "codes": "require_dowsingmchn,require_dowsingmchn_true",
+                "inherit_codes": false
+            },
+            {
+                "name": "Dowsing MCHN Requirement - FORCED",
+                "img": "/images/settings/dowsingmchn_force.png",
+                "codes": "require_dowsingmchn,require_dowsingmchn_forced",
                 "inherit_codes": false
             }
         ]
@@ -400,7 +408,7 @@
         "name": "Adjust Levels - Wilds",
         "type": "progressive",
         "loop": true,
-        "initial_stage_idx": 1,
+        "initial_stage_idx": 3,
         "allow_disabled": false,
         "stages": [
             {
@@ -437,7 +445,7 @@
         "name": "Adjust Levels - Trainers",
         "type": "progressive",
         "loop": true,
-        "initial_stage_idx": 1,
+        "initial_stage_idx": 3,
         "allow_disabled": false,
         "stages": [
             {
@@ -4286,7 +4294,283 @@
         ]
     },
     {
-        "name": "Extra Logic - S.S. Ticket",
+        "name": "Extra Logic - HM Without Teaching",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "HM Without Teaching - OFF",
+                "img": "/images/items/roadblocks/pass.png",
+				"img_mods": "@disabled",
+                "codes": "hm_no_teaching,hm_no_teaching_false",
+                "inherit_codes": false
+            },
+            {
+                "name": "HM Without Teaching - ON",
+                "img": "/images/items/roadblocks/pass.png",
+                "codes": "hm_no_teaching,hm_no_teaching_true",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Cynthia Requirement - BADGES",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Cynthia Badges Requirement - OFF",
+                "codes": "cynthia_badges_requirement,cynthia_badges_requirement_false",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Badges Requirement - ON",
+                "codes": "cynthia_badges_requirement,cynthia_badges_requirement_true",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Cynthia Requirement - GYMS",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Cynthia Gyms Requirement - OFF",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/ghetsis.png",
+                "disabled_img_mods": "@disabled",
+                "codes": "cynthia_gyms_requirement,cynthia_gyms_requirement_false",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Gyms Requirement - ON",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/ghetsis.png",
+                "codes": "cynthia_gyms_requirement,cynthia_gyms_requirement_true",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Cynthia Requirement - GHETSIS",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Cynthia Ghetsis Requirement - OFF",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "@disabled, overlay|images/settings/overlays/ghetsis.png|@disabled",
+                "codes": "cynthia_ghetsis_requirement,cynthia_ghetsis_requirement_false",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Ghetsis Requirement - ON",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/ghetsis.png",
+                "codes": "cynthia_ghetsis_requirement,cynthia_ghetsis_requirement_true",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Requirement Counts - CYNTHIA BADGES",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Cynthia Badge Requirement - 0",
+                "img": "/images/events/goalcynthia.png",
+				"img_mods": "@disabled, overlay|images/settings/overlays/badges.png|@disabled",
+                "codes": "cynthia_badges_count,cynthia_badges_count_0",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Badges Count - 1",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_1.png",
+                "codes": "cynthia_badges_count,cynthia_badges_count_1",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Badges Count - 2",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_2.png",
+                "codes": "cynthia_badges_count,cynthia_badges_count_2",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Badges Count - 3",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_3.png",
+                "codes": "cynthia_badges_count,cynthia_badges_count_3",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Badges Count - 4",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_4.png",
+                "codes": "cynthia_badges_count,cynthia_badges_count_4",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Badges Count - 5",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_5.png",
+                "codes": "cynthia_badges_count,cynthia_badges_count_5",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Badges Count - 6",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_6.png",
+                "codes": "cynthia_badges_count,cynthia_badges_count_6",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Badges Count - 7",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_7.png",
+                "codes": "cynthia_badges_count,cynthia_badges_count_7",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Badges Count - 8",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_8.png",
+                "codes": "cynthia_badges_count,cynthia_badges_count_8",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Requirement Counts - CYNTHIA GYMS",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Cynthia Gym Requirement - 0",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "@disabled, overlay|images/settings/overlays/gyms.png|@disabled",
+                "codes": "cynthia_gyms_count,cynthia_gyms_count_0",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Gym Requirement - 1",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_1.png",
+                "codes": "cynthia_gyms_count,cynthia_gyms_count_1",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Gym Requirement - 2",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_2.png",
+                "codes": "cynthia_gyms_count,cynthia_gyms_count_2",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Gym Requirement - 3",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_3.png",
+                "codes": "cynthia_gyms_count,cynthia_gyms_count_3",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Gym Requirement - 4",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_4.png",
+                "codes": "cynthia_gyms_count,cynthia_gyms_count_4",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Gym Requirement - 5",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_5.png",
+                "codes": "cynthia_gyms_count,cynthia_gyms_count_5",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Gym Requirement - 6",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_6.png",
+                "codes": "cynthia_gyms_count,cynthia_gyms_count_6",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Gym Requirement - 7",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_7.png",
+                "codes": "cynthia_gyms_count,cynthia_gyms_count_7",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Gym Requirement - 8",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_8.png",
+                "codes": "cynthia_gyms_count,cynthia_gyms_count_8",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Add Cave Connection",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Cave Connection - OFF",
+                "img": "/images/settings/cave_connection.png",
+				"img_mods": "@disabled",
+                "codes": "add_cave_connection,add_cave_connection_false",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cave Connection - ON",
+                "img": "/images/settings/cave_connection.png",
+                "codes": "add_cave_connection,add_cave_connection_true",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Add Pass",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Pass - OFF",
+                "img": "/images/items/roadblocks/pass.png",
+				"img_mods": "@disabled",
+                "codes": "add_pass,add_pass_false",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pass - ON",
+                "img": "/images/items/roadblocks/pass.png",
+                "codes": "add_pass,add_pass_true",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Add S.S. Ticket",
         "type": "progressive",
         "loop": true,
         "initial_stage_idx": 0,
@@ -4308,110 +4592,202 @@
         ]
     },
     {
-        "name": "Extra Logic - Rock Smash",
+        "name": "Extra Logic - Dragonspiral Tower Extra Boulder",
         "type": "progressive",
         "loop": true,
         "initial_stage_idx": 0,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Rock Smash Logic - OFF",
-                "img": "/images/items/hms/tm94_rocksmash.png",
-				"img_mods": "@disabled",
-                "codes": "add_rocksmash,add_rocksmash_false",
+                "name": "Dragonspiral Tower Extra Boulder - OFF",
+                "img": "/images/settings/strength_boulder.png",
+				"img_mods": "@disabled, overlay|images/settings/overlays/dragonspiraltower.png|@disabled",
+                "codes": "dragonspiral_tower_extra_boulder,dragonspiral_tower_extra_boulder_false",
                 "inherit_codes": false
             },
             {
-                "name": "Rock Smash Logic - ON",
-                "img": "/images/items/hms/tm94_rocksmash.png",
-                "codes": "add_rocksmash,add_rocksmash_true",
-                "inherit_codes": false
-            },
-            {
-                "name": "Rock Smash Logic - ON + Musharna",
-                "img": "/images/items/hms/tm94_rocksmash.png",
-                "img_mods": "overlay|images/settings/overlays/M.png",
-                "codes": "add_rocksmash,add_rocksmash_musharna",
+                "name": "Dragonspiral Tower Extra Boulder - ON",
+                "img": "/images/settings/strength_boulder.png",
+				"img_mods": "overlay|images/settings/overlays/dragonspiraltower.png",
+                "codes": "dragonspiral_tower_extra_boulder,dragonspiral_tower_extra_boulder_true",
                 "inherit_codes": false
             }
         ]
     },
     {
-        "name": "Extra Logic - Cut",
+        "name": "Extra Logic - Dreamyard Boulder",
         "type": "progressive",
         "loop": true,
         "initial_stage_idx": 0,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Extra Cut Trees - OFF",
-                "img": "/images/settings/cut_tree.png",
-				"img_mods": "@disabled",
-                "codes": "ex_cut_trees,ex_cut_trees_false",
+                "name": "Dreamyard Boulder - SOUTH",
+                "img": "/images/settings/strength_boulder.png",
+				"img_mods": "@disabled,overlay|images/settings/overlays/dreamyard.png|@disabled,overlay|images/settings/overlays/s.png|@disabled",
+                "codes": "dreamyard_boulder,dreamyard_boulder_south",
                 "inherit_codes": false
             },
             {
-                "name": "Extra Cut Trees - ON",
-                "img": "/images/settings/cut_tree.png",
-                "codes": "ex_cut_trees,ex_cut_trees_true",
-                "inherit_codes": false
-            },
-            {
-                "name": "Extra Cut Trees - ON + Kyurem",
-                "img": "/images/settings/cut_tree.png",
-                "img_mods": "overlay|images/settings/overlays/K.png",
-                "codes": "ex_cut_trees,ex_cut_trees_kyurem",
+                "name": "Dreamyard Boulder - NORTH",
+                "img": "/images/settings/strength_boulder.png",
+				"img_mods": "overlay|images/settings/overlays/dreamyard.png,overlay|images/settings/overlays/n.png",
+                "codes": "dreamyard_boulder,dreamyard_boulder_north",
                 "inherit_codes": false
             }
         ]
     },
     {
-        "name": "Extra Logic - Strength",
+        "name": "Extra Logic - Dreamyard Basement Rocks",
         "type": "progressive",
         "loop": true,
         "initial_stage_idx": 0,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Move Strentgh Boulders - OFF",
-                "img": "/images/settings/strength_boulder.png",
+                "name": "Dreamyard Basement Rocks - OFF",
+                "img": "/images/settings/dreamyardbasement_rocks.png",
 				"img_mods": "@disabled",
-                "codes": "mo_strength_boulders,mo_strength_boulders_false",
+                "codes": "dreamyard_basement_rocks,dreamyard_basement_rocks_false",
                 "inherit_codes": false
             },
             {
-                "name": "Move Strength Boulders - ON",
-                "img": "/images/settings/strength_boulder.png",
-                "codes": "mo_strength_boulders,mo_strength_boulders_true",
-                "inherit_codes": false
-            },
-            {
-                "name": "Move Strength Boulders - ON + Victory Road",
-                "img": "/images/settings/strength_boulder.png",
-                "img_mods": "overlay|images/settings/overlays/V.png",
-                "codes": "mo_strength_boulders,mo_strength_boulders_vi_road",
+                "name": "Dreamyard Basement Rocks - ON",
+                "img": "/images/settings/dreamyardbasement_rocks.png",
+                "codes": "dreamyard_basement_rocks,dreamyard_basement_rocks_true",
                 "inherit_codes": false
             }
         ]
     },
     {
-        "name": "Extra Logic - Pass",
+        "name": "Extra Logic - Giant Chasm Cut Trees",
         "type": "progressive",
         "loop": true,
         "initial_stage_idx": 0,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Pass - OFF",
-                "img": "/images/items/roadblocks/pass.png",
+                "name": "Giant Chasm Cut Trees - OFF",
+                "img": "/images/settings/giantchasm_trees.png",
 				"img_mods": "@disabled",
-                "codes": "add_pass,add_pass_false",
+                "codes": "giant_chasm_cut_trees,giant_chasm_cut_trees_false",
                 "inherit_codes": false
             },
             {
-                "name": "Pass - ON",
-                "img": "/images/items/roadblocks/pass.png",
-                "codes": "add_pass,add_pass_true",
+                "name": "Giant Chasm Cut Trees - ON",
+                "img": "/images/settings/giantchasm_trees.png",
+                "codes": "giant_chasm_cut_trees,giant_chasm_cut_trees_true",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Pinwheel Forest Access",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Pinwheel Forest Access - LOOT SACK OR LENORA",
+                "img": "/images/settings/pinwheelforestaccess.png",
+				"img_mods": "overlay|images/settings/overlays/lenorahead.png",
+                "codes": "pinwheel_forest_access,pinwheel_forest_access_lenora",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pinwheel Forest Access - LOOT SACK OR CUT",
+                "img": "/images/settings/pinwheelforestaccess.png",
+				"img_mods": "overlay|images/settings/overlays/cut_tree.png",
+                "codes": "pinwheel_forest_access,pinwheel_forest_access_cut",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pinwheel Forest Access - LOOT SACK",
+                "img": "/images/settings/pinwheelforestaccess.png",
+				"img_mods": "@disabled,overlay|images/settings/overlays/lenorahead.png|@disabled",
+                "codes": "pinwheel_forest_access,pinwheel_forest_access_sack",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Route 13 Roadblocks",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 1,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Route 13 Roadblocks - VANILLA",
+                "img": "/images/settings/r13.png",
+				"img_mods": "@disabled,overlay|images/settings/overlays/route_13.png|@disabled",
+                "codes": "route_13_roadblocks,route_13_roadblocks_vanilla,route_13_vanilla_boulder,route_13_no_wingulls",
+                "inherit_codes": false
+            },
+            {
+                "name": "Route 13 Roadblocks - WINGULLS",
+                "img": "/images/settings/r13.png",
+				"img_mods": "overlay|images/settings/overlays/wingull.png,overlay|images/settings/overlays/route_13.png",
+                "codes": "route_13_roadblocks,route_13_roadblocks_wingulls,route_13_wingulls,route_13_vanilla_boulder",
+                "inherit_codes": false
+            },
+            {
+                "name": "Route 13 Roadblocks - WINGULLS & BOULDER",
+                "img": "/images/settings/r13.png",
+				"img_mods": "overlay|images/settings/overlays/wingull.png,overlay|images/settings/overlays/b.png,overlay|images/settings/overlays/route_13.png",
+                "codes": "route_13_roadblocks,route_13_roadblocks_wingulls_boulder,route_13_wingulls,route_13_boulder",
+                "inherit_codes": false
+            },
+            {
+                "name": "Route 13 Roadblocks - WINGULLS & BOULDER & ROCKS",
+                "img": "/images/settings/r13.png",
+				"img_mods": "overlay|images/settings/overlays/rock.png,overlay|images/settings/overlays/wingull.png,overlay|images/settings/overlays/b.png,overlay|images/settings/overlays/route_13.png",
+                "codes": "route_13_roadblocks,route_13_roadblocks_wingulls_boulder_rocks,route_13_wingulls,route_13_boulder,route_13_rocks",
+                "inherit_codes": false
+            },
+            {
+                "name": "Route 13 Roadblocks - BOULDER & ROCKS",
+                "img": "/images/settings/r13.png",
+				"img_mods": "overlay|images/settings/overlays/rock.png,overlay|images/settings/overlays/b.png,overlay|images/settings/overlays/route_13.png",
+                "codes": "route_13_roadblocks,route_13_roadblocks_boulder_rocks,route_13_boulder,route_13_rocks,route_13_no_wingulls",
+                "inherit_codes": false
+            },
+            {
+                "name": "Route 13 Roadblocks - BOULDER",
+                "img": "/images/settings/r13.png",
+				"img_mods": "overlay|images/settings/overlays/b.png,overlay|images/settings/overlays/route_13.png",
+                "codes": "route_13_roadblocks,route_13_roadblocks_boulder,route_13_boulder,route_13_no_wingulls",
+                "inherit_codes": false
+            },
+            {
+                "name": "Route 13 Roadblocks - ROCKS",
+                "img": "/images/settings/r13.png",
+				"img_mods": "overlay|images/settings/overlays/rock.png,overlay|images/settings/overlays/route_13.png",
+                "codes": "route_13_roadblocks,route_13_roadblocks_rocks,route_13_rocks,route_13_vanilla_boulder,route_13_no_wingulls",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Victory Road 4F Boulder",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Victory Road 4F Boulder - VANILLA",
+                "img": "/images/settings/strength_boulder.png",
+				"img_mods": "@disabled,overlay|images/settings/overlays/victoryroad.png|@disabled",
+                "codes": "victory_road_4f_boulder,victory_road_4f_boulder_vanilla",
+                "inherit_codes": false
+            },
+            {
+                "name": "Victory Road 4F Boulder - STRENGTH REQUIRED",
+                "img": "/images/settings/strength_boulder.png",
+				"img_mods": "overlay|images/settings/overlays/victoryroad.png",
+                "codes": "victory_road_4f_boulder,victory_road_4f_boulder_strength",
                 "inherit_codes": false
             }
         ]

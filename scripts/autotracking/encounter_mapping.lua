@@ -480,6 +480,10 @@ ENCOUNTER_MAPPING = {
     ["Abundant Shrine Static Encounter"] = {"@Unova Locations/Abundant Shrine/Landorus (Static)"},
     ["Giant Chasm Static Encounter"] = {"@Unova Locations/Giant Chasm/Inner Cave - Kyurem (Static)"},
     ["Roaming Encounter"] = {"@Unova Locations/Roamer/Tornadus (Roamer)", "@Unova Locations/Roamer/Thundurus (Roamer)"},
+	["Route 13 - Rock Smash Encounter"] = {"@Unova Locations/Route 13/Rock Smash Encounter"},
+	["Wellspring Cave 1F - Rock Smash Encounter"] = {"@Unova Locations/Wellspring Cave/1F - Rock Smash Encounter"},
+	["Challenger's Cave B1F - Rock Smash Encounter"] = {"@Unova Locations/Challenger's Cave/B1F - Rock Smash Encounter"},
+	["Dreamyard Basement - Rock Smash Encounter"] = {"@Unova Locations/Dreamyard/Basement - Rock Smash Encounter"},
 
 -- These are manually added for now, they are always Vanilla
 	["Munchlax_Trade"] = {"@Unova Locations/Undella Town/Backer requesting a Cinccino (Trade)"},
@@ -489,10 +493,6 @@ ENCOUNTER_MAPPING = {
 	["Basculin_Trade_B"] = {"@Unova Locations/Driftveil City/Youngster requesting a Minccino (Trade)"},
 	["Basculin_Trade_W"] = {"@Unova Locations/Driftveil City/Youngster requesting a Minccino (Trade)\u{200B}"},
 	["Emolga_Trade"] = {"@Unova Locations/Route 7/Hiker requesting a Boldore (Trade)"},
-	["Dwebble_R13"] = {"@Unova Locations/Route 13/Rock Smash Dwebble"},
-	["Dwebble_WC"] = {"@Unova Locations/Wellspring Cave/1F - Rock Smash Dwebble"},
-	["Dwebble_CC"] = {"@Unova Locations/Challenger's Cave/B1F - Rock Smash Dwebble"},
-	["Dwebble_DY"] = {"@Unova Locations/Dreamyard/Basement - Rock Smash Dwebble"}
 }
 
 REGION_ENCOUNTER_MAPPING = {

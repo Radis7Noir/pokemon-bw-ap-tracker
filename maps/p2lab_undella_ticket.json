@@ -1,0 +1,14 @@
+[
+    {
+        "name": "route17_p2lab",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route17_p2lab_ssticket.png"
+    },
+    {
+        "name": "undellatown",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/undellatown_ssticket.png"
+    }
+]

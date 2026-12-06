@@ -164,7 +164,8 @@
     "name": "P2 Laboratory Outside Access",
     "access_rules": [
       "@Route 17 North Access",
-      "@P2 Laboratory Access"
+      "@P2 Laboratory Access",
+      "@Liberty Garden Access,add_ssticket_true"
     ]
   },
   {
@@ -290,7 +291,7 @@
   {
     "name": "Striaton Gym Access",
     "access_rules": [
-      "@Striaton City Near Gym Access"
+      "@Striaton City Near Gym Access,^$dark_area|striaton_gym"
     ]
   },
   {
@@ -343,7 +344,7 @@
     "access_rules": [
       "@Striaton City Access",
       "@Dreamyard North East Access,basementkey",
-      "@Dreamyard South Access,$strength"
+      "@Dreamyard South Access,$strength,dreamyard_boulder_south"
     ]
   },
   {
@@ -362,21 +363,22 @@
   {
     "name": "Dreamyard Basement Access",
     "access_rules": [
-      "@Dreamyard North East Access",
-      "@Dreamyard South Access"
+      "@Dreamyard North East Access,^$dark_area|dreamyard_basement",
+      "@Dreamyard South Access,^$dark_area|dreamyard_basement"
     ]
   },
   {
     "name": "Dreamyard Basement North West Access",
     "access_rules": [
-      "@Dreamyard South Access"
+      "@Dreamyard South Access,$breakable_rocks|dreamyard_basement_rocks_true,^$dark_area|dreamyard_basement"
     ]
   },
   {
     "name": "Dreamyard South Access",
     "access_rules": [
       "@Dreamyard Basement Access",
-      "@Dreamyard Basement North West Access"
+      "@Dreamyard Basement North West Access",
+      "@Dreamyard Entrance Access,$strength,dreamyard_boulder_north"
     ]
   },
   {
@@ -386,7 +388,7 @@
       "@Route 3 South Access",
       "@Route 3 Pokémon Day Care Access",
       "@Route 3 Kindergarten Access",
-      "@Wellspring Cave Entrance Access"
+      "@Wellspring Cave Entrance Access,^$dark_area|wellspring_cave_1f"
     ]
   },
   {
@@ -418,8 +420,9 @@
   {
     "name": "Wellspring Cave Entrance Access",
     "access_rules": [
-      "@Route 3 North Access",
-      "@Wellspring Cave Inner Access,$surf"
+      "@Route 3 North Access,^$dark_area|wellspring_cave_1f",
+      "@Wellspring Cave Inner Access,$surf",
+      "@Challenger's Cave B1F Access,$rock_smash,^$dark_area|wellspring_cave_1f,add_cave_connection_true"
     ]
   },
   {
@@ -432,13 +435,13 @@
   {
     "name": "Wellspring Cave B1F Entrance Access",
     "access_rules": [
-      "@Wellspring Cave Inner Access"
+      "@Wellspring Cave Inner Access,^$dark_area|wellspring_cave_1f"
     ]
   },
   {
     "name": "Wellspring Cave B1F Access",
     "access_rules": [
-      "@Wellspring Cave B1F Entrance Access,^$flash"
+      "@Wellspring Cave B1F Entrance Access,^$dark_area|wellspring_cave_b1f"
     ]
   },
   {
@@ -473,7 +476,7 @@
   {
     "name": "Nacrene Gym Access",
     "access_rules": [
-      "@Nacrene Museum Access"
+      "@Nacrene Museum Access,^$dark_area|nacrene_gym"
     ]
   },
   {
@@ -524,38 +527,50 @@
     "name": "Pinwheel Forest Outside Access",
     "access_rules": [
       "@Nacrene City Access",
-      "@Pinwheel Forest South Access"
+      "@Pinwheel Forest South Access,^$dark_area|pinwheel_forest"
     ]
   },
   {
     "name": "Pinwheel Forest South Access",
     "access_rules": [
-      "@Pinwheel Forest Outside Access",
-      "@Pinwheel Forest West Access,lootsack",
-      "@Pinwheel Forest West Access,defeatlenora"
+      "@Pinwheel Forest Outside Access,^$dark_area|pinwheel_forest",
+      "@Pinwheel Forest Center South Access,$pinwheel_forest_grunts_rule"
+    ]
+  },
+  {
+    "name": "Pinwheel Forest Center South Access",
+    "access_rules": [
+      "@Pinwheel Forest South Access,$pinwheel_forest_grunts_rule",
+      "@Pinwheel Forest West Access,$pinwheel_forest_plugin_rule",
+      "@Pinwheel Forest Center North Access,$pinwheel_forest_bridges_rule"
     ]
   },
   {
     "name": "Pinwheel Forest West Access",
     "access_rules": [
-      "@Pinwheel Forest South Access,lootsack",
-      "@Pinwheel Forest South Access,defeatlenora",
-      "@Pinwheel Forest North Access,dragonskull",
-      "@Pinwheel Forest East Access,helpdaycareman",
+      "@Pinwheel Forest Center South Access,$pinwheel_forest_plugin_rule",
       "@Pinwheel Forest East Access,$surf"
+    ]
+  },
+  {
+    "name": "Pinwheel Forest Center North Access",
+    "access_rules": [
+      "@Pinwheel Forest North Access,dragonskull",
+      "@Pinwheel Forest Center South Access,$pinwheel_forest_bridges_rule",
+      "@Pinwheel Forest West Access"
     ]
   },
   {
     "name": "Pinwheel Forest North Access",
     "access_rules": [
-      "@Pinwheel Forest West Access,dragonskull",
-      "@Skyarrow Bridge Entrance Access"
+      "@Pinwheel Forest Center North Access,dragonskull",
+      "@Skyarrow Bridge Entrance Access,^$dark_area|pinwheel_forest"
     ]
   },
   {
     "name": "Pinwheel Forest East Access",
     "access_rules": [
-      "@Pinwheel Forest West Access,helpdaycareman",
+      "@Pinwheel Forest Center North Access,helpdaycareman,$pinwheel_forest_plugin_rule",
       "@Pinwheel Forest North East Access,catchdefeatcobalion"
     ]
   },
@@ -563,19 +578,19 @@
     "name": "Pinwheel Forest North East Access",
     "access_rules": [
       "@Pinwheel Forest East Access,catchdefeatcobalion",
-      "@Rumination Field Access"
+      "@Rumination Field Access,$dark_area|pinwheel_forest"
     ]
   },
   {
     "name": "Rumination Field Access",
     "access_rules": [
-      "@Pinwheel Forest North East Access"
+      "@Pinwheel Forest North East Access,^$dark_area|pinwheel_forest"
     ]
   },
   {
     "name": "Skyarrow Bridge Entrance Access",
     "access_rules": [
-      "@Pinwheel Forest North Access",
+      "@Pinwheel Forest North Access,^$dark_area|pinwheel_forest",
       "@Skyarrow Bridge South Gate Access"
     ]
   },
@@ -858,7 +873,9 @@
     "name": "Liberty Garden Access",
     "access_rules": [
       "@Castelia City Liberty Pier Access,libertypass",
-      "@Liberty Garden Hallway Access"
+      "@Liberty Garden Hallway Access",
+      "@P2 Laboratory Outside Access,libertypass,add_ssticket_true",
+      "@Undella Town Access,libertypass,ssticket,add_ssticket_true"
     ]
   },
   {
@@ -1730,7 +1747,8 @@
       "@Mistralton City North House Access",
       "@Mistralton City East House Access,$not_starting_town|mistralton",
       "@Player's House Access,starting_town_mistralton",
-      "@Route 7 Access"
+      "@Route 7 Access",
+      "@Village Bridge Access,pass,add_pass_true"
     ]
   },
   {
@@ -2161,14 +2179,21 @@
   {
     "name": "Dragonspiral Tower 1F Access",
     "access_rules": [
-      "@Dragonspiral Tower Outside West Access,defeatbrycen",
-      "@Dragonspiral Tower 2F Access"
+      "@Dragonspiral Tower Outside West Access,defeatbrycen,^$dark_area|dragonspiral_tower",
+      "@Dragonspiral Tower 2F South Entrance Access"
+    ]
+  },
+  {
+    "name": "Dragonspiral Tower 2F South Entrance Access",
+    "access_rules": [
+      "@Dragonspiral Tower 1F Access",
+      "@Dragonspiral Tower 2F Access,$strength_boulder|dragonspiral_tower_extra_boulder_true"
     ]
   },
   {
     "name": "Dragonspiral Tower 2F Access",
     "access_rules": [
-      "@Dragonspiral Tower 1F Access",
+      "@Dragonspiral Tower 2F South Entrance Access,$strength_boulder|dragonspiral_tower_extra_boulder_true",
       "@Dragonspiral Tower 3F Access"
     ]
   },
@@ -2296,15 +2321,16 @@
   {
     "name": "Challenger's Cave 1F Access",
     "access_rules": [
-      "@Route 9 Near Challenger's cave Access",
-      "@Challenger's Cave B1F Near South Stairs Access"
+      "@Route 9 Near Challenger's cave Access,^$dark_area|challengers",
+      "@Challenger's Cave B1F Near South Stairs Access,^$dark_area|challengers"
     ]
   },
   {
     "name": "Challenger's Cave B1F Access",
     "access_rules": [
-      "@Challenger's Cave B1F Near South Stairs Access,^$flash",
-      "@Challenger's Cave B1F Near North Stairs Access,^$flash"
+      "@Challenger's Cave B1F Near South Stairs Access,^$dark_area|challengers",
+      "@Challenger's Cave B1F Near North Stairs Access,^$dark_area|challengers",
+      "@Wellspring Cave Entrance Access,$rock_smash,^$dark_area|challengers,add_cave_connection_true"
     ]
   },
   {
@@ -2377,7 +2403,8 @@
       "@Village Bridge Left House on Right Side Access",
       "@Village Bridge Middle House on Right Side Access",
       "@Village Bridge Right House on Right Side Access",
-      "@Village Bridge East Gate Access"
+      "@Village Bridge East Gate Access",
+      "@Mistralton City Access,pass,add_pass_true"
     ]
   },
   {
@@ -2485,23 +2512,26 @@
     "access_rules": [
       "@Lacunosa Town Access",
       "@Route 13 North East Access,$surf",
-      "@Route 13 North East Access,$strength",
+      "@Route 13 North East Access,$strength,route_13_vanilla_boulder",
       "@Route 13 West Access,$surf",
       "@Route 13 Center House Access",
-      "@Route 13 South Access,$surf"
+      "@Route 13 South Access,$surf,route_13_wingulls",
+      "@Route 13 South Access,route_13_no_wingulls"
     ]
   },
   {
     "name": "Route 13 South Access",
     "access_rules": [
-      "@Route 13 North Access,$surf",
-      "@Undella Town Gate Access"
+      "@Route 13 North Access,$surf,route_13_wingulls",
+      "@Route 13 North Access,route_13_no_wingulls",
+      "@Undella Town Gate Access,$breakable_rocks|route_13_rocks"
     ]
   },
   {
     "name": "Route 13 North East Access",
     "access_rules": [
       "@Route 13 North Access,$surf",
+      "@Route 13 North Access,$strength,route_13_boulder",
       "@Giant Chasm Outer Access"
     ]
   },
@@ -2569,7 +2599,7 @@
   {
     "name": "Giant Chasm Crater Snow Access",
     "access_rules": [
-      "@Giant Chasm Crater Access"
+      "@Giant Chasm Crater Access,$cut_trees|giant_chasm_cut_trees_true"
     ]
   },
   {
@@ -2590,7 +2620,8 @@
       "@Undella Town Left Small Villa Access",
       "@The Riches' Villa Access",
       "@Undella Bay Shore Access",
-      "@Route 14 Access"
+      "@Route 14 Access",
+      "@Liberty Garden Access,libertypass,ssticket,catchdefeatvictini,add_ssticket_true"
     ]
   },
   {
@@ -2602,7 +2633,7 @@
   {
     "name": "Undella Town Gate Access",
     "access_rules": [
-      "@Route 13 South Access",
+      "@Route 13 South Access,$breakable_rocks|route_13_rocks",
       "@Undella Town Access"
     ]
   },
@@ -3107,7 +3138,7 @@
   {
     "name": "Victory Road Entrance Access",
     "access_rules": [
-      "@Behind Badge Gate 8 Access",
+      "@Behind Badge Gate 8 Access,^$dark_area|victory_road",
       "@Victory Road Outside 1F Center Access"
     ]
   },
@@ -3307,11 +3338,18 @@
     ]
   },
   {
-    "name": "Victory Road 4F Left Cave West Access",
+    "name": "Victory Road 4F Left Cave Southwest Access",
     "access_rules": [
       "@Victory Road 3F Left Cave South Access",
-      "@Victory Road 5F Cave Access",
+      "@Victory Road 4F Left Cave West Access,$strength_boulder|victory_road_4f_boulder_strength",
       "@Victory Road 4F Left Cave East Access"
+    ]
+  },
+  {
+    "name": "Victory Road 4F Left Cave West Access",
+    "access_rules": [
+      "@Victory Road 4F Left Cave Southwest Access,$strength_boulder|victory_road_4f_boulder_strength",
+      "@Victory Road 5F Cave Access"
     ]
   },
   {

@@ -57,6 +57,48 @@ SLOT_CODES = {
             ["Undella Town"]    = 11,
         }
     },
+    hm_badge_requirement = { code = { "hm01cut", "hm03surf", "hm04strength", "hm05waterfall", "hm06dive", "tm94rocksmash" } },
+    hm_without_teaching = { code = "hm_no_teaching" },
+    add_cave_connection = { code = "add_cave_connection" },
+    add_pass = { code = "add_pass" },
+    add_ss_ticket = { code = "add_ssticket" },
+    dragonspiral_tower_extra_boulder = { code = "dragonspiral_tower_extra_boulder" },
+    dreamyard_basement_rocks = { code = "dreamyard_basement_rocks" },
+    giant_chasm_cut_trees = { code = "giant_chasm_cut_trees" },
+    dreamyard_boulder = {
+        code = "dreamyard_boulder",
+        mapping = {
+            ["south"] = 0,
+            ["north"] = 1,
+        }
+    },
+    pinwheel_forest_access = {
+        code = "pinwheel_forest_access",
+        mapping = {
+            ["loot_sack_or_lenora"] = 0,
+            ["loot_sack_or_cut"]    = 1,
+            ["loot_sack"]           = 2,
+        }
+    },
+    route_13_roadblocks = {
+        code = "route_13_roadblocks",
+        mapping = {
+            ["vanilla"]                = 0,
+            ["wingulls"]               = 1,
+            ["wingulls_boulder"]       = 2,
+            ["wingulls_boulder_rocks"] = 3,
+            ["boulder_rocks"]          = 4,
+            ["boulder"]                = 5,
+            ["rocks"]                  = 6,
+        }
+    },
+    victory_road_4f_boulder = {
+        code = "victory_road_4f_boulder",
+        mapping = {
+            ["vanilla"]           = 0,
+            ["strength_required"] = 1,
+        }
+    },
 }
 
 LIST_CODES = {
@@ -134,10 +176,43 @@ LIST_CODES = {
             ["Giant Chasm"]                 = "dark_areas_giant_chasm",
         }
     },
+    cynthia_requirement = {
+        values = {
+            ["Post-Ghetsis"] = "cynthia_ghetsis_requirement",
+        }
+    },
 }
 
-DEFAULT_DARK_AREAS = {
-    ["Wellspring Cave B1F"] = true,
-    ["Mistralton Cave"]     = true,
-    ["Challengers Cave"]    = true,
+DICT_CODES = {
+    requirement_counts = {
+        ["Cynthia Badges"] = { "cynthia_badges_count", "cynthia_requirement", "Badges" },
+        ["Cynthia Gyms"]   = { "cynthia_gyms_count",   "cynthia_requirement", "Gyms" },
+    }
+}
+
+COUNT_CODES = {
+    dexsanity = "dexsanity",
+    seensanity = "seensanity",
+    shinysanity = "shinysanity",
+    formsanity = "formsanity",
+    shinyformsanity = "shinyformsanity",
+}
+
+SLOT_DEFAULT = {
+    hm_badge_requirement             = false,
+    hm_without_teaching              = false,
+    add_cave_connection              = false,
+    add_pass                         = false,
+    add_ss_ticket                    = false,
+    dragonspiral_tower_extra_boulder = false,
+    dreamyard_basement_rocks         = false,
+    giant_chasm_cut_trees            = false,
+    dreamyard_boulder                = "south",
+    pinwheel_forest_access           = "loot_sack_or_lenora",
+    route_13_roadblocks              = "vanilla",
+    victory_road_4f_boulder          = "vanilla",
+    starting_town                    = "Nuvema Town",
+    dark_areas                       = { "Wellspring Cave B1F", "Mistralton Cave", "Challengers Cave" },
+    cynthia_requirement              = {},
+    requirement_counts               = { ["Cynthia Badges"] = 0, ["Cynthia Gyms"] = 0 },
 }

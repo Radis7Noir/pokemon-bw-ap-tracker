@@ -1,0 +1,8 @@
+[
+    {
+        "name": "villagebridge",
+        "location_size": 21,
+        "location_border_thickness": 3,
+        "img": "images/maps/villagebridge_pass.png"
+    }
+]

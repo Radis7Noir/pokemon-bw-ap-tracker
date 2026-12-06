@@ -23,20 +23,6 @@ function dive()
     or (has("hm06dive") and has("legendbadge"))
 end
 
-function can_rock_smash()
-	return has("free_rocksmash")
-	or (has("tm94rocksmash") and has("basicbadge"))
-end
-
-function rock_smash()
-    if has("add_rocksmash_false") then
-        return AccessibilityLevel.Normal
-	else
-		return has("free_rocksmash")
-		or (has("tm94rocksmash") and has("basicbadge"))
-	end
-end
-
 function flash()
     if has("require_flash_false") then
         return AccessibilityLevel.Normal
@@ -45,15 +31,48 @@ function flash()
     end
 end
 
-function hidden()
-    if has("require_dowsingmchn_false") then
+function rock_smash()
+	return has("free_rocksmash")
+	or (has("tm94rocksmash") and has("basicbadge"))
+end
+
+function cut_trees(option)
+    if not has(option) then
         return AccessibilityLevel.Normal
-    else
-        return has("dowsingmchn") and AccessibilityLevel.Normal or AccessibilityLevel.SequenceBreak
     end
+    return cut()
+end
+
+function strength_boulder(option)
+    if not has(option) then
+        return AccessibilityLevel.Normal
+    end
+    return strength()
+end
+
+function breakable_rocks(option)
+    if not has(option) then
+        return AccessibilityLevel.Normal
+    end
+    return rock_smash()
+end
+
+function dark_area(area)
+    if not has("dark_areas_" .. area .. "_true") then
+        return AccessibilityLevel.Normal
+    end
+    return flash()
+end
+
+function hidden()
+    if has("require_dowsingmchn_false") or has("dowsingmchn") then
+        return AccessibilityLevel.Normal
+    end
+    return has("require_dowsingmchn_forced") and AccessibilityLevel.None or AccessibilityLevel.SequenceBreak
 end
 
 function season(season)
+    local nimbasa = Tracker:FindObjectForCode("@Nimbasa City Access").AccessibilityLevel
     if has("season_control_vanilla") then
         return AccessibilityLevel.SequenceBreak
     end
@@ -64,19 +83,20 @@ function season(season)
     elseif has("season_control_randomized") and not has(season) then
         return AccessibilityLevel.None
     end
-    if Tracker:FindObjectForCode("@Nimbasa City Access").AccessibilityLevel == AccessibilityLevel.Normal then
+    if nimbasa == AccessibilityLevel.Normal then
         return AccessibilityLevel.Normal
     end
     if season == "not_winter" and not has("starting_season_winter") then
-        return AccessibilityLevel.SequenceBreak
+        return AccessibilityLevel.Normal
     end
     if has("starting_season_" .. season) then
-        return AccessibilityLevel.SequenceBreak
+        return AccessibilityLevel.Normal
     end
-    return AccessibilityLevel.None
+    return math.min(nimbasa, AccessibilityLevel.SequenceBreak)
 end
 
 function season_region(season)
+    local nimbasa = Tracker:FindObjectForCode("@Nimbasa City Access").AccessibilityLevel
     if has("season_control_vanilla") then
         return AccessibilityLevel.Normal
     end
@@ -87,16 +107,16 @@ function season_region(season)
     elseif has("season_control_randomized") and not has(season) then
         return AccessibilityLevel.None
     end
-    if Tracker:FindObjectForCode("@Nimbasa City Access").AccessibilityLevel == AccessibilityLevel.Normal then
+    if nimbasa == AccessibilityLevel.Normal then
         return AccessibilityLevel.Normal
     end
     if season == "not_winter" and not has("starting_season_winter") then
-        return AccessibilityLevel.SequenceBreak
+        return AccessibilityLevel.Normal
     end
     if has("starting_season_" .. season) then
-        return AccessibilityLevel.SequenceBreak
+        return AccessibilityLevel.Normal
     end
-    return AccessibilityLevel.None
+    return math.min(nimbasa, AccessibilityLevel.SequenceBreak)
 end
 
 function winter()
@@ -128,9 +148,62 @@ function badges()
     Tracker:ProviderCountForCode("legendbadge")
 end
 
+function gyms()
+    local opelucidgym = has("pokemon_black") and "defeatdrayden" or "defeatiris"
+    return
+    Tracker:ProviderCountForCode("defeatstriatongym") +
+    Tracker:ProviderCountForCode("defeatlenora") +
+    Tracker:ProviderCountForCode("defeatburgh") +
+    Tracker:ProviderCountForCode("defeatelesa") +
+    Tracker:ProviderCountForCode("defeatclay") +
+    Tracker:ProviderCountForCode("defeatskyla") +
+    Tracker:ProviderCountForCode("defeatbrycen") +
+    Tracker:ProviderCountForCode(opelucidgym)
+end
+
+function cynthia_requirements()
+    local badge_count = Tracker:FindObjectForCode("cynthia_badges_count").CurrentStage
+    local gym_count = Tracker:FindObjectForCode("cynthia_gyms_count").CurrentStage
+
+    if badges() < badge_count then
+        return false
+    end
+    if gyms() < gym_count then
+        return false
+    end
+    if has("cynthia_ghetsis_requirement_true") and not has("defeatghetsis") then
+        return false
+    end
+    return true
+end
+
 function not_starting_town(town)
     return not has("starting_town_"..town)
 end
+
+function pinwheel_forest_grunts_rule()
+    if has("pinwheel_forest_access_lenora") then
+        return has("lootsack") or has("defeatlenora")
+    elseif has("pinwheel_forest_access_sack") then
+        return has("lootsack")
+    end
+    return true
+end
+
+function pinwheel_forest_plugin_rule()
+    if has("pinwheel_forest_access_cut") then
+        return has("lootsack")
+    end
+    return true
+end
+
+function pinwheel_forest_bridges_rule()
+    if has("pinwheel_forest_access_cut") then
+        return cut()
+    end
+    return true
+end
+
 
 --function deerling()
 --    if not has("caught_585") then
