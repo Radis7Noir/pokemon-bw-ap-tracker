@@ -8032,11 +8032,10 @@
                         "chest_unopened_img": "images/events/dwebble.png",
                         "chest_opened_img": "images/events/cleared/dwebble_cleared.png",
                         "access_rules": [
-                            "$can_rock_smash,^$static_encounter"
+                            "@Route 13 South Access,$breakable_rocks|route_13_rocks,^$static_encounter"
                         ],
                         "visibility_rules": [
-                            "add_rocksmash_true,show_mons,show_statics",
-                            "add_rocksmash_musharna,show_mons,show_statics"
+                            "route_13_rocks,show_mons,show_statics"
                         ]
                     },
                     {
@@ -9778,10 +9777,10 @@
                         "chest_unopened_img": "images/events/dwebble.png",
                         "chest_opened_img": "images/events/cleared/dwebble_cleared.png",
                         "access_rules": [
-                            "@Dreamyard Basement Access,$can_rock_smash,^$static_encounter"
+                            "@Dreamyard Basement North West Access,$breakable_rocks|dreamyard_basement_rocks_true,^$static_encounter"
                         ],
                         "visibility_rules": [
-                            "add_rocksmash_musharna,show_mons,show_statics"
+                            "dreamyard_basement_rocks_true,show_mons,show_statics"
                         ]
                     },
                     {

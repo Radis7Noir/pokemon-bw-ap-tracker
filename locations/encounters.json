@@ -1296,10 +1296,6 @@
                     {
                         "name": "Rod Phenomena",
                         "ref": "Unova Locations/Route 13/Rod Phenomena"
-                    },
-                    {
-                        "name": "Rock Smash Dwebble",
-                        "ref": "Unova Locations/Route 13/Rock Smash Dwebble"
                     }
                 ],
                 "map_locations": [
@@ -1595,10 +1591,6 @@
                     {
                         "name": "Dark Grass Encounters",
                         "ref": "Unova Locations/Dreamyard/Basement - Dark Grass Encounters"
-                    },
-                    {
-                        "name": "Rock Smash Dwebble",
-                        "ref": "Unova Locations/Dreamyard/Basement - Rock Smash Dwebble"
                     }
                 ],
                 "map_locations": [
@@ -1638,10 +1630,6 @@
                     {
                         "name": "Rod Phenomena",
                         "ref": "Unova Locations/Wellspring Cave/1F - Rod Phenomena"
-                    },
-                    {
-                        "name": "Rock Smash Dwebble",
-                        "ref": "Unova Locations/Wellspring Cave/1F - Rock Smash Dwebble"
                     }
                 ],
                 "map_locations": [
@@ -3177,10 +3165,6 @@
                     {
                         "name": "Land Phenomena",
                         "ref": "Unova Locations/Challenger's Cave/B1F - Land Phenomena"
-                    },
-                    {
-                        "name": "Rock Smash Dwebble",
-                        "ref": "Unova Locations/Challenger's Cave/B1F - Rock Smash Dwebble"
                     }
                 ],
                 "map_locations": [

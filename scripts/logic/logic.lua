@@ -36,6 +36,10 @@ function rock_smash()
 	or (has("tm94rocksmash") and has("basicbadge"))
 end
 
+function tm94_requirement(stage)
+    return Tracker:FindObjectForCode("tm94rocksmash").CurrentStage == tonumber(stage)
+end
+
 function cut_trees(option)
     if not has(option) then
         return AccessibilityLevel.Normal
