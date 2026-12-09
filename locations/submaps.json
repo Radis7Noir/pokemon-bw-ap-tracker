@@ -17101,8 +17101,8 @@
                 "map_locations": [
                     {
                         "map": "victoryroad4f",
-                        "x": 330,
-                        "y": 586
+                        "x": 280,
+                        "y": 497
                     }
                 ]
             },
@@ -17117,8 +17117,8 @@
                 "map_locations": [
                     {
                         "map": "victoryroad4f",
-                        "x": 1080,
-                        "y": 296
+                        "x": 904,
+                        "y": 247
                     }
                 ]
             },
@@ -17133,8 +17133,8 @@
                 "map_locations": [
                     {
                         "map": "victoryroad4f",
-                        "x": 1008,
-                        "y": 92
+                        "x": 840,
+                        "y": 74
                     }
                 ]
             },
@@ -17149,8 +17149,8 @@
                 "map_locations": [
                     {
                         "map": "victoryroad4f",
-                        "x": 128,
-                        "y": 452
+                        "x": 104,
+                        "y": 381
                     }
                 ]
             },
@@ -17165,8 +17165,15 @@
                 "map_locations": [
                     {
                         "map": "victoryroad4f",
-                        "x": 238,
-                        "y": 539
+                        "x": 200,
+                        "y": 455,
+                        "restrict_visibility_rules": ["victory_road_4f_boulder_vanilla"]
+                    },
+                    {
+                        "map": "victoryroad4f",
+                        "x": 168,
+                        "y": 468,
+                        "restrict_visibility_rules": ["victory_road_4f_boulder_strength"]
                     }
                 ]
             },
@@ -17181,8 +17188,8 @@
                 "map_locations": [
                     {
                         "map": "victoryroad4f",
-                        "x": 604,
-                        "y": 539
+                        "x": 504,
+                        "y": 406
                     }
                 ]
             },
@@ -17197,8 +17204,8 @@
                 "map_locations": [
                     {
                         "map": "victoryroad4f",
-                        "x": 1006,
-                        "y": 339
+                        "x": 840,
+                        "y": 283
                     }
                 ]
             },
@@ -19217,7 +19224,39 @@
                     {
                         "map": "tubelinebridge",
                         "x": 164,
-                        "y": 134
+                        "y": 141
+                    }
+                ]
+            },
+            {
+                "name": "Biker Morgann",
+                "sections": [
+                    {
+                        "name": "Biker Morgann (Seensanity)",
+                        "ref": "Unova Locations/Tubeline Bridge/Biker Morgann (Seensanity)"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "tubelinebridge",
+                        "x": 128,
+                        "y": 182
+                    }
+                ]
+            },
+            {
+                "name": "Biker Jeremy",
+                "sections": [
+                    {
+                        "name": "Biker Jeremy (Seensanity)",
+                        "ref": "Unova Locations/Tubeline Bridge/Biker Jeremy (Seensanity)"
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "tubelinebridge",
+                        "x": 246,
+                        "y": 160
                     }
                 ]
             },
@@ -19931,40 +19970,6 @@
                 ]
             },
             {
-                "name": "\u200b\u200b\u200bPinwheel Forest East Roadblock",
-                "access_rules": [
-                    "lootsack",
-                    "defeatlenora"
-                ],
-                "sections": [
-                    {
-                        "name": "Obtain the Loot Sack to go further",
-                        "hosted_item": "lootsack",
-                        "visibility_rules": [
-                            "show_items,pinwheel_forest_access_cut"
-                        ]
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "pinwheelforest",
-                        "x": 1016,
-                        "y": 705,
-                        "force_invisibility_rules": [
-                            "lootsack"
-                        ]
-                    },
-                    {
-                        "map": "pinwheelforest",
-                        "x": 1274,
-                        "y": 350,
-                        "force_invisibility_rules": [
-                            "lootsack"
-                        ]
-                    }
-                ]
-            },
-            {
                 "name": "\u200b\u200b\u200bPinwheel Forest Roadblock",
                 "access_rules": [
                     "lootsack"
@@ -19989,8 +19994,8 @@
                     },
                     {
                         "map": "pinwheelforest",
-                        "x": 1272,
-                        "y": 350,
+                        "x": 1206,
+                        "y": 392,
                         "force_invisibility_rules": [
                             "lootsack"
                         ]
@@ -20423,29 +20428,6 @@
                         "x": 328,
                         "y": 504,
                         "force_invisibility_rules": ["gbsounds"]
-                    }
-                ]
-            },
-            {
-                "name": "\u200bRoute 16 Roadblock",
-                "access_rules": [
-                    "bluecard"
-                ],
-                "sections": [
-                    {
-                        "name": "Obtain the Blue Card to go further",
-                        "hosted_item": "bluecard",
-                        "visibility_rules": [
-                            "show_items"
-                        ]
-                    }
-                ],
-                "map_locations": [
-                    {
-                        "map": "route16",
-                        "x": 872,
-                        "y": 250,
-                        "force_invisibility_rules": ["bluecard"]
                     }
                 ]
             },

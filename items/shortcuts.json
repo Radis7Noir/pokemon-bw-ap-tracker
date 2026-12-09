@@ -4,5 +4,3893 @@
         "type": "toggle",
         "codes": "pokesearch_0_0_1"
 
+    },
+    {
+        "name": "Ivysaur Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_0_2"
+
+    },
+    {
+        "name": "Venusaur Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_0_3"
+
+    },
+    {
+        "name": "Charmander Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_0_4"
+
+    },
+    {
+        "name": "Charmeleon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_0_5"
+
+    },
+    {
+        "name": "Charizard Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_0_6"
+
+    },
+    {
+        "name": "Squirtle Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_0_7"
+
+    },
+    {
+        "name": "Wartortle Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_0_8"
+
+    },
+    {
+        "name": "Blastoise Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_0_9"
+
+    },
+    {
+        "name": "Caterpie Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_1_0"
+
+    },
+    {
+        "name": "Metapod Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_1_1"
+
+    },
+    {
+        "name": "Butterfree Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_1_2"
+
+    },
+    {
+        "name": "Weedle Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_1_3"
+
+    },
+    {
+        "name": "Kakuna Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_1_4"
+
+    },
+    {
+        "name": "Beedrill Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_1_5"
+
+    },
+    {
+        "name": "Pidgey Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_1_6"
+
+    },
+    {
+        "name": "Pidgeotto Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_1_7"
+
+    },
+    {
+        "name": "Pidgeot Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_1_8"
+
+    },
+    {
+        "name": "Rattata Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_1_9"
+
+    },
+    {
+        "name": "Raticate Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_2_0"
+
+    },
+    {
+        "name": "Spearow Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_2_1"
+
+    },
+    {
+        "name": "Fearow Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_2_2"
+
+    },
+    {
+        "name": "Ekans Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_2_3"
+
+    },
+    {
+        "name": "Arbok Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_2_4"
+
+    },
+    {
+        "name": "Pikachu Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_2_5"
+
+    },
+    {
+        "name": "Raichu Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_2_6"
+
+    },
+    {
+        "name": "Sandshrew Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_2_7"
+
+    },
+    {
+        "name": "Sandslash Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_2_8"
+
+    },
+    {
+        "name": "Nidoran♀ Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_2_9"
+
+    },
+    {
+        "name": "Nidorina Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_3_0"
+
+    },
+    {
+        "name": "Nidoqueen Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_3_1"
+
+    },
+    {
+        "name": "Nidoran♂ Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_3_2"
+
+    },
+    {
+        "name": "Nidorino Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_3_3"
+
+    },
+    {
+        "name": "Nidoking Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_3_4"
+
+    },
+    {
+        "name": "Clefairy Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_3_5"
+
+    },
+    {
+        "name": "Clefable Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_3_6"
+
+    },
+    {
+        "name": "Vulpix Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_3_7"
+
+    },
+    {
+        "name": "Ninetales Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_3_8"
+
+    },
+    {
+        "name": "Jigglypuff Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_3_9"
+
+    },
+    {
+        "name": "Wigglytuff Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_4_0"
+
+    },
+    {
+        "name": "Zubat Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_4_1"
+
+    },
+    {
+        "name": "Golbat Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_4_2"
+
+    },
+    {
+        "name": "Oddish Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_4_3"
+
+    },
+    {
+        "name": "Gloom Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_4_4"
+
+    },
+    {
+        "name": "Vileplume Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_4_5"
+
+    },
+    {
+        "name": "Paras Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_4_6"
+
+    },
+    {
+        "name": "Parasect Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_4_7"
+
+    },
+    {
+        "name": "Venonat Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_4_8"
+
+    },
+    {
+        "name": "Venomoth Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_4_9"
+
+    },
+    {
+        "name": "Diglett Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_5_0"
+
+    },
+    {
+        "name": "Dugtrio Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_5_1"
+
+    },
+    {
+        "name": "Meowth Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_5_2"
+
+    },
+    {
+        "name": "Persian Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_5_3"
+
+    },
+    {
+        "name": "Psyduck Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_5_4"
+
+    },
+    {
+        "name": "Golduck Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_5_5"
+
+    },
+    {
+        "name": "Mankey Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_5_6"
+
+    },
+    {
+        "name": "Primeape Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_5_7"
+
+    },
+    {
+        "name": "Growlithe Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_5_8"
+
+    },
+    {
+        "name": "Arcanine Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_5_9"
+
+    },
+    {
+        "name": "Poliwag Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_6_0"
+
+    },
+    {
+        "name": "Poliwhirl Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_6_1"
+
+    },
+    {
+        "name": "Poliwrath Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_6_2"
+
+    },
+    {
+        "name": "Abra Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_6_3"
+
+    },
+    {
+        "name": "Kadabra Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_6_4"
+
+    },
+    {
+        "name": "Alakazam Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_6_5"
+
+    },
+    {
+        "name": "Machop Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_6_6"
+
+    },
+    {
+        "name": "Machoke Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_6_7"
+
+    },
+    {
+        "name": "Machamp Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_6_8"
+
+    },
+    {
+        "name": "Bellsprout Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_6_9"
+
+    },
+    {
+        "name": "Weepinbell Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_7_0"
+
+    },
+    {
+        "name": "Victreebel Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_7_1"
+
+    },
+    {
+        "name": "Tentacool Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_7_2"
+
+    },
+    {
+        "name": "Tentacruel Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_7_3"
+
+    },
+    {
+        "name": "Geodude Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_7_4"
+
+    },
+    {
+        "name": "Graveler Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_7_5"
+
+    },
+    {
+        "name": "Golem Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_7_6"
+
+    },
+    {
+        "name": "Ponyta Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_7_7"
+
+    },
+    {
+        "name": "Rapidash Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_7_8"
+
+    },
+    {
+        "name": "Slowpoke Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_7_9"
+
+    },
+    {
+        "name": "Slowbro Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_8_0"
+
+    },
+    {
+        "name": "Magnemite Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_8_1"
+
+    },
+    {
+        "name": "Magneton Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_8_2"
+
+    },
+    {
+        "name": "Farfetch'd Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_8_3"
+
+    },
+    {
+        "name": "Doduo Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_8_4"
+
+    },
+    {
+        "name": "Dodrio Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_8_5"
+
+    },
+    {
+        "name": "Seel Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_8_6"
+
+    },
+    {
+        "name": "Dewgong Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_8_7"
+
+    },
+    {
+        "name": "Grimer Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_8_8"
+
+    },
+    {
+        "name": "Muk Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_8_9"
+
+    },
+    {
+        "name": "Shellder Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_9_0"
+
+    },
+    {
+        "name": "Cloyster Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_9_1"
+
+    },
+    {
+        "name": "Gastly Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_9_2"
+
+    },
+    {
+        "name": "Haunter Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_9_3"
+
+    },
+    {
+        "name": "Gengar Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_9_4"
+
+    },
+    {
+        "name": "Onix Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_9_5"
+
+    },
+    {
+        "name": "Drowzee Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_9_6"
+
+    },
+    {
+        "name": "Hypno Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_9_7"
+
+    },
+    {
+        "name": "Krabby Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_9_8"
+
+    },
+    {
+        "name": "Kingler Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_0_9_9"
+
+    },
+    {
+        "name": "Voltorb Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_0_0"
+
+    },
+    {
+        "name": "Electrode Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_0_1"
+
+    },
+    {
+        "name": "Exeggcute Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_0_2"
+
+    },
+    {
+        "name": "Exeggutor Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_0_3"
+
+    },
+    {
+        "name": "Cubone Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_0_4"
+
+    },
+    {
+        "name": "Marowak Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_0_5"
+
+    },
+    {
+        "name": "Hitmonlee Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_0_6"
+
+    },
+    {
+        "name": "Hitmonchan Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_0_7"
+
+    },
+    {
+        "name": "Lickitung Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_0_8"
+
+    },
+    {
+        "name": "Koffing Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_0_9"
+
+    },
+    {
+        "name": "Weezing Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_1_0"
+
+    },
+    {
+        "name": "Rhyhorn Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_1_1"
+
+    },
+    {
+        "name": "Rhydon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_1_2"
+
+    },
+    {
+        "name": "Chansey Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_1_3"
+
+    },
+    {
+        "name": "Tangela Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_1_4"
+
+    },
+    {
+        "name": "Kangaskhan Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_1_5"
+
+    },
+    {
+        "name": "Horsea Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_1_6"
+
+    },
+    {
+        "name": "Seadra Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_1_7"
+
+    },
+    {
+        "name": "Goldeen Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_1_8"
+
+    },
+    {
+        "name": "Seaking Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_1_9"
+
+    },
+    {
+        "name": "Staryu Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_2_0"
+
+    },
+    {
+        "name": "Starmie Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_2_1"
+
+    },
+    {
+        "name": "Mr. Mime Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_2_2"
+
+    },
+    {
+        "name": "Scyther Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_2_3"
+
+    },
+    {
+        "name": "Jynx Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_2_4"
+
+    },
+    {
+        "name": "Electabuzz Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_2_5"
+
+    },
+    {
+        "name": "Magmar Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_2_6"
+
+    },
+    {
+        "name": "Pinsir Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_2_7"
+
+    },
+    {
+        "name": "Tauros Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_2_8"
+
+    },
+    {
+        "name": "Magikarp Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_2_9"
+
+    },
+    {
+        "name": "Gyarados Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_3_0"
+
+    },
+    {
+        "name": "Lapras Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_3_1"
+
+    },
+    {
+        "name": "Ditto Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_3_2"
+
+    },
+    {
+        "name": "Eevee Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_3_3"
+
+    },
+    {
+        "name": "Vaporeon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_3_4"
+
+    },
+    {
+        "name": "Jolteon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_3_5"
+
+    },
+    {
+        "name": "Flareon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_3_6"
+
+    },
+    {
+        "name": "Porygon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_3_7"
+
+    },
+    {
+        "name": "Omanyte Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_3_8"
+
+    },
+    {
+        "name": "Omastar Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_3_9"
+
+    },
+    {
+        "name": "Kabuto Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_4_0"
+
+    },
+    {
+        "name": "Kabutops Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_4_1"
+
+    },
+    {
+        "name": "Aerodactyl Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_4_2"
+
+    },
+    {
+        "name": "Snorlax Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_4_3"
+
+    },
+    {
+        "name": "Articuno Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_4_4"
+
+    },
+    {
+        "name": "Zapdos Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_4_5"
+
+    },
+    {
+        "name": "Moltres Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_4_6"
+
+    },
+    {
+        "name": "Dratini Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_4_7"
+
+    },
+    {
+        "name": "Dragonair Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_4_8"
+
+    },
+    {
+        "name": "Dragonite Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_4_9"
+
+    },
+    {
+        "name": "Mewtwo Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_5_0"
+
+    },
+    {
+        "name": "Mew Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_5_1"
+
+    },
+    {
+        "name": "Chikorita Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_5_2"
+
+    },
+    {
+        "name": "Bayleef Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_5_3"
+
+    },
+    {
+        "name": "Meganium Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_5_4"
+
+    },
+    {
+        "name": "Cyndaquil Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_5_5"
+
+    },
+    {
+        "name": "Quilava Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_5_6"
+
+    },
+    {
+        "name": "Typhlosion Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_5_7"
+
+    },
+    {
+        "name": "Totodile Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_5_8"
+
+    },
+    {
+        "name": "Croconaw Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_5_9"
+
+    },
+    {
+        "name": "Feraligatr Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_6_0"
+
+    },
+    {
+        "name": "Sentret Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_6_1"
+
+    },
+    {
+        "name": "Furret Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_6_2"
+
+    },
+    {
+        "name": "Hoothoot Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_6_3"
+
+    },
+    {
+        "name": "Noctowl Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_6_4"
+
+    },
+    {
+        "name": "Ledyba Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_6_5"
+
+    },
+    {
+        "name": "Ledian Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_6_6"
+
+    },
+    {
+        "name": "Spinarak Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_6_7"
+
+    },
+    {
+        "name": "Ariados Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_6_8"
+
+    },
+    {
+        "name": "Crobat Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_6_9"
+
+    },
+    {
+        "name": "Chinchou Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_7_0"
+
+    },
+    {
+        "name": "Lanturn Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_7_1"
+
+    },
+    {
+        "name": "Pichu Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_7_2"
+
+    },
+    {
+        "name": "Cleffa Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_7_3"
+
+    },
+    {
+        "name": "Igglybuff Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_7_4"
+
+    },
+    {
+        "name": "Togepi Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_7_5"
+
+    },
+    {
+        "name": "Togetic Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_7_6"
+
+    },
+    {
+        "name": "Natu Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_7_7"
+
+    },
+    {
+        "name": "Xatu Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_7_8"
+
+    },
+    {
+        "name": "Mareep Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_7_9"
+
+    },
+    {
+        "name": "Flaaffy Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_8_0"
+
+    },
+    {
+        "name": "Ampharos Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_8_1"
+
+    },
+    {
+        "name": "Bellossom Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_8_2"
+
+    },
+    {
+        "name": "Marill Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_8_3"
+
+    },
+    {
+        "name": "Azumarill Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_8_4"
+
+    },
+    {
+        "name": "Sudowoodo Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_8_5"
+
+    },
+    {
+        "name": "Politoed Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_8_6"
+
+    },
+    {
+        "name": "Hoppip Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_8_7"
+
+    },
+    {
+        "name": "Skiploom Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_8_8"
+
+    },
+    {
+        "name": "Jumpluff Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_8_9"
+
+    },
+    {
+        "name": "Aipom Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_9_0"
+
+    },
+    {
+        "name": "Sunkern Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_9_1"
+
+    },
+    {
+        "name": "Sunflora Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_9_2"
+
+    },
+    {
+        "name": "Yanma Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_9_3"
+
+    },
+    {
+        "name": "Wooper Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_9_4"
+
+    },
+    {
+        "name": "Quagsire Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_9_5"
+
+    },
+    {
+        "name": "Espeon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_9_6"
+
+    },
+    {
+        "name": "Umbreon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_9_7"
+
+    },
+    {
+        "name": "Murkrow Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_9_8"
+
+    },
+    {
+        "name": "Slowking Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_1_9_9"
+
+    },
+    {
+        "name": "Misdreavus Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_0_0"
+
+    },
+    {
+        "name": "Unown Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_0_1"
+
+    },
+    {
+        "name": "Wobbuffet Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_0_2"
+
+    },
+    {
+        "name": "Girafarig Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_0_3"
+
+    },
+    {
+        "name": "Pineco Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_0_4"
+
+    },
+    {
+        "name": "Forretress Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_0_5"
+
+    },
+    {
+        "name": "Dunsparce Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_0_6"
+
+    },
+    {
+        "name": "Gligar Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_0_7"
+
+    },
+    {
+        "name": "Steelix Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_0_8"
+
+    },
+    {
+        "name": "Snubbull Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_0_9"
+
+    },
+    {
+        "name": "Granbull Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_1_0"
+
+    },
+    {
+        "name": "Qwilfish Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_1_1"
+
+    },
+    {
+        "name": "Scizor Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_1_2"
+
+    },
+    {
+        "name": "Shuckle Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_1_3"
+
+    },
+    {
+        "name": "Heracross Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_1_4"
+
+    },
+    {
+        "name": "Sneasel Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_1_5"
+
+    },
+    {
+        "name": "Teddiursa Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_1_6"
+
+    },
+    {
+        "name": "Ursaring Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_1_7"
+
+    },
+    {
+        "name": "Slugma Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_1_8"
+
+    },
+    {
+        "name": "Magcargo Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_1_9"
+
+    },
+    {
+        "name": "Swinub Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_2_0"
+
+    },
+    {
+        "name": "Piloswine Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_2_1"
+
+    },
+    {
+        "name": "Corsola Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_2_2"
+
+    },
+    {
+        "name": "Remoraid Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_2_3"
+
+    },
+    {
+        "name": "Octillery Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_2_4"
+
+    },
+    {
+        "name": "Delibird Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_2_5"
+
+    },
+    {
+        "name": "Mantine Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_2_6"
+
+    },
+    {
+        "name": "Skarmory Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_2_7"
+
+    },
+    {
+        "name": "Houndour Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_2_8"
+
+    },
+    {
+        "name": "Houndoom Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_2_9"
+
+    },
+    {
+        "name": "Kingdra Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_3_0"
+
+    },
+    {
+        "name": "Phanpy Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_3_1"
+
+    },
+    {
+        "name": "Donphan Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_3_2"
+
+    },
+    {
+        "name": "Porygon2 Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_3_3"
+
+    },
+    {
+        "name": "Stantler Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_3_4"
+
+    },
+    {
+        "name": "Smeargle Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_3_5"
+
+    },
+    {
+        "name": "Tyrogue Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_3_6"
+
+    },
+    {
+        "name": "Hitmontop Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_3_7"
+
+    },
+    {
+        "name": "Smoochum Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_3_8"
+
+    },
+    {
+        "name": "Elekid Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_3_9"
+
+    },
+    {
+        "name": "Magby Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_4_0"
+
+    },
+    {
+        "name": "Miltank Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_4_1"
+
+    },
+    {
+        "name": "Blissey Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_4_2"
+
+    },
+    {
+        "name": "Raikou Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_4_3"
+
+    },
+    {
+        "name": "Entei Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_4_4"
+
+    },
+    {
+        "name": "Suicune Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_4_5"
+
+    },
+    {
+        "name": "Larvitar Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_4_6"
+
+    },
+    {
+        "name": "Pupitar Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_4_7"
+
+    },
+    {
+        "name": "Tyranitar Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_4_8"
+
+    },
+    {
+        "name": "Lugia Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_4_9"
+
+    },
+    {
+        "name": "Ho-Oh Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_5_0"
+
+    },
+    {
+        "name": "Celebi Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_5_1"
+
+    },
+    {
+        "name": "Treecko Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_5_2"
+
+    },
+    {
+        "name": "Grovyle Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_5_3"
+
+    },
+    {
+        "name": "Sceptile Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_5_4"
+
+    },
+    {
+        "name": "Torchic Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_5_5"
+
+    },
+    {
+        "name": "Combusken Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_5_6"
+
+    },
+    {
+        "name": "Blaziken Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_5_7"
+
+    },
+    {
+        "name": "Mudkip Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_5_8"
+
+    },
+    {
+        "name": "Marshtomp Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_5_9"
+
+    },
+    {
+        "name": "Swampert Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_6_0"
+
+    },
+    {
+        "name": "Poochyena Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_6_1"
+
+    },
+    {
+        "name": "Mightyena Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_6_2"
+
+    },
+    {
+        "name": "Zigzagoon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_6_3"
+
+    },
+    {
+        "name": "Linoone Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_6_4"
+
+    },
+    {
+        "name": "Wurmple Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_6_5"
+
+    },
+    {
+        "name": "Silcoon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_6_6"
+
+    },
+    {
+        "name": "Beautifly Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_6_7"
+
+    },
+    {
+        "name": "Cascoon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_6_8"
+
+    },
+    {
+        "name": "Dustox Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_6_9"
+
+    },
+    {
+        "name": "Lotad Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_7_0"
+
+    },
+    {
+        "name": "Lombre Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_7_1"
+
+    },
+    {
+        "name": "Ludicolo Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_7_2"
+
+    },
+    {
+        "name": "Seedot Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_7_3"
+
+    },
+    {
+        "name": "Nuzleaf Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_7_4"
+
+    },
+    {
+        "name": "Shiftry Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_7_5"
+
+    },
+    {
+        "name": "Taillow Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_7_6"
+
+    },
+    {
+        "name": "Swellow Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_7_7"
+
+    },
+    {
+        "name": "Wingull Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_7_8"
+
+    },
+    {
+        "name": "Pelipper Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_7_9"
+
+    },
+    {
+        "name": "Ralts Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_8_0"
+
+    },
+    {
+        "name": "Kirlia Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_8_1"
+
+    },
+    {
+        "name": "Gardevoir Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_8_2"
+
+    },
+    {
+        "name": "Surskit Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_8_3"
+
+    },
+    {
+        "name": "Masquerain Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_8_4"
+
+    },
+    {
+        "name": "Shroomish Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_8_5"
+
+    },
+    {
+        "name": "Breloom Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_8_6"
+
+    },
+    {
+        "name": "Slakoth Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_8_7"
+
+    },
+    {
+        "name": "Vigoroth Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_8_8"
+
+    },
+    {
+        "name": "Slaking Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_8_9"
+
+    },
+    {
+        "name": "Nincada Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_9_0"
+
+    },
+    {
+        "name": "Ninjask Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_9_1"
+
+    },
+    {
+        "name": "Shedinja Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_9_2"
+
+    },
+    {
+        "name": "Whismur Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_9_3"
+
+    },
+    {
+        "name": "Loudred Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_9_4"
+
+    },
+    {
+        "name": "Exploud Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_9_5"
+
+    },
+    {
+        "name": "Makuhita Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_9_6"
+
+    },
+    {
+        "name": "Hariyama Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_9_7"
+
+    },
+    {
+        "name": "Azurill Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_9_8"
+
+    },
+    {
+        "name": "Nosepass Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_2_9_9"
+
+    },
+    {
+        "name": "Skitty Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_0_0"
+
+    },
+    {
+        "name": "Delcatty Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_0_1"
+
+    },
+    {
+        "name": "Sableye Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_0_2"
+
+    },
+    {
+        "name": "Mawile Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_0_3"
+
+    },
+    {
+        "name": "Aron Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_0_4"
+
+    },
+    {
+        "name": "Lairon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_0_5"
+
+    },
+    {
+        "name": "Aggron Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_0_6"
+
+    },
+    {
+        "name": "Meditite Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_0_7"
+
+    },
+    {
+        "name": "Medicham Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_0_8"
+
+    },
+    {
+        "name": "Electrike Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_0_9"
+
+    },
+    {
+        "name": "Manectric Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_1_0"
+
+    },
+    {
+        "name": "Plusle Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_1_1"
+
+    },
+    {
+        "name": "Minun Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_1_2"
+
+    },
+    {
+        "name": "Volbeat Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_1_3"
+
+    },
+    {
+        "name": "Illumise Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_1_4"
+
+    },
+    {
+        "name": "Roselia Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_1_5"
+
+    },
+    {
+        "name": "Gulpin Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_1_6"
+
+    },
+    {
+        "name": "Swalot Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_1_7"
+
+    },
+    {
+        "name": "Carvanha Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_1_8"
+
+    },
+    {
+        "name": "Sharpedo Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_1_9"
+
+    },
+    {
+        "name": "Wailmer Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_2_0"
+
+    },
+    {
+        "name": "Wailord Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_2_1"
+
+    },
+    {
+        "name": "Numel Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_2_2"
+
+    },
+    {
+        "name": "Camerupt Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_2_3"
+
+    },
+    {
+        "name": "Torkoal Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_2_4"
+
+    },
+    {
+        "name": "Spoink Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_2_5"
+
+    },
+    {
+        "name": "Grumpig Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_2_6"
+
+    },
+    {
+        "name": "Spinda Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_2_7"
+
+    },
+    {
+        "name": "Trapinch Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_2_8"
+
+    },
+    {
+        "name": "Vibrava Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_2_9"
+
+    },
+    {
+        "name": "Flygon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_3_0"
+
+    },
+    {
+        "name": "Cacnea Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_3_1"
+
+    },
+    {
+        "name": "Cacturne Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_3_2"
+
+    },
+    {
+        "name": "Swablu Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_3_3"
+
+    },
+    {
+        "name": "Altaria Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_3_4"
+
+    },
+    {
+        "name": "Zangoose Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_3_5"
+
+    },
+    {
+        "name": "Seviper Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_3_6"
+
+    },
+    {
+        "name": "Lunatone Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_3_7"
+
+    },
+    {
+        "name": "Solrock Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_3_8"
+
+    },
+    {
+        "name": "Barboach Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_3_9"
+
+    },
+    {
+        "name": "Whiscash Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_4_0"
+
+    },
+    {
+        "name": "Corphish Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_4_1"
+
+    },
+    {
+        "name": "Crawdaunt Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_4_2"
+
+    },
+    {
+        "name": "Baltoy Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_4_3"
+
+    },
+    {
+        "name": "Claydol Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_4_4"
+
+    },
+    {
+        "name": "Lileep Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_4_5"
+
+    },
+    {
+        "name": "Cradily Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_4_6"
+
+    },
+    {
+        "name": "Anorith Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_4_7"
+
+    },
+    {
+        "name": "Armaldo Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_4_8"
+
+    },
+    {
+        "name": "Feebas Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_4_9"
+
+    },
+    {
+        "name": "Milotic Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_5_0"
+
+    },
+    {
+        "name": "Castform Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_5_1"
+
+    },
+    {
+        "name": "Kecleon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_5_2"
+
+    },
+    {
+        "name": "Shuppet Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_5_3"
+
+    },
+    {
+        "name": "Banette Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_5_4"
+
+    },
+    {
+        "name": "Duskull Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_5_5"
+
+    },
+    {
+        "name": "Dusclops Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_5_6"
+
+    },
+    {
+        "name": "Tropius Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_5_7"
+
+    },
+    {
+        "name": "Chimecho Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_5_8"
+
+    },
+    {
+        "name": "Absol Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_5_9"
+
+    },
+    {
+        "name": "Wynaut Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_6_0"
+
+    },
+    {
+        "name": "Snorunt Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_6_1"
+
+    },
+    {
+        "name": "Glalie Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_6_2"
+
+    },
+    {
+        "name": "Spheal Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_6_3"
+
+    },
+    {
+        "name": "Sealeo Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_6_4"
+
+    },
+    {
+        "name": "Walrein Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_6_5"
+
+    },
+    {
+        "name": "Clamperl Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_6_6"
+
+    },
+    {
+        "name": "Huntail Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_6_7"
+
+    },
+    {
+        "name": "Gorebyss Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_6_8"
+
+    },
+    {
+        "name": "Relicanth Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_6_9"
+
+    },
+    {
+        "name": "Luvdisc Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_7_0"
+
+    },
+    {
+        "name": "Bagon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_7_1"
+
+    },
+    {
+        "name": "Shelgon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_7_2"
+
+    },
+    {
+        "name": "Salamence Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_7_3"
+
+    },
+    {
+        "name": "Beldum Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_7_4"
+
+    },
+    {
+        "name": "Metang Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_7_5"
+
+    },
+    {
+        "name": "Metagross Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_7_6"
+
+    },
+    {
+        "name": "Regirock Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_7_7"
+
+    },
+    {
+        "name": "Regice Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_7_8"
+
+    },
+    {
+        "name": "Registeel Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_7_9"
+
+    },
+    {
+        "name": "Latias Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_8_0"
+
+    },
+    {
+        "name": "Latios Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_8_1"
+
+    },
+    {
+        "name": "Kyogre Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_8_2"
+
+    },
+    {
+        "name": "Groudon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_8_3"
+
+    },
+    {
+        "name": "Rayquaza Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_8_4"
+
+    },
+    {
+        "name": "Jirachi Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_8_5"
+
+    },
+    {
+        "name": "Deoxys Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_8_6"
+
+    },
+    {
+        "name": "Turtwig Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_8_7"
+
+    },
+    {
+        "name": "Grotle Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_8_8"
+
+    },
+    {
+        "name": "Torterra Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_8_9"
+
+    },
+    {
+        "name": "Chimchar Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_9_0"
+
+    },
+    {
+        "name": "Monferno Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_9_1"
+
+    },
+    {
+        "name": "Infernape Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_9_2"
+
+    },
+    {
+        "name": "Piplup Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_9_3"
+
+    },
+    {
+        "name": "Prinplup Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_9_4"
+
+    },
+    {
+        "name": "Empoleon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_9_5"
+
+    },
+    {
+        "name": "Starly Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_9_6"
+
+    },
+    {
+        "name": "Staravia Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_9_7"
+
+    },
+    {
+        "name": "Staraptor Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_9_8"
+
+    },
+    {
+        "name": "Bidoof Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_3_9_9"
+
+    },
+    {
+        "name": "Bibarel Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_0_0"
+
+    },
+    {
+        "name": "Kricketot Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_0_1"
+
+    },
+    {
+        "name": "Kricketune Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_0_2"
+
+    },
+    {
+        "name": "Shinx Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_0_3"
+
+    },
+    {
+        "name": "Luxio Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_0_4"
+
+    },
+    {
+        "name": "Luxray Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_0_5"
+
+    },
+    {
+        "name": "Budew Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_0_6"
+
+    },
+    {
+        "name": "Roserade Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_0_7"
+
+    },
+    {
+        "name": "Cranidos Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_0_8"
+
+    },
+    {
+        "name": "Rampardos Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_0_9"
+
+    },
+    {
+        "name": "Shieldon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_1_0"
+
+    },
+    {
+        "name": "Bastiodon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_1_1"
+
+    },
+    {
+        "name": "Burmy Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_1_2"
+
+    },
+    {
+        "name": "Wormadam Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_1_3"
+
+    },
+    {
+        "name": "Mothim Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_1_4"
+
+    },
+    {
+        "name": "Combee Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_1_5"
+
+    },
+    {
+        "name": "Vespiquen Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_1_6"
+
+    },
+    {
+        "name": "Pachirisu Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_1_7"
+
+    },
+    {
+        "name": "Buizel Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_1_8"
+
+    },
+    {
+        "name": "Floatzel Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_1_9"
+
+    },
+    {
+        "name": "Cherubi Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_2_0"
+
+    },
+    {
+        "name": "Cherrim Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_2_1"
+
+    },
+    {
+        "name": "Shellos Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_2_2"
+
+    },
+    {
+        "name": "Gastrodon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_2_3"
+
+    },
+    {
+        "name": "Ambipom Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_2_4"
+
+    },
+    {
+        "name": "Drifloon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_2_5"
+
+    },
+    {
+        "name": "Drifblim Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_2_6"
+
+    },
+    {
+        "name": "Buneary Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_2_7"
+
+    },
+    {
+        "name": "Lopunny Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_2_8"
+
+    },
+    {
+        "name": "Mismagius Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_2_9"
+
+    },
+    {
+        "name": "Honchkrow Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_3_0"
+
+    },
+    {
+        "name": "Glameow Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_3_1"
+
+    },
+    {
+        "name": "Purugly Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_3_2"
+
+    },
+    {
+        "name": "Chingling Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_3_3"
+
+    },
+    {
+        "name": "Stunky Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_3_4"
+
+    },
+    {
+        "name": "Skuntank Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_3_5"
+
+    },
+    {
+        "name": "Bronzor Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_3_6"
+
+    },
+    {
+        "name": "Bronzong Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_3_7"
+
+    },
+    {
+        "name": "Bonsly Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_3_8"
+
+    },
+    {
+        "name": "Mime Jr. Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_3_9"
+
+    },
+    {
+        "name": "Happiny Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_4_0"
+
+    },
+    {
+        "name": "Chatot Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_4_1"
+
+    },
+    {
+        "name": "Spiritomb Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_4_2"
+
+    },
+    {
+        "name": "Gible Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_4_3"
+
+    },
+    {
+        "name": "Gabite Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_4_4"
+
+    },
+    {
+        "name": "Garchomp Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_4_5"
+
+    },
+    {
+        "name": "Munchlax Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_4_6"
+
+    },
+    {
+        "name": "Riolu Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_4_7"
+
+    },
+    {
+        "name": "Lucario Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_4_8"
+
+    },
+    {
+        "name": "Hippopotas Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_4_9"
+
+    },
+    {
+        "name": "Hippowdon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_5_0"
+
+    },
+    {
+        "name": "Skorupi Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_5_1"
+
+    },
+    {
+        "name": "Drapion Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_5_2"
+
+    },
+    {
+        "name": "Croagunk Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_5_3"
+
+    },
+    {
+        "name": "Toxicroak Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_5_4"
+
+    },
+    {
+        "name": "Carnivine Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_5_5"
+
+    },
+    {
+        "name": "Finneon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_5_6"
+
+    },
+    {
+        "name": "Lumineon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_5_7"
+
+    },
+    {
+        "name": "Mantyke Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_5_8"
+
+    },
+    {
+        "name": "Snover Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_5_9"
+
+    },
+    {
+        "name": "Abomasnow Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_6_0"
+
+    },
+    {
+        "name": "Weavile Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_6_1"
+
+    },
+    {
+        "name": "Magnezone Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_6_2"
+
+    },
+    {
+        "name": "Lickilicky Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_6_3"
+
+    },
+    {
+        "name": "Rhyperior Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_6_4"
+
+    },
+    {
+        "name": "Tangrowth Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_6_5"
+
+    },
+    {
+        "name": "Electivire Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_6_6"
+
+    },
+    {
+        "name": "Magmortar Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_6_7"
+
+    },
+    {
+        "name": "Togekiss Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_6_8"
+
+    },
+    {
+        "name": "Yanmega Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_6_9"
+
+    },
+    {
+        "name": "Leafeon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_7_0"
+
+    },
+    {
+        "name": "Glaceon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_7_1"
+
+    },
+    {
+        "name": "Gliscor Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_7_2"
+
+    },
+    {
+        "name": "Mamoswine Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_7_3"
+
+    },
+    {
+        "name": "Porygon-Z Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_7_4"
+
+    },
+    {
+        "name": "Gallade Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_7_5"
+
+    },
+    {
+        "name": "Probopass Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_7_6"
+
+    },
+    {
+        "name": "Dusknoir Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_7_7"
+
+    },
+    {
+        "name": "Froslass Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_7_8"
+
+    },
+    {
+        "name": "Rotom Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_7_9"
+
+    },
+    {
+        "name": "Uxie Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_8_0"
+
+    },
+    {
+        "name": "Mesprit Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_8_1"
+
+    },
+    {
+        "name": "Azelf Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_8_2"
+
+    },
+    {
+        "name": "Dialga Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_8_3"
+
+    },
+    {
+        "name": "Palkia Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_8_4"
+
+    },
+    {
+        "name": "Heatran Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_8_5"
+
+    },
+    {
+        "name": "Regigigas Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_8_6"
+
+    },
+    {
+        "name": "Giratina Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_8_7"
+
+    },
+    {
+        "name": "Cresselia Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_8_8"
+
+    },
+    {
+        "name": "Phione Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_8_9"
+
+    },
+    {
+        "name": "Manaphy Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_9_0"
+
+    },
+    {
+        "name": "Darkrai Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_9_1"
+
+    },
+    {
+        "name": "Shaymin Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_9_2"
+
+    },
+    {
+        "name": "Arceus Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_9_3"
+
+    },
+    {
+        "name": "Victini Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_9_4"
+
+    },
+    {
+        "name": "Snivy Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_9_5"
+
+    },
+    {
+        "name": "Servine Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_9_6"
+
+    },
+    {
+        "name": "Serperior Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_9_7"
+
+    },
+    {
+        "name": "Tepig Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_9_8"
+
+    },
+    {
+        "name": "Pignite Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_4_9_9"
+
+    },
+    {
+        "name": "Emboar Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_0_0"
+
+    },
+    {
+        "name": "Oshawott Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_0_1"
+
+    },
+    {
+        "name": "Dewott Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_0_2"
+
+    },
+    {
+        "name": "Samurott Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_0_3"
+
+    },
+    {
+        "name": "Patrat Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_0_4"
+
+    },
+    {
+        "name": "Watchog Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_0_5"
+
+    },
+    {
+        "name": "Lillipup Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_0_6"
+
+    },
+    {
+        "name": "Herdier Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_0_7"
+
+    },
+    {
+        "name": "Stoutland Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_0_8"
+
+    },
+    {
+        "name": "Purrloin Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_0_9"
+
+    },
+    {
+        "name": "Liepard Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_1_0"
+
+    },
+    {
+        "name": "Pansage Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_1_1"
+
+    },
+    {
+        "name": "Simisage Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_1_2"
+
+    },
+    {
+        "name": "Pansear Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_1_3"
+
+    },
+    {
+        "name": "Simisear Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_1_4"
+
+    },
+    {
+        "name": "Panpour Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_1_5"
+
+    },
+    {
+        "name": "Simipour Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_1_6"
+
+    },
+    {
+        "name": "Munna Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_1_7"
+
+    },
+    {
+        "name": "Musharna Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_1_8"
+
+    },
+    {
+        "name": "Pidove Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_1_9"
+
+    },
+    {
+        "name": "Tranquill Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_2_0"
+
+    },
+    {
+        "name": "Unfezant Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_2_1"
+
+    },
+    {
+        "name": "Blitzle Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_2_2"
+
+    },
+    {
+        "name": "Zebstrika Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_2_3"
+
+    },
+    {
+        "name": "Roggenrola Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_2_4"
+
+    },
+    {
+        "name": "Boldore Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_2_5"
+
+    },
+    {
+        "name": "Gigalith Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_2_6"
+
+    },
+    {
+        "name": "Woobat Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_2_7"
+
+    },
+    {
+        "name": "Swoobat Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_2_8"
+
+    },
+    {
+        "name": "Drilbur Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_2_9"
+
+    },
+    {
+        "name": "Excadrill Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_3_0"
+
+    },
+    {
+        "name": "Audino Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_3_1"
+
+    },
+    {
+        "name": "Timburr Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_3_2"
+
+    },
+    {
+        "name": "Gurdurr Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_3_3"
+
+    },
+    {
+        "name": "Conkeldurr Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_3_4"
+
+    },
+    {
+        "name": "Tympole Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_3_5"
+
+    },
+    {
+        "name": "Palpitoad Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_3_6"
+
+    },
+    {
+        "name": "Seismitoad Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_3_7"
+
+    },
+    {
+        "name": "Throh Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_3_8"
+
+    },
+    {
+        "name": "Sawk Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_3_9"
+
+    },
+    {
+        "name": "Sewaddle Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_4_0"
+
+    },
+    {
+        "name": "Swadloon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_4_1"
+
+    },
+    {
+        "name": "Leavanny Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_4_2"
+
+    },
+    {
+        "name": "Venipede Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_4_3"
+
+    },
+    {
+        "name": "Whirlipede Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_4_4"
+
+    },
+    {
+        "name": "Scolipede Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_4_5"
+
+    },
+    {
+        "name": "Cottonee Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_4_6"
+
+    },
+    {
+        "name": "Whimsicott Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_4_7"
+
+    },
+    {
+        "name": "Petilil Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_4_8"
+
+    },
+    {
+        "name": "Lilligant Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_4_9"
+
+    },
+    {
+        "name": "Basculin Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_5_0"
+
+    },
+    {
+        "name": "Sandile Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_5_1"
+
+    },
+    {
+        "name": "Krokorok Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_5_2"
+
+    },
+    {
+        "name": "Krookodile Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_5_3"
+
+    },
+    {
+        "name": "Darumaka Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_5_4"
+
+    },
+    {
+        "name": "Darmanitan Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_5_5"
+
+    },
+    {
+        "name": "Maractus Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_5_6"
+
+    },
+    {
+        "name": "Dwebble Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_5_7"
+
+    },
+    {
+        "name": "Crustle Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_5_8"
+
+    },
+    {
+        "name": "Scraggy Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_5_9"
+
+    },
+    {
+        "name": "Scrafty Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_6_0"
+
+    },
+    {
+        "name": "Sigilyph Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_6_1"
+
+    },
+    {
+        "name": "Yamask Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_6_2"
+
+    },
+    {
+        "name": "Cofagrigus Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_6_3"
+
+    },
+    {
+        "name": "Tirtouga Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_6_4"
+
+    },
+    {
+        "name": "Carracosta Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_6_5"
+
+    },
+    {
+        "name": "Archen Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_6_6"
+
+    },
+    {
+        "name": "Archeops Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_6_7"
+
+    },
+    {
+        "name": "Trubbish Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_6_8"
+
+    },
+    {
+        "name": "Garbodor Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_6_9"
+
+    },
+    {
+        "name": "Zorua Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_7_0"
+
+    },
+    {
+        "name": "Zoroark Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_7_1"
+
+    },
+    {
+        "name": "Minccino Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_7_2"
+
+    },
+    {
+        "name": "Cinccino Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_7_3"
+
+    },
+    {
+        "name": "Gothita Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_7_4"
+
+    },
+    {
+        "name": "Gothorita Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_7_5"
+
+    },
+    {
+        "name": "Gothitelle Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_7_6"
+
+    },
+    {
+        "name": "Solosis Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_7_7"
+
+    },
+    {
+        "name": "Duosion Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_7_8"
+
+    },
+    {
+        "name": "Reuniclus Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_7_9"
+
+    },
+    {
+        "name": "Ducklett Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_8_0"
+
+    },
+    {
+        "name": "Swanna Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_8_1"
+
+    },
+    {
+        "name": "Vanillite Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_8_2"
+
+    },
+    {
+        "name": "Vanillish Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_8_3"
+
+    },
+    {
+        "name": "Vanilluxe Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_8_4"
+
+    },
+    {
+        "name": "Deerling Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_8_5"
+
+    },
+    {
+        "name": "Sawsbuck Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_8_6"
+
+    },
+    {
+        "name": "Emolga Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_8_7"
+
+    },
+    {
+        "name": "Karrablast Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_8_8"
+
+    },
+    {
+        "name": "Escavalier Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_8_9"
+
+    },
+    {
+        "name": "Foongus Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_9_0"
+
+    },
+    {
+        "name": "Amoonguss Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_9_1"
+
+    },
+    {
+        "name": "Frillish Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_9_2"
+
+    },
+    {
+        "name": "Jellicent Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_9_3"
+
+    },
+    {
+        "name": "Alomomola Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_9_4"
+
+    },
+    {
+        "name": "Joltik Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_9_5"
+
+    },
+    {
+        "name": "Galvantula Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_9_6"
+
+    },
+    {
+        "name": "Ferroseed Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_9_7"
+
+    },
+    {
+        "name": "Ferrothorn Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_9_8"
+
+    },
+    {
+        "name": "Klink Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_5_9_9"
+
+    },
+    {
+        "name": "Klang Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_0_0"
+
+    },
+    {
+        "name": "Klinklang Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_0_1"
+
+    },
+    {
+        "name": "Tynamo Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_0_2"
+
+    },
+    {
+        "name": "Eelektrik Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_0_3"
+
+    },
+    {
+        "name": "Eelektross Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_0_4"
+
+    },
+    {
+        "name": "Elgyem Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_0_5"
+
+    },
+    {
+        "name": "Beheeyem Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_0_6"
+
+    },
+    {
+        "name": "Litwick Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_0_7"
+
+    },
+    {
+        "name": "Lampent Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_0_8"
+
+    },
+    {
+        "name": "Chandelure Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_0_9"
+
+    },
+    {
+        "name": "Axew Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_1_0"
+
+    },
+    {
+        "name": "Fraxure Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_1_1"
+
+    },
+    {
+        "name": "Haxorus Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_1_2"
+
+    },
+    {
+        "name": "Cubchoo Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_1_3"
+
+    },
+    {
+        "name": "Beartic Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_1_4"
+
+    },
+    {
+        "name": "Cryogonal Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_1_5"
+
+    },
+    {
+        "name": "Shelmet Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_1_6"
+
+    },
+    {
+        "name": "Accelgor Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_1_7"
+
+    },
+    {
+        "name": "Stunfisk Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_1_8"
+
+    },
+    {
+        "name": "Mienfoo Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_1_9"
+
+    },
+    {
+        "name": "Mienshao Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_2_0"
+
+    },
+    {
+        "name": "Druddigon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_2_1"
+
+    },
+    {
+        "name": "Golett Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_2_2"
+
+    },
+    {
+        "name": "Golurk Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_2_3"
+
+    },
+    {
+        "name": "Pawniard Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_2_4"
+
+    },
+    {
+        "name": "Bisharp Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_2_5"
+
+    },
+    {
+        "name": "Bouffalant Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_2_6"
+
+    },
+    {
+        "name": "Rufflet Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_2_7"
+
+    },
+    {
+        "name": "Braviary Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_2_8"
+
+    },
+    {
+        "name": "Vullaby Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_2_9"
+
+    },
+    {
+        "name": "Mandibuzz Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_3_0"
+
+    },
+    {
+        "name": "Heatmor Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_3_1"
+
+    },
+    {
+        "name": "Durant Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_3_2"
+
+    },
+    {
+        "name": "Deino Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_3_3"
+
+    },
+    {
+        "name": "Zweilous Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_3_4"
+
+    },
+    {
+        "name": "Hydreigon Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_3_5"
+
+    },
+    {
+        "name": "Larvesta Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_3_6"
+
+    },
+    {
+        "name": "Volcarona Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_3_7"
+
+    },
+    {
+        "name": "Cobalion Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_3_8"
+
+    },
+    {
+        "name": "Terrakion Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_3_9"
+
+    },
+    {
+        "name": "Virizion Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_4_0"
+
+    },
+    {
+        "name": "Tornadus Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_4_1"
+
+    },
+    {
+        "name": "Thundurus Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_4_2"
+
+    },
+    {
+        "name": "Reshiram Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_4_3"
+
+    },
+    {
+        "name": "Zekrom Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_4_4"
+
+    },
+    {
+        "name": "Landorus Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_4_5"
+
+    },
+    {
+        "name": "Kyurem Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_4_6"
+
+    },
+    {
+        "name": "Keldeo Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_4_7"
+
+    },
+    {
+        "name": "Meloetta Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_4_8"
+
+    },
+    {
+        "name": "Genesect Shortcut",
+        "type": "toggle",
+        "codes": "pokesearch_6_4_9"
+
     }
 ]

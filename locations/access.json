@@ -643,7 +643,7 @@
   {
     "name": "Castelia Gym Entrance Access",
     "access_rules": [
-      "@Castelia City Gym Street Access"
+      "@Castelia City Gym Street Access,^$dark_area|castelia_gym"
     ]
   },
   {
@@ -945,7 +945,7 @@
   {
     "name": "Relic Castle Castleside 1F Access",
     "access_rules": [
-      "@Desert Resort Access",
+      "@Desert Resort Access,^$dark_area|relic_castle_pre",
       "@Relic Castle Castleside 1F South West Access,explorerkit",
       "@Relic Castle Castleside 1F North Access"
     ]
@@ -1048,7 +1048,7 @@
   {
     "name": "Relic Castle Castleside Back Room Access",
     "access_rules": [
-      "@Relic Castle Castleside Sand Filled Room Access,silverwing",
+      "@Relic Castle Castleside Sand Filled Room Access,silverwing,^$dark_area|relic_castle_post",
       "@Relic Castle Basement Top Right Room Access"
     ]
   },
@@ -1226,7 +1226,7 @@
   {
     "name": "Relic Castle Towerside 1F Access",
     "access_rules": [
-      "@Desert Resort Access",
+      "@Desert Resort Access,^$dark_area|relic_castle_pre",
       "@Relic Castle Towerside 1F East Access"
     ]
   },
@@ -1264,7 +1264,7 @@
   {
     "name": "Nimbasa Gym Access",
     "access_rules": [
-      "@Nimbasa City Park Access"
+      "@Nimbasa City Park Access,^$dark_area|nimbasa_gym"
     ]
   },
   {
@@ -1504,7 +1504,7 @@
   {
     "name": "Driftveil Gym Access",
     "access_rules": [
-      "@Driftveil City Near Gym Access"
+      "@Driftveil City Near Gym Access,^$dark_area|driftveil_gym"
     ]
   },
   {
@@ -1566,7 +1566,7 @@
   {
     "name": "Cold Storage Building Access",
     "access_rules": [
-      "@Cold Storage Access",
+      "@Cold Storage Access,^$dark_area|cold_storage",
       "@Cold Storage Container Access"
     ]
   },
@@ -1615,7 +1615,7 @@
   {
     "name": "Mistralton Cave Entrance Access",
     "access_rules": [
-      "@Mistralton Cave Very Close Entrance Access,^$flash",
+      "@Mistralton Cave Very Close Entrance Access,^$dark_area|mistralton_cave",
       "@Mistralton Cave 1F Access,$strength"
     ]
   },
@@ -1664,7 +1664,7 @@
     "name": "Mistralton Cave 2F Center Access",
     "access_rules": [
       "@Mistralton Cave 2F Access",
-      "@Mistralton Cave 2F Center Near Stairs Access,^$flash"
+      "@Mistralton Cave 2F Center Near Stairs Access,^$dark_area|mistralton_cave"
     ]
   },
   {
@@ -1677,7 +1677,7 @@
   {
     "name": "Guidance Chamber Access",
     "access_rules": [
-      "@Guidance Chamber Near Stairs Access"
+      "@Guidance Chamber Near Stairs Access,^$dark_area|guidance_chamber"
     ]
   },
   {
@@ -1690,13 +1690,13 @@
     "name": "Chargestone Cave Entrance Access",
     "access_rules": [
       "@Route 6 Access",
-      "@Chargestone Cave Entrance North Access,quakebadge"
+      "@Chargestone Cave Entrance North Access,quakebadge,^$dark_area|chargestone_cave"
     ]
   },
   {
     "name": "Chargestone Cave Entrance North Access",
     "access_rules": [
-      "@Chargestone Cave Entrance Access,quakebadge",
+      "@Chargestone Cave Entrance Access,quakebadge,^$dark_area|chargestone_cave",
       "@Chargestone Cave 1F Access"
     ]
   },
@@ -1713,7 +1713,7 @@
     "name": "Chargestone Cave 1F North East Access",
     "access_rules": [
       "@Chargestone Cave B1F Access",
-      "@Mistralton City Access"
+      "@Mistralton City Access,^$dark_area|chargestone_cave"
     ]
   },
   {
@@ -1767,7 +1767,7 @@
   {
     "name": "Mistralton Gym Access",
     "access_rules": [
-      "@Mistralton City Near Gym Access"
+      "@Mistralton City Near Gym Access,^$dark_area|mistralton_gym"
     ]
   },
   {
@@ -1815,13 +1815,13 @@
     "name": "Celestial Tower 1F Access",
     "access_rules": [
       "@Route 7 Access",
-      "@Celestial Tower 2F Access"
+      "@Celestial Tower 2F Access,^$dark_area|celestial_tower"
     ]
   },
   {
     "name": "Celestial Tower 2F Access",
     "access_rules": [
-      "@Celestial Tower 1F Access",
+      "@Celestial Tower 1F Access,^$dark_area|celestial_tower",
       "@Celestial Tower 3F Access"
     ]
   },
@@ -1849,13 +1849,13 @@
     "name": "Twist Mountain Entrance Access",
     "access_rules": [
       "@Route 7 Access",
-      "@Twist Mountain Entrance Near Cave Access,jetbadge"
+      "@Twist Mountain Entrance Near Cave Access,jetbadge,^$dark_area|twist_mountain"
     ]
   },
   {
     "name": "Twist Mountain Entrance Near Cave Access",
     "access_rules": [
-      "@Twist Mountain Entrance Access,jetbadge",
+      "@Twist Mountain Entrance Access,jetbadge,^$dark_area|twist_mountain",
       "@Twist Mountain 3F South West Access"
     ]
   },
@@ -2063,7 +2063,7 @@
     "access_rules": [
       "@Twist Mountain Near 1F North East Door Access",
       "@Twist Mountain 2F North East Access",
-      "@Icirrus City Access"
+      "@Icirrus City Access,^$dark_area|twist_mountain"
     ]
   },
   {
@@ -2122,7 +2122,7 @@
   {
     "name": "Icirrus Gym Access",
     "access_rules": [
-      "@Icirrus City Access"
+      "@Icirrus City Access,^$dark_area|icirrus_gym"
     ]
   },
   {
@@ -2570,7 +2570,7 @@
   {
     "name": "Giant Chasm Entrance Cave Access",
     "access_rules": [
-      "@Giant Chasm Outer Access",
+      "@Giant Chasm Outer Access,^$dark_area|giant_chasm",
       "@Giant Chasm Entrance Cave Inner Access"
     ]
   },
@@ -2919,7 +2919,7 @@
   {
     "name": "Opelucid Gym Access",
     "access_rules": [
-      "@Opelucid City Near Gym Access"
+      "@Opelucid City Near Gym Access,^$dark_area|opelucid_gym"
     ]
   },
   {

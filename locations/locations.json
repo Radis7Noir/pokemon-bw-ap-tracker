@@ -15775,6 +15775,30 @@
                         "visibility_rules": [
                             "show_items"
                         ]
+                    },
+                    {
+                        "name": "Biker Morgann (Seensanity)",
+                        "item_count": 6,
+                        "chest_unopened_img": "images/locations/trainer_teams/biker.png",
+                        "chest_opened_img": "images/locations/trainer_teams/cleared/biker_cleared.png",
+                        "access_rules": [
+                            "@Tubeline Bridge Access,^$trainer_team"
+                        ],
+                        "visibility_rules": [
+                            "show_teams"
+                        ]
+                    },
+                    {
+                        "name": "Biker Jeremy (Seensanity)",
+                        "item_count": 6,
+                        "chest_unopened_img": "images/locations/trainer_teams/biker.png",
+                        "chest_opened_img": "images/locations/trainer_teams/cleared/biker_cleared.png",
+                        "access_rules": [
+                            "@Tubeline Bridge Access,^$trainer_team"
+                        ],
+                        "visibility_rules": [
+                            "show_teams"
+                        ]
                     }
                 ],
                 "map_locations": [

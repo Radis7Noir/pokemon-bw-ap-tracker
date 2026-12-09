@@ -3467,8 +3467,8 @@
                 "map_locations": [
                     {
                         "map": "victoryroad4f",
-                        "x": 68,
-                        "y": 312,
+                        "x": 56,
+                        "y": 266,
                         "size": 21,
                         "border_thickness": 3,
                         "shape": "diamond"
@@ -3490,8 +3490,8 @@
                 "map_locations": [
                     {
                         "map": "victoryroad4f",
-                        "x": 458,
-                        "y": 436,
+                        "x": 376,
+                        "y": 368,
                         "size": 21,
                         "border_thickness": 3,
                         "shape": "diamond"
@@ -3513,8 +3513,8 @@
                 "map_locations": [
                     {
                         "map": "victoryroad4f",
-                        "x": 748,
-                        "y": 212,
+                        "x": 616,
+                        "y": 176,
                         "size": 21,
                         "border_thickness": 3,
                         "shape": "diamond"

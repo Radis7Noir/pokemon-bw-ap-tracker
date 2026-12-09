@@ -110,12 +110,19 @@ ScriptHost:AddWatchForCode("hint_tracking", "hint_tracking", toggleHints)
 ScriptHost:AddWatchForCode("slotdigit_1", "slotdigit_1", updateSlot)
 ScriptHost:AddWatchForCode("slotdigit_2", "slotdigit_2", updateSlot)
 ScriptHost:AddWatchForCode("slotdigit_3", "slotdigit_3", updateSlot)
-ScriptHost:AddWatchForCode("pokesearch", "*", pokesearchShortcut)
+
+-- Pokésearch Red Cancel Button Watch
+for dex = 1, 649 do
+    local searchid = string.format("pokesearch_%d_%d_%d", dex // 100, (dex // 10) % 10, dex % 10)
+    ScriptHost:AddWatchForCode("pokesearch_watch_" .. dex, searchid, pokesearchShortcut)
+end
 
 -- Event Location Syncs
 for _, code in ipairs(FLAG_EVENT_CODES) do
+    if code ~= "dummy" then
     ScriptHost:AddWatchForCode(code, code, syncHostedFromBase)
     ScriptHost:AddWatchForCode(code.."_hosted", code.."_hosted", syncBaseFromHosted)
+    end
 end
 
 -- Maual Event Syncs
