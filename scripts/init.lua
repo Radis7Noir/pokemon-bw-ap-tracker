@@ -111,7 +111,7 @@ ScriptHost:AddWatchForCode("slotdigit_1", "slotdigit_1", updateSlot)
 ScriptHost:AddWatchForCode("slotdigit_2", "slotdigit_2", updateSlot)
 ScriptHost:AddWatchForCode("slotdigit_3", "slotdigit_3", updateSlot)
 
--- Pokésearch Red Cancel Button Watch
+-- Pokésearch Shortcut Watches
 for dex = 1, 649 do
     local searchid = string.format("pokesearch_%d_%d_%d", dex // 100, (dex // 10) % 10, dex % 10)
     ScriptHost:AddWatchForCode("pokesearch_watch_" .. dex, searchid, pokesearchShortcut)
