@@ -2803,7 +2803,7 @@
                         "chest_unopened_img": "images/locations/gentleman_cleansetag.png",
                         "chest_opened_img": "images/locations/cleared/gentleman_cleansetag_cleared.png",
                         "access_rules": [
-                            "@Icirrus City Pokémon Fan Club Access,defeatghetsis"
+                            "@Icirrus City Pokémon Fan Club Access,[defeatghetsis]"
                         ],
                         "visibility_rules": [
                             "show_items"
