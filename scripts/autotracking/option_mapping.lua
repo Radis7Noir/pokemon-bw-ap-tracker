@@ -198,7 +198,7 @@ COUNT_CODES = {
     shinyformsanity = "shinyformsanity",
 }
 
-SLOT_DEFAULT = {
+PLUGIN_DEFAULT = {
     hm_badge_requirement             = false,
     hm_without_teaching              = false,
     add_cave_connection              = false,
@@ -216,3 +216,58 @@ SLOT_DEFAULT = {
     cynthia_requirement              = {},
     requirement_counts               = { ["Cynthia Badges"] = 0, ["Cynthia Gyms"] = 0 },
 }
+
+function applySlotCodes(slot_table) -- helper for slot data processing
+    for k, v in pairs(slot_table) do
+        if SLOT_CODES[k] then
+            local entry = SLOT_CODES[k]
+            local stage
+            if entry.mapping then
+                stage = entry.mapping[v]
+            elseif type(v) == "boolean" then
+                stage = v and 1 or 0
+            elseif type(v) == "number" then
+                stage = v
+            end
+            if stage ~= nil then
+                for _, code in ipairs(type(entry.code) == "table" and entry.code or { entry.code }) do
+                    Tracker:FindObjectForCode(code).CurrentStage = stage
+                end
+            end
+        elseif LIST_CODES[k] then
+            local list = type(v) == "table" and v or { v } -- solo goal is string, combined is table ,so we need both
+            local content = {}
+            for _, name in ipairs(list) do
+                content[name] = true
+            end
+            local pokemon_master = LIST_CODES[k].master ~= nil and content[LIST_CODES[k].master] -- master is for all goals in table or pokemon_master string
+            for name, codes in pairs(LIST_CODES[k].values or {}) do -- only two stages
+                local stage = (pokemon_master or content[name]) and 1 or 0
+                for _, code in ipairs(type(codes) == "table" and codes or { codes }) do
+                    Tracker:FindObjectForCode(code).CurrentStage = stage
+                end
+            end
+            local stages = {}
+            for name, entry in pairs(LIST_CODES[k].stages or {}) do -- more than two stages, basically just for adjust levels lol
+                local code, stage = entry[1], entry[2]
+                stages[code] = (stages[code] or 0) + (content[name] and stage or 0)
+            end
+            for code, stage in pairs(stages) do
+                Tracker:FindObjectForCode(code).CurrentStage = stage
+            end
+        elseif DICT_CODES[k] and type(v) == "table" then  -- this was a nightmare to make, please don't be more stupid with the ExL plugin
+            for name, field in pairs(DICT_CODES[k]) do
+                field = type(field) == "table" and field or { field }
+                local code, list, requirement = field[1], field[2], field[3]
+                local on = list == nil or table_contains(slot_table[list] or {}, requirement)
+                Tracker:FindObjectForCode(code).CurrentStage = on and (v[name] or 0) or 0
+            end
+        elseif COUNT_CODES[k] then
+            if type(v) == "boolean" then
+                Tracker:FindObjectForCode(COUNT_CODES[k]).AcquiredCount = v and 1 or 0
+            else
+                Tracker:FindObjectForCode(COUNT_CODES[k]).AcquiredCount = v
+            end
+        end
+    end
+end

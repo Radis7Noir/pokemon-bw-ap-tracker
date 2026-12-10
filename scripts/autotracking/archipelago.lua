@@ -43,60 +43,6 @@ HIGHLIGHT_PRIORITY =  {
     [Highlight.None] = 5 -- none
 }
 
-function applySlotCodes(tbl) -- helper for slot data processing
-    for k, v in pairs(tbl) do
-        if SLOT_CODES[k] then
-            local entry = SLOT_CODES[k]
-            local stage
-            if entry.mapping then
-                stage = entry.mapping[v]
-            elseif type(v) == "boolean" then
-                stage = v and 1 or 0
-            elseif type(v) == "number" then
-                stage = v
-            end
-            if stage ~= nil then
-                for _, code in ipairs(type(entry.code) == "table" and entry.code or { entry.code }) do
-                    Tracker:FindObjectForCode(code).CurrentStage = stage
-                end
-            end
-        elseif LIST_CODES[k] then
-            local list = type(v) == "table" and v or { v } -- solo goal is string, combined is table ,so we need both
-            local content = {}
-            for _, name in ipairs(list) do
-                content[name] = true
-            end
-            local pokemon_master = LIST_CODES[k].master ~= nil and content[LIST_CODES[k].master] -- master is for all goals in table or pokemon_master string
-            for name, codes in pairs(LIST_CODES[k].values or {}) do -- only two stages
-                local stage = (pokemon_master or content[name]) and 1 or 0
-                for _, code in ipairs(type(codes) == "table" and codes or { codes }) do
-                    Tracker:FindObjectForCode(code).CurrentStage = stage
-                end
-            end
-            local stages = {}
-            for name, entry in pairs(LIST_CODES[k].stages or {}) do -- more than two stages, basically just for adjust levels lol
-                local code, stage = entry[1], entry[2]
-                stages[code] = (stages[code] or 0) + (content[name] and stage or 0)
-            end
-            for code, stage in pairs(stages) do
-                Tracker:FindObjectForCode(code).CurrentStage = stage
-            end
-        elseif DICT_CODES[k] and type(v) == "table" then  -- this was a nightmare to make, please don't be more stupid with the ExL plugin
-            for name, field in pairs(DICT_CODES[k]) do
-                field = type(field) == "table" and field or { field }
-                local code, list, requirement = field[1], field[2], field[3]
-                local on = list == nil or table_contains(tbl[list] or {}, requirement)
-                Tracker:FindObjectForCode(code).CurrentStage = on and (v[name] or 0) or 0
-            end
-        elseif COUNT_CODES[k] then
-            if type(v) == "boolean" then
-                Tracker:FindObjectForCode(COUNT_CODES[k]).AcquiredCount = v and 1 or 0
-            else
-                Tracker:FindObjectForCode(COUNT_CODES[k]).AcquiredCount = v
-            end
-        end
-    end
-end
 
 function onClear(slot_data)
     print(string.format("called onClear, slot_data:\n%s", dump_table(slot_data)))
@@ -297,7 +243,7 @@ function onClear(slot_data)
     end
 
     -- Main Slot Data Processing
-    applySlotCodes(SLOT_DEFAULT) -- reset
+    applySlotCodes(PLUGIN_DEFAULT) -- reset plugin options in case not in slot data
     applySlotCodes(slot_data) -- top level
     applySlotCodes(slot_data.options)  -- nested
 
@@ -321,7 +267,6 @@ function onClear(slot_data)
     else
         Tracker:FindObjectForCode("trainer_visibility").CurrentStage = 0
     end
-
 
 
     -- all_pokemon_seen and disallowed_all_seen processing
@@ -954,25 +899,8 @@ function updateHints()
         end
     end
 
+
     local tracking_plus = has("hint_tracking_on_plus")
-
-    ---- We are leaving this here for now to test this later on: https://discord.com/channels/937157230963339364/1487592945703063562
-    --if has("keyitem_priority_true") then
-    --    for _, location in ipairs(PRIORITY_LOCATIONS) do
-    --        loc = Tracker:FindObjectForCode(location)
-    --        if loc.AvailableChestCount == 0 then
-    --            loc.Highlight = 0
-    --        else
-    --            loc.Highlight = 3
-    --        end
-    --    end
-    --else
-    --
-    --    for _, location in ipairs(PRIORITY_LOCATIONS) do
-    --        Tracker:FindObjectForCode(location).Highlight = 0
-    --    end
-    --end
-
     for _, hint in ipairs(SAVED_HINTS) do
         if hint.finding_player == PLAYER_ID then
             local mapped = LOCATION_MAPPING[hint.location]
