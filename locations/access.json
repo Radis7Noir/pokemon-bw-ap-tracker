@@ -3352,6 +3352,12 @@
       "@Victory Road 5F Cave Access"
     ]
   },
+    {
+    "name": "Victory Road 4F Left Cave Trainer Access",
+    "access_rules": [
+      "@Victory Road 4F Left Cave Southwest Access"
+    ]
+  },
   {
     "name": "Victory Road 4F Left Cave East Access",
     "access_rules": [

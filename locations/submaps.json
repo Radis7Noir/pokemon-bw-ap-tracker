@@ -2945,8 +2945,8 @@
                 "name": "\u200bDriftveil Market",
                 "sections": [
                     {
-                        "name": "Item in market",
-                        "ref": "Unova Locations/Driftveil City/Market - Item in market"
+                        "name": "Hidden item in market",
+                        "ref": "Unova Locations/Driftveil City/Market - Hidden item in market"
                     },
                     {
                         "name": "Item from man in black in market",
@@ -2965,8 +2965,8 @@
                 "name": "\u200b\u200bDriftveil Market",
                 "sections": [
                     {
-                        "name": "Hidden item in market",
-                        "ref": "Unova Locations/Driftveil City/Market - Hidden item in market"
+                        "name": "Item in market",
+                        "ref": "Unova Locations/Driftveil City/Market - Item in market"
                     }
                 ],
                 "map_locations": [
