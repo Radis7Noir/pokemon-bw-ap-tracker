@@ -4268,7 +4268,7 @@
                         "chest_unopened_img": "images/locations/littlegirl_healball.png",
                         "chest_opened_img": "images/locations/cleared/littlegirl_healball_cleared.png",
                         "access_rules": [
-                            "@Route 3 North Access"
+                            "@Route 3 North Access,@Wellspring Cave Entrance Access"
                         ],
                         "visibility_rules": [
                             "show_items"
