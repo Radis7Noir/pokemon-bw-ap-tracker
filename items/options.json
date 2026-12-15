@@ -4384,7 +4384,7 @@
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Cynthia Badge Requirement - 0",
+                "name": "Cynthia Badges Requirement - 0",
                 "img": "/images/events/goalcynthia.png",
 				"img_mods": "@disabled, overlay|images/settings/overlays/badges.png|@disabled",
                 "codes": "cynthia_badges_count,cynthia_badges_count_0",
