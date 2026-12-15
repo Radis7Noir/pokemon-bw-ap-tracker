@@ -4456,63 +4456,63 @@
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Cynthia Gym Requirement - 0",
+                "name": "Cynthia Gyms Requirement - 0",
                 "img": "/images/events/goalcynthia.png",
                 "img_mods": "@disabled, overlay|images/settings/overlays/gyms.png|@disabled",
                 "codes": "cynthia_gyms_count,cynthia_gyms_count_0",
                 "inherit_codes": false
             },
             {
-                "name": "Cynthia Gym Requirement - 1",
+                "name": "Cynthia Gyms Requirement - 1",
                 "img": "/images/events/goalcynthia.png",
                 "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_1.png",
                 "codes": "cynthia_gyms_count,cynthia_gyms_count_1",
                 "inherit_codes": false
             },
             {
-                "name": "Cynthia Gym Requirement - 2",
+                "name": "Cynthia Gyms Requirement - 2",
                 "img": "/images/events/goalcynthia.png",
                 "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_2.png",
                 "codes": "cynthia_gyms_count,cynthia_gyms_count_2",
                 "inherit_codes": false
             },
             {
-                "name": "Cynthia Gym Requirement - 3",
+                "name": "Cynthia Gyms Requirement - 3",
                 "img": "/images/events/goalcynthia.png",
                 "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_3.png",
                 "codes": "cynthia_gyms_count,cynthia_gyms_count_3",
                 "inherit_codes": false
             },
             {
-                "name": "Cynthia Gym Requirement - 4",
+                "name": "Cynthia Gyms Requirement - 4",
                 "img": "/images/events/goalcynthia.png",
                 "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_4.png",
                 "codes": "cynthia_gyms_count,cynthia_gyms_count_4",
                 "inherit_codes": false
             },
             {
-                "name": "Cynthia Gym Requirement - 5",
+                "name": "Cynthia Gyms Requirement - 5",
                 "img": "/images/events/goalcynthia.png",
                 "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_5.png",
                 "codes": "cynthia_gyms_count,cynthia_gyms_count_5",
                 "inherit_codes": false
             },
             {
-                "name": "Cynthia Gym Requirement - 6",
+                "name": "Cynthia Gyms Requirement - 6",
                 "img": "/images/events/goalcynthia.png",
                 "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_6.png",
                 "codes": "cynthia_gyms_count,cynthia_gyms_count_6",
                 "inherit_codes": false
             },
             {
-                "name": "Cynthia Gym Requirement - 7",
+                "name": "Cynthia Gyms Requirement - 7",
                 "img": "/images/events/goalcynthia.png",
                 "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_7.png",
                 "codes": "cynthia_gyms_count,cynthia_gyms_count_7",
                 "inherit_codes": false
             },
             {
-                "name": "Cynthia Gym Requirement - 8",
+                "name": "Cynthia Gyms Requirement - 8",
                 "img": "/images/events/goalcynthia.png",
                 "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_8.png",
                 "codes": "cynthia_gyms_count,cynthia_gyms_count_8",
