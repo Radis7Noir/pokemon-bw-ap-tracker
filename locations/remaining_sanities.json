@@ -414,7 +414,7 @@
     {"name": "Seens left", "chest_unopened_img": "images/locations/pokedex_pi.png", "chest_opened_img": "images/locations/cleared/pokedex_pi_cleared.png", "item_count": 48, "access_rules": ["^$remaining_sanity|seen|Victory Road 4F Middle Cave Encounters"], "visibility_rules": ["show_mons,$sanity_diamond|seen"]},
     {"name": "Shinies left", "chest_unopened_img": "images/locations/pokedex_y.png", "chest_opened_img": "images/locations/cleared/pokedex_y_cleared.png", "item_count": 48, "access_rules": ["^$remaining_sanity|shiny|Victory Road 4F Middle Cave Encounters"], "visibility_rules": ["show_mons,$sanity_diamond|shiny"]}
 ],
-"map_locations": [{"map": "victoryroad4f", "x": 458, "y": 464, "size": 21, "border_thickness": 3, "shape": "diamond"}]},
+"map_locations": [{"map": "victoryroad4f", "x": 376, "y": 396, "size": 21, "border_thickness": 3, "shape": "diamond"}]},
 {"name": "Victory Road 2F Right Cave Encounter Sanities",
 "sections": [
     {"name": "Catches left", "chest_unopened_img": "images/locations/pokedex.png", "chest_opened_img": "images/locations/cleared/pokedex_cleared.png", "item_count": 24, "access_rules": ["^$remaining_sanity|dex|Victory Road 2F Right Cave Encounters"], "visibility_rules": ["show_mons,$sanity_diamond|dex"]},
@@ -456,7 +456,7 @@
     {"name": "Seens left", "chest_unopened_img": "images/locations/pokedex_pi.png", "chest_opened_img": "images/locations/cleared/pokedex_pi_cleared.png", "item_count": 48, "access_rules": ["^$remaining_sanity|seen|Victory Road 4F Left Cave Encounters"], "visibility_rules": ["show_mons,$sanity_diamond|seen"]},
     {"name": "Shinies left", "chest_unopened_img": "images/locations/pokedex_y.png", "chest_opened_img": "images/locations/cleared/pokedex_y_cleared.png", "item_count": 48, "access_rules": ["^$remaining_sanity|shiny|Victory Road 4F Left Cave Encounters"], "visibility_rules": ["show_mons,$sanity_diamond|shiny"]}
 ],
-"map_locations": [{"map": "victoryroad4f", "x": 68, "y": 340, "size": 21, "border_thickness": 3, "shape": "diamond"}]},
+"map_locations": [{"map": "victoryroad4f", "x": 56, "y": 294, "size": 21, "border_thickness": 3, "shape": "diamond"}]},
 {"name": "Victory Road 5F Cave Encounter Sanities",
 "sections": [
     {"name": "Catches left", "chest_unopened_img": "images/locations/pokedex.png", "chest_opened_img": "images/locations/cleared/pokedex_cleared.png", "item_count": 24, "access_rules": ["^$remaining_sanity|dex|Victory Road 5F Cave Encounters"], "visibility_rules": ["show_mons,$sanity_diamond|dex"]},
@@ -477,7 +477,7 @@
     {"name": "Seens left", "chest_unopened_img": "images/locations/pokedex_pi.png", "chest_opened_img": "images/locations/cleared/pokedex_pi_cleared.png", "item_count": 48, "access_rules": ["^$remaining_sanity|seen|Victory Road 4F Right Cave Encounters"], "visibility_rules": ["show_mons,$sanity_diamond|seen"]},
     {"name": "Shinies left", "chest_unopened_img": "images/locations/pokedex_y.png", "chest_opened_img": "images/locations/cleared/pokedex_y_cleared.png", "item_count": 48, "access_rules": ["^$remaining_sanity|shiny|Victory Road 4F Right Cave Encounters"], "visibility_rules": ["show_mons,$sanity_diamond|shiny"]}
 ],
-"map_locations": [{"map": "victoryroad4f", "x": 748, "y": 240, "size": 21, "border_thickness": 3, "shape": "diamond"}]},
+"map_locations": [{"map": "victoryroad4f", "x": 616, "y": 204, "size": 21, "border_thickness": 3, "shape": "diamond"}]},
 {"name": "Victory Road 7F Cave Encounter Sanities",
 "sections": [
     {"name": "Catches left", "chest_unopened_img": "images/locations/pokedex.png", "chest_opened_img": "images/locations/cleared/pokedex_cleared.png", "item_count": 24, "access_rules": ["^$remaining_sanity|dex|Victory Road 7F Cave Encounters"], "visibility_rules": ["show_mons,$sanity_diamond|dex"]},

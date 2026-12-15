@@ -186,12 +186,6 @@
         "img": "images/maps/lacunosatown.png"
     },
     {
-        "name": "undellatown",
-        "location_size": 14,
-        "location_border_thickness": 2,
-        "img": "images/maps/undellatown.png"
-    },
-    {
         "name": "anvilletown",
         "location_size": 14,
         "location_border_thickness": 2,
@@ -336,28 +330,10 @@
         "img": "images/maps/route12.png"
     },
     {
-        "name": "route13_n",
-        "location_size": 14,
-        "location_border_thickness": 2,
-        "img": "images/maps/route13_n.png"
-    },
-    {
         "name": "route13_c",
         "location_size": 14,
         "location_border_thickness": 2,
         "img": "images/maps/route13_c.png"
-    },
-    {
-        "name": "route13_sw",
-        "location_size": 14,
-        "location_border_thickness": 2,
-        "img": "images/maps/route13_sw_wingull.png"
-    },
-    {
-        "name": "route13_se",
-        "location_size": 14,
-        "location_border_thickness": 2,
-        "img": "images/maps/route13_se.png"
     },
     {
         "name": "route14_e",
@@ -384,34 +360,10 @@
         "img": "images/maps/route16.png"
     },
     {
-        "name": "route17_p2lab",
-        "location_size": 14,
-        "location_border_thickness": 2,
-        "img": "images/maps/route17_p2lab.png"
-    },
-    {
         "name": "route18",
         "location_size": 14,
         "location_border_thickness": 2,
         "img": "images/maps/route18.png"
-    },
-    {
-        "name": "dreamyard",
-        "location_size": 14,
-        "location_border_thickness": 2,
-        "img": "images/maps/dreamyard.png"
-    },
-    {
-        "name": "dreamyardbasement",
-        "location_size": 14,
-        "location_border_thickness": 2,
-        "img": "images/maps/dreamyardbasement.png"
-    },
-    {
-        "name": "wellspringcave1f",
-        "location_size": 14,
-        "location_border_thickness": 2,
-        "img": "images/maps/wellspringcave1f.png"
     },
     {
         "name": "wellspringcaveb1f",
@@ -432,12 +384,6 @@
         "img": "images/maps/pinwheelforestentrance_s.png"
     },
     {
-        "name": "pinwheelforest",
-        "location_size": 21,
-        "location_border_thickness": 3,
-        "img": "images/maps/pinwheelforest.png"
-    },
-    {
         "name": "ruminationfield",
         "location_size": 14,
         "location_border_thickness": 2,
@@ -448,12 +394,6 @@
         "location_size": 14,
         "location_border_thickness": 2,
         "img": "images/maps/skyarrowbridge.png"
-    },
-    {
-        "name": "libertygarden",
-        "location_size": 14,
-        "location_border_thickness": 2,
-        "img": "images/maps/libertygarden.png"
     },
     {
         "name": "libertygardenlighthouse",
@@ -726,12 +666,6 @@
         "img": "images/maps/dragonspiraltower1f.png"
     },
     {
-        "name": "dragonspiraltower2f",
-        "location_size": 14,
-        "location_border_thickness": 2,
-        "img": "images/maps/dragonspiraltower2f.png"
-    },
-    {
         "name": "dragonspiraltower3f",
         "location_size": 14,
         "location_border_thickness": 2,
@@ -780,12 +714,6 @@
         "img": "images/maps/challengerscave1f.png"
     },
     {
-        "name": "challengerscaveb1f",
-        "location_size": 14,
-        "location_border_thickness": 2,
-        "img": "images/maps/challengerscaveb1f.png"
-    },
-    {
         "name": "challengerscaveb2f",
         "location_size": 14,
         "location_border_thickness": 2,
@@ -814,12 +742,6 @@
         "location_size": 14,
         "location_border_thickness": 2,
         "img": "images/maps/victoryroad3f.png"
-    },
-    {
-        "name": "victoryroad4f",
-        "location_size": 14,
-        "location_border_thickness": 2,
-        "img": "images/maps/victoryroad4f.png"
     },
     {
         "name": "victoryroad5f",
@@ -886,12 +808,6 @@
         "location_size": 14,
         "location_border_thickness": 2,
         "img": "images/maps/nscastle5f.png"
-    },
-    {
-        "name": "villagebridge",
-        "location_size": 21,
-        "location_border_thickness": 3,
-        "img": "images/maps/villagebridge.png"
     },
     {
         "name": "giantchasmentrance",

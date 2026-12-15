@@ -1296,10 +1296,6 @@
                     {
                         "name": "Rod Phenomena",
                         "ref": "Unova Locations/Route 13/Rod Phenomena"
-                    },
-                    {
-                        "name": "Rock Smash Dwebble",
-                        "ref": "Unova Locations/Route 13/Rock Smash Dwebble"
                     }
                 ],
                 "map_locations": [
@@ -1595,10 +1591,6 @@
                     {
                         "name": "Dark Grass Encounters",
                         "ref": "Unova Locations/Dreamyard/Basement - Dark Grass Encounters"
-                    },
-                    {
-                        "name": "Rock Smash Dwebble",
-                        "ref": "Unova Locations/Dreamyard/Basement - Rock Smash Dwebble"
                     }
                 ],
                 "map_locations": [
@@ -1638,10 +1630,6 @@
                     {
                         "name": "Rod Phenomena",
                         "ref": "Unova Locations/Wellspring Cave/1F - Rod Phenomena"
-                    },
-                    {
-                        "name": "Rock Smash Dwebble",
-                        "ref": "Unova Locations/Wellspring Cave/1F - Rock Smash Dwebble"
                     }
                 ],
                 "map_locations": [
@@ -3177,10 +3165,6 @@
                     {
                         "name": "Land Phenomena",
                         "ref": "Unova Locations/Challenger's Cave/B1F - Land Phenomena"
-                    },
-                    {
-                        "name": "Rock Smash Dwebble",
-                        "ref": "Unova Locations/Challenger's Cave/B1F - Rock Smash Dwebble"
                     }
                 ],
                 "map_locations": [
@@ -3483,8 +3467,8 @@
                 "map_locations": [
                     {
                         "map": "victoryroad4f",
-                        "x": 68,
-                        "y": 312,
+                        "x": 56,
+                        "y": 266,
                         "size": 21,
                         "border_thickness": 3,
                         "shape": "diamond"
@@ -3506,8 +3490,8 @@
                 "map_locations": [
                     {
                         "map": "victoryroad4f",
-                        "x": 458,
-                        "y": 436,
+                        "x": 376,
+                        "y": 368,
                         "size": 21,
                         "border_thickness": 3,
                         "shape": "diamond"
@@ -3529,8 +3513,8 @@
                 "map_locations": [
                     {
                         "map": "victoryroad4f",
-                        "x": 748,
-                        "y": 212,
+                        "x": 616,
+                        "y": 176,
                         "size": 21,
                         "border_thickness": 3,
                         "shape": "diamond"

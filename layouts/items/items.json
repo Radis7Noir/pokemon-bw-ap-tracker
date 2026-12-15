@@ -115,19 +115,20 @@
                             ],
                             [
                                 "parcel",
-                                "lootsack",
-                                "dragonskull",
+                                "lootsackdragonskull",
                                 "machinepart",
                                 "tidalbell",
                                 "lightstone",
                                 "oaksletter",
+                                "gbsounds",
                                 "bluecard"
+
                             ],
                             [
                                 "basementkey",
                                 "lockcapsule",
                                 "libertypass",
-                                "explorerkit",
+                                "explorerkitsilverwing",
                                 "redchain",
                                 "gram",
                                 "dowsingmchn"

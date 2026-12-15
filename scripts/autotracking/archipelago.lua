@@ -43,35 +43,6 @@ HIGHLIGHT_PRIORITY =  {
     [Highlight.None] = 5 -- none
 }
 
-function applyCodes(tbl) -- helper for slot data processing. we can't do a clean mapping like Pt because some slot data are nested and some are not, plus tables everywhere :D
-    for k, v in pairs(tbl) do
-        if SLOT_CODES[k] then
-            local stage = (SLOT_CODES[k].mapping and SLOT_CODES[k].mapping[v] or v)
-            Tracker:FindObjectForCode(SLOT_CODES[k].code).CurrentStage = stage
-        elseif LIST_CODES[k] then
-            local list = type(v) == "table" and v or { v } -- solo goal is string, combined is table ,so we need both
-            local content = {}
-            for _, name in ipairs(list) do
-                content[name] = true
-            end
-            local pokemon_master = LIST_CODES[k].master ~= nil and content[LIST_CODES[k].master] -- master is for all goals in table or pokemon_master string
-            for name, codes in pairs(LIST_CODES[k].values or {}) do -- only two stages
-                local stage = (pokemon_master or content[name]) and 1 or 0
-                for _, code in ipairs(type(codes) == "table" and codes or { codes }) do
-                    Tracker:FindObjectForCode(code).CurrentStage = stage
-                end
-            end
-            local stages = {}
-            for name, entry in pairs(LIST_CODES[k].stages or {}) do -- more than two stages, basically just for adjust levels lol
-                local code, stage = entry[1], entry[2]
-                stages[code] = (stages[code] or 0) + (content[name] and stage or 0)
-            end
-            for code, stage in pairs(stages) do
-                Tracker:FindObjectForCode(code).CurrentStage = stage
-            end
-        end
-    end
-end
 
 function onClear(slot_data)
     print(string.format("called onClear, slot_data:\n%s", dump_table(slot_data)))
@@ -174,11 +145,7 @@ function onClear(slot_data)
         Petilil_Trade = 548,
         Basculin_Trade_B = 550,
         Basculin_Trade_W = 550 + (1 << 11),
-        Emolga_Trade = 587,
-        Dwebble_R13 = 557,
-        Dwebble_WC = 557,
-        Dwebble_CC = 557,
-        Dwebble_DY = 557
+        Emolga_Trade = 587
     }
 
     for name, pokemon_id in pairs(newEncounters) do
@@ -228,7 +195,7 @@ function onClear(slot_data)
         DIAMOND_CHECKS.seen[diamond] = {}
         DIAMOND_CHECKS.shiny[diamond] = {}
         for _, section in ipairs(sections) do
-            for _, pokemon_id in ipairs(REGION_ENCOUNTERS[SECTION_TO_REGION[section]]) do
+            for _, pokemon_id in ipairs(REGION_ENCOUNTERS[SECTION_TO_REGION[section]] or {}) do
                 local dex_number = pokemon_id & 0x7FF
                 local form_flag = FORM_KEY_TO_FLAG[dex_number .. "_" .. (pokemon_id >> 11)] or -1
                 local checks = {
@@ -252,7 +219,7 @@ function onClear(slot_data)
     -- This sets each Encounter location to however many unique encounters there are in it
     for region_key, locations in pairs(ENCOUNTER_MAPPING) do
         for _, location in ipairs(locations) do
-            Tracker:FindObjectForCode(location).AvailableChestCount = #REGION_ENCOUNTERS[region_key]
+            Tracker:FindObjectForCode(location).AvailableChestCount = #(REGION_ENCOUNTERS[region_key] or {})
         end
     end
 
@@ -276,113 +243,12 @@ function onClear(slot_data)
     end
 
     -- Main Slot Data Processing
-    applyCodes(slot_data) -- top level
-    applyCodes(slot_data.options)  -- nested
+    applySlotCodes(PLUGIN_DEFAULT) -- reset plugin options in case not in slot data
+    applySlotCodes(slot_data) -- top level
+    applySlotCodes(slot_data.options)  -- nested
 
-    -- Weird Slot Data Processing
-    local hm_with_badges_found = false
-    local add_rock_smash_found = false
-    local add_ss_ticket_found = false
-    local add_pass_found = false
-    local extra_cut_trees_found = false
-    local move_strength_boulders_found = false
-
-    -- defaults for missing keys (extra logic)
-    if slot_data.starting_town == nil then
-        Tracker:FindObjectForCode("starting_town").CurrentStage = 0
-    end
-    if slot_data.dark_areas == nil then
-        for area, code in pairs(LIST_CODES.dark_areas.values) do
-            Tracker:FindObjectForCode(code).CurrentStage = DEFAULT_DARK_AREAS[area] and 1 or 0
-        end
-    end
-
-    -- I don't know how to map these differently :D
-    for k, v in pairs(slot_data.options) do
-        if k == "plugin_options" then
-            local extra_logic = v.extra_logic or {}
-            if extra_logic.hm_with_badges ~= nil then
-                hm_with_badges_found = true
-                local cut_requirement = Tracker:FindObjectForCode("hm01cut")
-                local surf_requirement = Tracker:FindObjectForCode("hm03surf")
-                local strength_requirement = Tracker:FindObjectForCode("hm04strength")
-                local waterfall_requirement = Tracker:FindObjectForCode("hm05waterfall")
-                local dive_requirement = Tracker:FindObjectForCode("hm06dive")
-                local rock_smash_requirement = Tracker:FindObjectForCode("tm94rocksmash")
-                if extra_logic.hm_with_badges == true then
-                    cut_requirement.CurrentStage = 0
-                    surf_requirement.CurrentStage = 0
-                    strength_requirement.CurrentStage = 0
-                    waterfall_requirement.CurrentStage = 0
-                    dive_requirement.CurrentStage = 0
-                    rock_smash_requirement.CurrentStage = 0
-                else
-                    cut_requirement.CurrentStage = 1
-                    surf_requirement.CurrentStage = 1
-                    strength_requirement.CurrentStage = 1
-                    waterfall_requirement.CurrentStage = 1
-                    dive_requirement.CurrentStage = 1
-                    rock_smash_requirement.CurrentStage = 1
-                end
-            end
-            if extra_logic.add_rock_smash ~= nil or extra_logic.add_rock_smash_musharna ~= nil then
-                add_rock_smash_found = true
-                local item = Tracker:FindObjectForCode("add_rocksmash")
-                if extra_logic.add_rock_smash == true and extra_logic.add_rock_smash_musharna == true then
-                    item.CurrentStage = 2
-                elseif extra_logic.add_rock_smash == true then
-                    item.CurrentStage = 1
-                else
-                    item.CurrentStage = 0
-                end
-            end
-            if extra_logic.add_ss_ticket ~= nil then
-                add_ss_ticket_found = true
-                local item = Tracker:FindObjectForCode("add_ssticket")
-                item.CurrentStage = extra_logic.add_ss_ticket == true and 1 or 0
-            end
-            if extra_logic.add_pass ~= nil then
-                add_pass_found = true
-                local item = Tracker:FindObjectForCode("add_pass")
-                item.CurrentStage = extra_logic.add_pass == true and 1 or 0
-            end
-            if extra_logic.extra_cut_trees ~= nil or extra_logic.extra_cut_trees_kyurem ~= nil then
-                extra_cut_trees_found = true
-                local item = Tracker:FindObjectForCode("ex_cut_trees")
-                if extra_logic.extra_cut_trees == true and extra_logic.extra_cut_trees_kyurem == true then
-                    item.CurrentStage = 2
-                elseif extra_logic.extra_cut_trees == true then
-                    item.CurrentStage = 1
-                else
-                    item.CurrentStage = 0
-                end
-            end
-            if extra_logic.move_strength_boulders ~= nil or extra_logic.move_strength_boulders_vi_road ~= nil then
-                move_strength_boulders_found = true
-                local item = Tracker:FindObjectForCode("mo_strength_boulders")
-                if extra_logic.move_strength_boulders == true and extra_logic.move_strength_boulders_vi_road == true then
-                    item.CurrentStage = 2
-                elseif extra_logic.move_strength_boulders == true then
-                    item.CurrentStage = 1
-                else
-                    item.CurrentStage = 0
-                end
-            end
-        elseif k == "dexsanity" then
-            Tracker:FindObjectForCode("dexsanity").AcquiredCount = v
-        elseif k == "seensanity" then
-            Tracker:FindObjectForCode("seensanity").AcquiredCount = v
-        elseif k == "shinysanity" then
-            if type(v) == "boolean" then
-                Tracker:FindObjectForCode("shinysanity").AcquiredCount = v and 1 or 0
-            else
-                Tracker:FindObjectForCode("shinysanity").AcquiredCount = v
-            end
-        elseif k == "formsanity" then
-            Tracker:FindObjectForCode("formsanity").AcquiredCount = v
-        elseif k == "shinyformsanity" then
-            Tracker:FindObjectForCode("shinyformsanity").AcquiredCount = v
-        end
+    if slot_data.force_dowsing_mchn and has("require_dowsingmchn_true") then
+        Tracker:FindObjectForCode("require_dowsingmchn").CurrentStage = 2
     end
 
     local dexsanity = Tracker:FindObjectForCode("dexsanity").AcquiredCount
@@ -402,29 +268,6 @@ function onClear(slot_data)
         Tracker:FindObjectForCode("trainer_visibility").CurrentStage = 0
     end
 
-    if not hm_with_badges_found then
-        Tracker:FindObjectForCode("hm01cut").CurrentStage = 1
-        Tracker:FindObjectForCode("hm03surf").CurrentStage = 1
-        Tracker:FindObjectForCode("hm04strength").CurrentStage = 1
-        Tracker:FindObjectForCode("hm05waterfall").CurrentStage = 1
-        Tracker:FindObjectForCode("hm06dive").CurrentStage = 1
-        Tracker:FindObjectForCode("tm94rocksmash").CurrentStage = 1
-    end
-    if not add_rock_smash_found then
-        Tracker:FindObjectForCode("add_rocksmash").CurrentStage = 0
-    end
-    if not add_ss_ticket_found then
-        Tracker:FindObjectForCode("add_ssticket").CurrentStage = 0
-    end
-    if not add_pass_found then
-        Tracker:FindObjectForCode("add_pass").CurrentStage = 0
-    end
-    if not extra_cut_trees_found then
-        Tracker:FindObjectForCode("ex_cut_trees").CurrentStage = 0
-    end
-    if not move_strength_boulders_found then
-        Tracker:FindObjectForCode("mo_strength_boulders").CurrentStage = 0
-    end
 
     -- all_pokemon_seen and disallowed_all_seen processing
     AUTO_SEEN = {}
@@ -806,7 +649,7 @@ function updatePokemon()
         for _, location in ipairs(locations) do
             table.insert(regionObjects[region_key], Tracker:FindObjectForCode(location))
         end
-        baseCounts[region_key] = #REGION_ENCOUNTERS[region_key]
+        baseCounts[region_key] = #(REGION_ENCOUNTERS[region_key] or {})
         pendingDecrements[region_key] = 0
     end
 
@@ -1056,25 +899,8 @@ function updateHints()
         end
     end
 
+
     local tracking_plus = has("hint_tracking_on_plus")
-
-    ---- We are leaving this here for now to test this later on: https://discord.com/channels/937157230963339364/1487592945703063562
-    --if has("keyitem_priority_true") then
-    --    for _, location in ipairs(PRIORITY_LOCATIONS) do
-    --        loc = Tracker:FindObjectForCode(location)
-    --        if loc.AvailableChestCount == 0 then
-    --            loc.Highlight = 0
-    --        else
-    --            loc.Highlight = 3
-    --        end
-    --    end
-    --else
-    --
-    --    for _, location in ipairs(PRIORITY_LOCATIONS) do
-    --        Tracker:FindObjectForCode(location).Highlight = 0
-    --    end
-    --end
-
     for _, hint in ipairs(SAVED_HINTS) do
         if hint.finding_player == PLAYER_ID then
             local mapped = LOCATION_MAPPING[hint.location]

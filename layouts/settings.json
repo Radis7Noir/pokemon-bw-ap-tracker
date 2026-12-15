@@ -32,6 +32,22 @@
                 },
 			    {
                     "type": "group",
+                    "header": "Dark Areas",
+                    "content": {
+                        "type": "layout",
+                        "key": "dark_grid"
+                    }
+                },
+			    {
+                    "type": "group",
+                    "header": "Starting Town",
+                    "content": {
+                        "type": "layout",
+                        "key": "start_town_grid"
+                    }
+                },
+			    {
+                    "type": "group",
                     "header": "Dexsanity Logic",
                     "content": {
                         "type": "layout",
@@ -83,9 +99,7 @@
                 "shuffle_tms",
 				"dexsanity",
                 "seensanity",
-                "shinysanity"
-            ],
-            [
+                "shinysanity",
                 "formsanity",
                 "shinyformsanity"
             ]
@@ -103,8 +117,23 @@
 				"require_dowsingmchn",
 				"require_flash",
 				"adjust_wilds",
-				"adjust_trainers"
-            ]
+				"adjust_trainers",
+                "cynthia_badges_count",
+                "cynthia_gyms_count",
+                "cynthia_ghetsis_requirement",
+				"add_ssticket",
+                "add_pass"
+            ],
+            [
+                "dreamyard_boulder",
+                "dragonspiral_tower_extra_boulder",
+                "victory_road_4f_boulder",
+                "pinwheel_forest_access",
+                "add_cave_connection",
+                "dreamyard_basement_rocks",
+                "route_13_roadblocks",
+                "giant_chasm_cut_trees"
+            ],
         ]
     },
     "start_town_grid": {
@@ -134,28 +163,24 @@
 				"dark_areas_wellspring_cave_b1f",
 				"dark_areas_pinwheel_forest",
                 "dark_areas_relic_castle_pre",
- 				"dark_areas_relic_castle_post"
+ 				"dark_areas_relic_castle_post",
+                "dark_areas_cold_storage",
+                "dark_areas_mistralton_cave"
             ],
             [
-
-                "dark_areas_cold_storage",
-                "dark_areas_mistralton_cave",
                 "dark_areas_guidance_chamber",
                 "dark_areas_chargestone_cave",
  				"dark_areas_celestial_tower",
-                "dark_areas_twist_mountain"
-            ],
-            [
-
+                "dark_areas_twist_mountain",
                 "dark_areas_dragonspiral_tower",
                 "dark_areas_challengers",
                 "dark_areas_victory_road",
- 				"dark_areas_giant_chasm",
-                "dark_areas_striaton_gym",
-                "dark_areas_nacrene_gym"
+ 				"dark_areas_giant_chasm"
             ],
             [
 
+                "dark_areas_striaton_gym",
+                "dark_areas_nacrene_gym",
                 "dark_areas_castelia_gym",
  				"dark_areas_nimbasa_gym",
                 "dark_areas_driftveil_gym",

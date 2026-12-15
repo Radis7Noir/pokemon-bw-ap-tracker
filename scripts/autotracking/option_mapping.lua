@@ -57,6 +57,48 @@ SLOT_CODES = {
             ["Undella Town"]    = 11,
         }
     },
+    hm_badge_requirement = { code = { "hm01cut", "hm03surf", "hm04strength", "hm05waterfall", "hm06dive", "tm94rocksmash" } },
+    hm_without_teaching = { code = "hm_no_teaching" },
+    add_cave_connection = { code = "add_cave_connection" },
+    add_pass = { code = "add_pass" },
+    add_ss_ticket = { code = "add_ssticket" },
+    dragonspiral_tower_extra_boulder = { code = "dragonspiral_tower_extra_boulder" },
+    dreamyard_basement_rocks = { code = "dreamyard_basement_rocks" },
+    giant_chasm_cut_trees = { code = "giant_chasm_cut_trees" },
+    dreamyard_boulder = {
+        code = "dreamyard_boulder",
+        mapping = {
+            ["south"] = 0,
+            ["north"] = 1,
+        }
+    },
+    pinwheel_forest_access = {
+        code = "pinwheel_forest_access",
+        mapping = {
+            ["loot_sack_or_lenora"] = 0,
+            ["loot_sack_or_cut"]    = 1,
+            ["loot_sack"]           = 2,
+        }
+    },
+    route_13_roadblocks = {
+        code = "route_13_roadblocks",
+        mapping = {
+            ["vanilla"]                = 0,
+            ["wingulls"]               = 1,
+            ["wingulls_boulder"]       = 2,
+            ["wingulls_boulder_rocks"] = 3,
+            ["boulder_rocks"]          = 4,
+            ["boulder"]                = 5,
+            ["rocks"]                  = 6,
+        }
+    },
+    victory_road_4f_boulder = {
+        code = "victory_road_4f_boulder",
+        mapping = {
+            ["vanilla"]           = 0,
+            ["strength_required"] = 1,
+        }
+    },
 }
 
 LIST_CODES = {
@@ -119,7 +161,7 @@ LIST_CODES = {
             ["Dreamyard Basement"]          = "dark_areas_dreamyard_basement",
             ["Wellspring Cave 1F"]          = "dark_areas_wellspring_cave_1f",
             ["Wellspring Cave B1F"]         = "dark_areas_wellspring_cave_b1f",
-            ["Pinwheel Forest Inside"]      = "dark_areas_pinwheel_forest",
+            ["Pinwheel Forest"]             = "dark_areas_pinwheel_forest",
             ["Relic Castle Pre-Sand Room"]  = "dark_areas_relic_castle_pre",
             ["Relic Castle Post-Sand Room"] = "dark_areas_relic_castle_post",
             ["Cold Storage"]                = "dark_areas_cold_storage",
@@ -134,10 +176,98 @@ LIST_CODES = {
             ["Giant Chasm"]                 = "dark_areas_giant_chasm",
         }
     },
+    cynthia_requirement = {
+        values = {
+            ["Post-Ghetsis"] = "cynthia_ghetsis_requirement",
+        }
+    },
 }
 
-DEFAULT_DARK_AREAS = {
-    ["Wellspring Cave B1F"] = true,
-    ["Mistralton Cave"]     = true,
-    ["Challengers Cave"]    = true,
+DICT_CODES = {
+    requirement_counts = {
+        ["Cynthia Badges"] = { "cynthia_badges_count", "cynthia_requirement", "Badges" },
+        ["Cynthia Gyms"]   = { "cynthia_gyms_count",   "cynthia_requirement", "Gyms" },
+    }
 }
+
+COUNT_CODES = {
+    dexsanity = "dexsanity",
+    seensanity = "seensanity",
+    shinysanity = "shinysanity",
+    formsanity = "formsanity",
+    shinyformsanity = "shinyformsanity",
+}
+
+PLUGIN_DEFAULT = {
+    hm_badge_requirement             = false,
+    hm_without_teaching              = false,
+    add_cave_connection              = false,
+    add_pass                         = false,
+    add_ss_ticket                    = false,
+    dragonspiral_tower_extra_boulder = false,
+    dreamyard_basement_rocks         = false,
+    giant_chasm_cut_trees            = false,
+    dreamyard_boulder                = "south",
+    pinwheel_forest_access           = "loot_sack_or_lenora",
+    route_13_roadblocks              = "vanilla",
+    victory_road_4f_boulder          = "vanilla",
+    starting_town                    = "Nuvema Town",
+    dark_areas                       = { "Wellspring Cave B1F", "Mistralton Cave", "Challengers Cave" },
+    cynthia_requirement              = {},
+    requirement_counts               = { ["Cynthia Badges"] = 0, ["Cynthia Gyms"] = 0 },
+}
+
+function applySlotCodes(slot_table) -- helper for slot data processing
+    for k, v in pairs(slot_table) do
+        if SLOT_CODES[k] then
+            local entry = SLOT_CODES[k]
+            local stage
+            if entry.mapping then
+                stage = entry.mapping[v]
+            elseif type(v) == "boolean" then
+                stage = v and 1 or 0
+            elseif type(v) == "number" then
+                stage = v
+            end
+            if stage ~= nil then
+                for _, code in ipairs(type(entry.code) == "table" and entry.code or { entry.code }) do
+                    Tracker:FindObjectForCode(code).CurrentStage = stage
+                end
+            end
+        elseif LIST_CODES[k] then
+            local list = type(v) == "table" and v or { v } -- solo goal is string, combined is table ,so we need both
+            local content = {}
+            for _, name in ipairs(list) do
+                content[name] = true
+            end
+            local pokemon_master = LIST_CODES[k].master ~= nil and content[LIST_CODES[k].master] -- master is for all goals in table or pokemon_master string
+            for name, codes in pairs(LIST_CODES[k].values or {}) do -- only two stages
+                local stage = (pokemon_master or content[name]) and 1 or 0
+                for _, code in ipairs(type(codes) == "table" and codes or { codes }) do
+                    Tracker:FindObjectForCode(code).CurrentStage = stage
+                end
+            end
+            local stages = {}
+            for name, entry in pairs(LIST_CODES[k].stages or {}) do -- more than two stages, basically just for adjust levels lol
+                local code, stage = entry[1], entry[2]
+                stages[code] = (stages[code] or 0) + (content[name] and stage or 0)
+            end
+            for code, stage in pairs(stages) do
+                Tracker:FindObjectForCode(code).CurrentStage = stage
+            end
+        elseif DICT_CODES[k] and type(v) == "table" then  -- this was a nightmare to make, please don't be more stupid with the ExL plugin
+            for name, field in pairs(DICT_CODES[k]) do
+                field = type(field) == "table" and field or { field }
+                local code, list, requirement = field[1], field[2], field[3]
+                local on = list == nil or table_contains(slot_table[list] or {}, requirement)
+                Tracker:FindObjectForCode(code).CurrentStage = on and (v[name] or 0) or 0
+            end
+        elseif COUNT_CODES[k] then
+            if type(v) == "boolean" then
+                Tracker:FindObjectForCode(COUNT_CODES[k]).AcquiredCount = v and 1 or 0
+            else
+                Tracker:FindObjectForCode(COUNT_CODES[k]).AcquiredCount = v
+            end
+        end
+    end
+end
