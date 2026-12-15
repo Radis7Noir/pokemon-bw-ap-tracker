@@ -4343,16 +4343,11 @@
         "stages": [
             {
                 "name": "Cynthia Gyms Requirement - OFF",
-                "img": "/images/events/goalcynthia.png",
-                "img_mods": "overlay|images/settings/overlays/ghetsis.png",
-                "disabled_img_mods": "@disabled",
                 "codes": "cynthia_gyms_requirement,cynthia_gyms_requirement_false",
                 "inherit_codes": false
             },
             {
                 "name": "Cynthia Gyms Requirement - ON",
-                "img": "/images/events/goalcynthia.png",
-                "img_mods": "overlay|images/settings/overlays/ghetsis.png",
                 "codes": "cynthia_gyms_requirement,cynthia_gyms_requirement_true",
                 "inherit_codes": false
             }
@@ -4396,56 +4391,56 @@
                 "inherit_codes": false
             },
             {
-                "name": "Cynthia Badges Count - 1",
+                "name": "Cynthia Badges Requirement - 1",
                 "img": "/images/events/goalcynthia.png",
                 "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_1.png",
                 "codes": "cynthia_badges_count,cynthia_badges_count_1",
                 "inherit_codes": false
             },
             {
-                "name": "Cynthia Badges Count - 2",
+                "name": "Cynthia Badges Requirement - 2",
                 "img": "/images/events/goalcynthia.png",
                 "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_2.png",
                 "codes": "cynthia_badges_count,cynthia_badges_count_2",
                 "inherit_codes": false
             },
             {
-                "name": "Cynthia Badges Count - 3",
+                "name": "Cynthia Badges Requirement - 3",
                 "img": "/images/events/goalcynthia.png",
                 "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_3.png",
                 "codes": "cynthia_badges_count,cynthia_badges_count_3",
                 "inherit_codes": false
             },
             {
-                "name": "Cynthia Badges Count - 4",
+                "name": "Cynthia Badges Requirement - 4",
                 "img": "/images/events/goalcynthia.png",
                 "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_4.png",
                 "codes": "cynthia_badges_count,cynthia_badges_count_4",
                 "inherit_codes": false
             },
             {
-                "name": "Cynthia Badges Count - 5",
+                "name": "Cynthia Badges Requirement - 5",
                 "img": "/images/events/goalcynthia.png",
                 "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_5.png",
                 "codes": "cynthia_badges_count,cynthia_badges_count_5",
                 "inherit_codes": false
             },
             {
-                "name": "Cynthia Badges Count - 6",
+                "name": "Cynthia Badges Requirement - 6",
                 "img": "/images/events/goalcynthia.png",
                 "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_6.png",
                 "codes": "cynthia_badges_count,cynthia_badges_count_6",
                 "inherit_codes": false
             },
             {
-                "name": "Cynthia Badges Count - 7",
+                "name": "Cynthia Badges Requirement - 7",
                 "img": "/images/events/goalcynthia.png",
                 "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_7.png",
                 "codes": "cynthia_badges_count,cynthia_badges_count_7",
                 "inherit_codes": false
             },
             {
-                "name": "Cynthia Badges Count - 8",
+                "name": "Cynthia Badges Requirement - 8",
                 "img": "/images/events/goalcynthia.png",
                 "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_8.png",
                 "codes": "cynthia_badges_count,cynthia_badges_count_8",
