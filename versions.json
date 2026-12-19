@@ -1,6 +1,14 @@
 {
   "versions": [
     {
+      "package_version": "4.2.1",
+      "download_url": "https://github.com/Radis7Noir/pokemon-bw-ap-tracker/releases/download/4.2.1/pokemon-bw-ap-tracker.zip",
+      "sha256": "3ed3e195f0a7a91f48df906a27da2c47d37b6534af7f6dbf25c7a6f25194d1cc",
+      "changelog": [
+        "Check release notes"
+      ]
+    },
+    {
       "package_version": "4.2.0",
       "download_url": "https://github.com/Radis7Noir/pokemon-bw-ap-tracker/releases/download/4.2.0/pokemon-bw-ap-tracker.zip",
       "sha256": "15e91b4271e55d0deeb7fe79ec79b48aef95f5054913daa5306d8f836184097b",
