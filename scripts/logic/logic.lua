@@ -165,17 +165,83 @@ function gyms()
     Tracker:ProviderCountForCode(opelucidgym)
 end
 
+function hms()
+    return
+    Tracker:ProviderCountForCode("hm01cut") +
+    Tracker:ProviderCountForCode("hm02fly") +
+    Tracker:ProviderCountForCode("hm03surf") +
+    Tracker:ProviderCountForCode("hm04strength") +
+    Tracker:ProviderCountForCode("hm05waterfall") +
+    Tracker:ProviderCountForCode("hm06dive")
+end
+
 function cynthia_requirements()
     local badge_count = Tracker:FindObjectForCode("cynthia_badges_count").CurrentStage
     local gym_count = Tracker:FindObjectForCode("cynthia_gyms_count").CurrentStage
-
+    local hms_count = Tracker:FindObjectForCode("cynthia_hms_count").CurrentStage
+    local tms_count = Tracker:FindObjectForCode("cynthia_tms_count").AcquiredCount
+    local owned_tms = Tracker:FindObjectForCode("ownedtms").AcquiredCount
     if badges() < badge_count then
         return false
     end
     if gyms() < gym_count then
         return false
     end
+    if hms() < hms_count then
+        return false
+    end
+    if owned_tms < tms_count then
+        return false
+    end
     if has("cynthia_ghetsis_requirement_true") and not has("defeatghetsis") then
+        return false
+    end
+    return true
+end
+
+function badge_gates_requirements(badge)
+    local badge_count = Tracker:FindObjectForCode("badge_gates_badges_count").CurrentStage
+    local gym_count = Tracker:FindObjectForCode("badge_gates_gyms_count").CurrentStage
+    local hms_count = Tracker:FindObjectForCode("badge_gates_hms_count").CurrentStage
+    local tms_count = Tracker:FindObjectForCode("badge_gates_tms_count").AcquiredCount
+    local owned_tms = Tracker:FindObjectForCode("ownedtms").AcquiredCount
+    if not (has("badge_gates_badges_requirement_true")
+        or has("badge_gates_gyms_requirement_true")
+        or has("badge_gates_hms_requirement_true")
+        or has("badge_gates_tms_requirement_true")) then
+        return has(badge)
+    end
+    if badges() < badge_count then
+        return false
+    end
+    if gyms() < gym_count then
+        return false
+    end
+    if hms() < hms_count then
+        return false
+    end
+    if owned_tms < tms_count then
+        return false
+    end
+    return true
+end
+
+function pokemon_league_requirements()
+    local badge_count = Tracker:FindObjectForCode("pokemon_league_badges_count").CurrentStage
+    local gym_count = Tracker:FindObjectForCode("pokemon_league_gyms_count").CurrentStage
+    local hms_count = Tracker:FindObjectForCode("pokemon_league_hms_count").CurrentStage
+    local tms_count = Tracker:FindObjectForCode("pokemon_league_tms_count").AcquiredCount
+    local owned_tms = Tracker:FindObjectForCode("ownedtms").AcquiredCount
+    if badges() < badge_count then
+        return false
+    end
+    if gyms() < gym_count then
+        return false
+    end
+    if hms() < hms_count then
+        return false
+    end
+    if owned_tms < tms_count then
         return false
     end
     return true

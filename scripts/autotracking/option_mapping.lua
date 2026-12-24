@@ -178,15 +178,25 @@ LIST_CODES = {
     },
     cynthia_requirement = {
         values = {
-            ["Post-Ghetsis"] = "cynthia_ghetsis_requirement",
+            ["Ghetsis"] = "cynthia_ghetsis_requirement",
         }
     },
 }
 
 DICT_CODES = {
     requirement_counts = {
-        ["Cynthia Badges"] = { "cynthia_badges_count", "cynthia_requirement", "Badges" },
-        ["Cynthia Gyms"]   = { "cynthia_gyms_count",   "cynthia_requirement", "Gyms" },
+        ["Badge Gates Badges"]    = { "badge_gates_badges_count", "badge_gates_requirement", "Badges" },
+        ["Badge Gates Gyms"]      = { "badge_gates_gyms_count",   "badge_gates_requirement", "Gyms" },
+        ["Badge Gates HMs"]       = { "badge_gates_hms_count",   "badge_gates_requirement", "HMs" },
+        ["Badge Gates TMs"]       = { "badge_gates_tms_count",   "badge_gates_requirement", "TMs" },
+        ["Pokemon League Badges"] = { "pokemon_league_badges_count", "pokemon_league_requirement", "Badges" },
+        ["Pokemon League Gyms"]   = { "pokemon_league_gyms_count",   "pokemon_league_requirement", "Gyms" },
+        ["Pokemon League HMs"]    = { "pokemon_league_hms_count",   "pokemon_league_requirement", "HMs" },
+        ["Pokemon League TMs"]    = { "pokemon_league_tms_count",   "pokemon_league_requirement", "TMs" },
+        ["Cynthia Badges"]        = { "cynthia_badges_count", "cynthia_requirement", "Badges" },
+        ["Cynthia Gyms"]          = { "cynthia_gyms_count",   "cynthia_requirement", "Gyms" },
+        ["Cynthia HMs"]           = { "cynthia_hms_count",   "cynthia_requirement", "HMs" },
+        ["Cynthia TMs"]           = { "cynthia_tms_count",   "cynthia_requirement", "TMs" },
     }
 }
 
@@ -213,8 +223,12 @@ PLUGIN_DEFAULT = {
     victory_road_4f_boulder          = "vanilla",
     starting_town                    = "Nuvema Town",
     dark_areas                       = { "Wellspring Cave B1F", "Mistralton Cave", "Challengers Cave" },
+    badge_gates_requirement          = {},
+    pokemon_league_requirement       = {},
     cynthia_requirement              = {},
-    requirement_counts               = { ["Cynthia Badges"] = 0, ["Cynthia Gyms"] = 0 },
+    requirement_counts               = { ["Badge Gates Badges"] = 0, ["Badge Gates Gyms"] = 0, ["Badge Gates HMs"] = 0, ["Badge Gates TMs"] = 0,
+                                            ["Pokemon League Badges"] = 0, ["Pokemon League Gyms"] = 0, ["Pokemon League HMs"] = 0, ["Pokemon League TMs"] = 0,
+                                            ["Cynthia Badges"] = 0, ["Cynthia Gyms"] = 0, ["Cynthia HMs"] = 0, ["Cynthia TMs"] = 0 },
 }
 
 function applySlotCodes(slot_table) -- helper for slot data processing
@@ -258,9 +272,13 @@ function applySlotCodes(slot_table) -- helper for slot data processing
         elseif DICT_CODES[k] and type(v) == "table" then  -- this was a nightmare to make, please don't be more stupid with the ExL plugin
             for name, field in pairs(DICT_CODES[k]) do
                 field = type(field) == "table" and field or { field }
-                local code, list, requirement = field[1], field[2], field[3]
+                local code, list, requirement = field[1], field[2], field[3], field[4]
                 local on = list == nil or table_contains(slot_table[list] or {}, requirement)
-                Tracker:FindObjectForCode(code).CurrentStage = on and (v[name] or 0) or 0
+                if Tracker:FindObjectForCode(code).Type == "consumable" then
+                    Tracker:FindObjectForCode(code).AcquiredCount = on and (v[name] or 0) or 0
+                else
+                    Tracker:FindObjectForCode(code).CurrentStage = on and (v[name] or 0) or 0
+                end
             end
         elseif COUNT_CODES[k] then
             if type(v) == "boolean" then

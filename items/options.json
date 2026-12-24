@@ -4316,6 +4316,609 @@
         ]
     },
     {
+        "name": "Extra Logic - Pokémon League Requirement - BADGES",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Pokémon League Badges Requirement - OFF",
+                "codes": "pokemon_league_badges_requirement,pokemon_league_badges_requirement_false",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League Badges Requirement - ON",
+                "codes": "pokemon_league_badges_requirement,pokemon_league_badges_requirement_true",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Pokémon League Requirement - GYMS",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Pokémon League Gyms Requirement - OFF",
+                "codes": "pokemon_league_gyms_requirement,pokemon_league_gyms_requirement_false",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League Gyms Requirement - ON",
+                "codes": "pokemon_league_gyms_requirement,pokemon_league_gyms_requirement_true",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Pokémon League Requirement - HMS",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Pokémon League HMs Requirement - OFF",
+                "codes": "pokemon_league_hms_requirement,pokemon_league_hms_requirement_false",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League HMs Requirement - ON",
+                "codes": "pokemon_league_hms_requirement,pokemon_league_hms_requirement_true",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Pokémon League Requirement - TMS",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Pokémon League TMs Requirement - OFF",
+                "codes": "pokemon_league_tms_requirement,pokemon_league_tms_requirement_false",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League TMs Requirement - ON",
+                "codes": "pokemon_league_tms_requirement,pokemon_league_tms_requirement_true",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Requirement Counts - POKÉMON LEAGUE BADGES",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 8,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Pokémon League Badges Requirement - 0",
+                "img": "/images/settings/grimsley.png",
+				"img_mods": "@disabled, overlay|images/settings/overlays/badges.png|@disabled",
+                "codes": "pokemon_league_badges_count,pokemon_league_badges_count_0",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League Badges Requirement - 1",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_1.png",
+                "codes": "pokemon_league_badges_count,pokemon_league_badges_count_1",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League Badges Requirement - 2",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_2.png",
+                "codes": "pokemon_league_badges_count,pokemon_league_badges_count_2",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League Badges Requirement - 3",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_3.png",
+                "codes": "pokemon_league_badges_count,pokemon_league_badges_count_3",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League Badges Requirement - 4",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_4.png",
+                "codes": "pokemon_league_badges_count,pokemon_league_badges_count_4",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League Badges Requirement - 5",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_5.png",
+                "codes": "pokemon_league_badges_count,pokemon_league_badges_count_5",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League Badges Requirement - 6",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_6.png",
+                "codes": "pokemon_league_badges_count,pokemon_league_badges_count_6",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League Badges Requirement - 7",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_7.png",
+                "codes": "pokemon_league_badges_count,pokemon_league_badges_count_7",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League Badges Requirement - 8",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_8.png",
+                "codes": "pokemon_league_badges_count,pokemon_league_badges_count_8",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Requirement Counts - POKÉMON LEAGUE GYMS",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Pokémon League Gyms Requirement - 0",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "@disabled, overlay|images/settings/overlays/gyms.png|@disabled",
+                "codes": "pokemon_league_gyms_count,pokemon_league_gyms_count_0",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League Gyms Requirement - 1",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_1.png",
+                "codes": "pokemon_league_gyms_count,pokemon_league_gyms_count_1",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League Gyms Requirement - 2",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_2.png",
+                "codes": "pokemon_league_gyms_count,pokemon_league_gyms_count_2",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League Gyms Requirement - 3",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_3.png",
+                "codes": "pokemon_league_gyms_count,pokemon_league_gyms_count_3",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League Gyms Requirement - 4",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_4.png",
+                "codes": "pokemon_league_gyms_count,pokemon_league_gyms_count_4",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League Gyms Requirement - 5",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_5.png",
+                "codes": "pokemon_league_gyms_count,pokemon_league_gyms_count_5",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League Gyms Requirement - 6",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_6.png",
+                "codes": "pokemon_league_gyms_count,pokemon_league_gyms_count_6",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League Gyms Requirement - 7",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_7.png",
+                "codes": "pokemon_league_gyms_count,pokemon_league_gyms_count_7",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League Gyms Requirement - 8",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_8.png",
+                "codes": "pokemon_league_gyms_count,pokemon_league_gyms_count_8",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Requirement Counts - POKÉMON LEAGUE HMS",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Pokémon League HMs Requirement - 0",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "@disabled, overlay|images/settings/overlays/hms.png|@disabled",
+                "codes": "pokemon_league_hms_count,pokemon_league_hms_count_0",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League HMs Requirement - 1",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/hms.png, overlay|images/settings/overlays/count_1.png",
+                "codes": "pokemon_league_hms_count,pokemon_league_hms_count_1",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League HMs Requirement - 2",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/hms.png, overlay|images/settings/overlays/count_2.png",
+                "codes": "pokemon_league_hms_count,pokemon_league_hms_count_2",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League HMs Requirement - 3",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/hms.png, overlay|images/settings/overlays/count_3.png",
+                "codes": "pokemon_league_hms_count,pokemon_league_hms_count_3",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League HMs Requirement - 4",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/hms.png, overlay|images/settings/overlays/count_4.png",
+                "codes": "pokemon_league_hms_count,pokemon_league_hms_count_4",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League HMs Requirement - 5",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/hms.png, overlay|images/settings/overlays/count_5.png",
+                "codes": "pokemon_league_hms_count,pokemon_league_hms_count_5",
+                "inherit_codes": false
+            },
+            {
+                "name": "Pokémon League HMs Requirement - 6",
+                "img": "/images/settings/grimsley.png",
+                "img_mods": "overlay|images/settings/overlays/hms.png, overlay|images/settings/overlays/count_6.png",
+                "codes": "pokemon_league_hms_count,pokemon_league_hms_count_6",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Pokémon League TMs Requirement",
+        "img": "/images/settings/grimsley.png",
+        "img_mods": "overlay|images/settings/overlays/tm_case.png",
+        "codes": "pokemon_league_tms_count",
+        "type": "consumable",
+        "allow_disabled": true,
+        "min_quantity": 0,
+        "max_quantity": 95,
+        "overlay_background": "000000",
+        "initial_quantity": 0
+    },
+    {
+        "name": "Extra Logic - Badge Gates Requirement - BADGES",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Badge Gates Badges Requirement - OFF",
+                "codes": "badge_gates_badges_requirement,badge_gates_badges_requirement_false",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates Badges Requirement - ON",
+                "codes": "badge_gates_badges_requirement,badge_gates_badges_requirement_true",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Badge Gates Requirement - GYMS",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Badge Gates Gyms Requirement - OFF",
+                "codes": "badge_gates_gyms_requirement,badge_gates_gyms_requirement_false",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates Gyms Requirement - ON",
+                "codes": "badge_gates_gyms_requirement,badge_gates_gyms_requirement_true",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Badge Gates Requirement - HMS",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Badge Gates HMs Requirement - OFF",
+                "codes": "badge_gates_hms_requirement,badge_gates_hms_requirement_false",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates HMs Requirement - ON",
+                "codes": "badge_gates_hms_requirement,badge_gates_hms_requirement_true",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Badge Gates Requirement - TMS",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Badge Gates TMs Requirement - OFF",
+                "codes": "badge_gates_tms_requirement,badge_gates_tms_requirement_false",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates TMs Requirement - ON",
+                "codes": "badge_gates_tms_requirement,badge_gates_tms_requirement_true",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Requirement Counts - BADGE GATES BADGES",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Badge Gates Badges Requirement - 0",
+                "img": "/images/settings/veteranm.png",
+				"img_mods": "@disabled, overlay|images/settings/overlays/badges.png|@disabled",
+                "codes": "badge_gates_badges_count,badge_gates_badges_count_0",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates Badges Requirement - 1",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_1.png",
+                "codes": "badge_gates_badges_count,badge_gates_badges_count_1",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates Badges Requirement - 2",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_2.png",
+                "codes": "badge_gates_badges_count,badge_gates_badges_count_2",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates Badges Requirement - 3",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_3.png",
+                "codes": "badge_gates_badges_count,badge_gates_badges_count_3",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates Badges Requirement - 4",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_4.png",
+                "codes": "badge_gates_badges_count,badge_gates_badges_count_4",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates Badges Requirement - 5",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_5.png",
+                "codes": "badge_gates_badges_count,badge_gates_badges_count_5",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates Badges Requirement - 6",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_6.png",
+                "codes": "badge_gates_badges_count,badge_gates_badges_count_6",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates Badges Requirement - 7",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_7.png",
+                "codes": "badge_gates_badges_count,badge_gates_badges_count_7",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates Badges Requirement - 8",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/badges.png, overlay|images/settings/overlays/count_8.png",
+                "codes": "badge_gates_badges_count,badge_gates_badges_count_8",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Requirement Counts - BADGE GATES GYMS",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Badge Gates Gyms Requirement - 0",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "@disabled, overlay|images/settings/overlays/gyms.png|@disabled",
+                "codes": "badge_gates_gyms_count,badge_gates_gyms_count_0",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates Gyms Requirement - 1",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_1.png",
+                "codes": "badge_gates_gyms_count,badge_gates_gyms_count_1",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates Gyms Requirement - 2",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_2.png",
+                "codes": "badge_gates_gyms_count,badge_gates_gyms_count_2",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates Gyms Requirement - 3",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_3.png",
+                "codes": "badge_gates_gyms_count,badge_gates_gyms_count_3",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates Gyms Requirement - 4",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_4.png",
+                "codes": "badge_gates_gyms_count,badge_gates_gyms_count_4",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates Gyms Requirement - 5",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_5.png",
+                "codes": "badge_gates_gyms_count,badge_gates_gyms_count_5",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates Gyms Requirement - 6",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_6.png",
+                "codes": "badge_gates_gyms_count,badge_gates_gyms_count_6",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates Gyms Requirement - 7",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_7.png",
+                "codes": "badge_gates_gyms_count,badge_gates_gyms_count_7",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates Gyms Requirement - 8",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/gyms.png, overlay|images/settings/overlays/count_8.png",
+                "codes": "badge_gates_gyms_count,badge_gates_gyms_count_8",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Requirement Counts - BADGE GATES HMS",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Badge Gates HMs Requirement - 0",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "@disabled, overlay|images/settings/overlays/hms.png|@disabled",
+                "codes": "badge_gates_hms_count,badge_gates_hms_count_0",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates HMs Requirement - 1",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/hms.png, overlay|images/settings/overlays/count_1.png",
+                "codes": "badge_gates_hms_count,badge_gates_hms_count_1",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates HMs Requirement - 2",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/hms.png, overlay|images/settings/overlays/count_2.png",
+                "codes": "badge_gates_hms_count,badge_gates_hms_count_2",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates HMs Requirement - 3",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/hms.png, overlay|images/settings/overlays/count_3.png",
+                "codes": "badge_gates_hms_count,badge_gates_hms_count_3",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates HMs Requirement - 4",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/hms.png, overlay|images/settings/overlays/count_4.png",
+                "codes": "badge_gates_hms_count,badge_gates_hms_count_4",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates HMs Requirement - 5",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/hms.png, overlay|images/settings/overlays/count_5.png",
+                "codes": "badge_gates_hms_count,badge_gates_hms_count_5",
+                "inherit_codes": false
+            },
+            {
+                "name": "Badge Gates HMs Requirement - 6",
+                "img": "/images/settings/veteranm.png",
+                "img_mods": "overlay|images/settings/overlays/hms.png, overlay|images/settings/overlays/count_6.png",
+                "codes": "badge_gates_hms_count,badge_gates_hms_count_6",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Badge Gates TMs Requirement",
+        "img": "/images/settings/veteranm.png",
+        "img_mods": "overlay|images/settings/overlays/tm_case.png",
+        "codes": "badge_gates_tms_count",
+        "type": "consumable",
+        "allow_disabled": true,
+        "min_quantity": 0,
+        "max_quantity": 95,
+        "overlay_background": "000000",
+        "initial_quantity": 0
+    },
+    {
+        "name": "Extra Logic - Cynthia Requirement - GHETSIS",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Cynthia Ghetsis Requirement - OFF",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "@disabled, overlay|images/settings/overlays/ghetsis.png|@disabled",
+                "codes": "cynthia_ghetsis_requirement,cynthia_ghetsis_requirement_false",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia Ghetsis Requirement - ON",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/ghetsis.png",
+                "codes": "cynthia_ghetsis_requirement,cynthia_ghetsis_requirement_true",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
         "name": "Extra Logic - Cynthia Requirement - BADGES",
         "type": "progressive",
         "loop": true,
@@ -4354,24 +4957,39 @@
         ]
     },
     {
-        "name": "Extra Logic - Cynthia Requirement - GHETSIS",
+        "name": "Extra Logic - Cynthia Requirement - HMS",
         "type": "progressive",
         "loop": true,
         "initial_stage_idx": 0,
         "allow_disabled": false,
         "stages": [
             {
-                "name": "Cynthia Ghetsis Requirement - OFF",
-                "img": "/images/events/goalcynthia.png",
-                "img_mods": "@disabled, overlay|images/settings/overlays/ghetsis.png|@disabled",
-                "codes": "cynthia_ghetsis_requirement,cynthia_ghetsis_requirement_false",
+                "name": "Cynthia HMs Requirement - OFF",
+                "codes": "cynthia_hms_requirement,cynthia_hms_requirement_false",
                 "inherit_codes": false
             },
             {
-                "name": "Cynthia Ghetsis Requirement - ON",
-                "img": "/images/events/goalcynthia.png",
-                "img_mods": "overlay|images/settings/overlays/ghetsis.png",
-                "codes": "cynthia_ghetsis_requirement,cynthia_ghetsis_requirement_true",
+                "name": "Cynthia HMs Requirement - ON",
+                "codes": "cynthia_hms_requirement,cynthia_hms_requirement_true",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Extra Logic - Cynthia Requirement - TMS",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Cynthia TMs Requirement - OFF",
+                "codes": "cynthia_tms_requirement,cynthia_tms_requirement_false",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia TMs Requirement - ON",
+                "codes": "cynthia_tms_requirement,cynthia_tms_requirement_true",
                 "inherit_codes": false
             }
         ]
@@ -4519,6 +5137,76 @@
                 "inherit_codes": false
             }
         ]
+    },
+    {
+        "name": "Extra Logic - Requirement Counts - CYNTHIA HMS",
+        "type": "progressive",
+        "loop": true,
+        "initial_stage_idx": 0,
+        "allow_disabled": false,
+        "stages": [
+            {
+                "name": "Cynthia HMs Requirement - 0",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "@disabled, overlay|images/settings/overlays/hms.png|@disabled",
+                "codes": "cynthia_hms_count,cynthia_hms_count_0",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia HMs Requirement - 1",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/hms.png, overlay|images/settings/overlays/count_1.png",
+                "codes": "cynthia_hms_count,cynthia_hms_count_1",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia HMs Requirement - 2",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/hms.png, overlay|images/settings/overlays/count_2.png",
+                "codes": "cynthia_hms_count,cynthia_hms_count_2",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia HMs Requirement - 3",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/hms.png, overlay|images/settings/overlays/count_3.png",
+                "codes": "cynthia_hms_count,cynthia_hms_count_3",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia HMs Requirement - 4",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/hms.png, overlay|images/settings/overlays/count_4.png",
+                "codes": "cynthia_hms_count,cynthia_hms_count_4",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia HMs Requirement - 5",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/hms.png, overlay|images/settings/overlays/count_5.png",
+                "codes": "cynthia_hms_count,cynthia_hms_count_5",
+                "inherit_codes": false
+            },
+            {
+                "name": "Cynthia HMs Requirement - 6",
+                "img": "/images/events/goalcynthia.png",
+                "img_mods": "overlay|images/settings/overlays/hms.png, overlay|images/settings/overlays/count_6.png",
+                "codes": "cynthia_hms_count,cynthia_hms_count_6",
+                "inherit_codes": false
+            }
+        ]
+    },
+    {
+        "name": "Cynthia TMs Requirement",
+        "img": "/images/events/goalcynthia.png",
+        "img_mods": "overlay|images/settings/overlays/tm_case.png",
+        "codes": "cynthia_tms_count",
+        "type": "consumable",
+        "allow_disabled": true,
+        "min_quantity": 0,
+        "max_quantity": 95,
+        "overlay_background": "000000",
+        "initial_quantity": 0
     },
     {
         "name": "Extra Logic - Add Cave Connection",

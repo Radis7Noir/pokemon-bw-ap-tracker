@@ -118,22 +118,34 @@
 				"require_flash",
 				"adjust_wilds",
 				"adjust_trainers",
-                "cynthia_badges_count",
-                "cynthia_gyms_count",
-                "cynthia_ghetsis_requirement",
-				"add_ssticket",
-                "add_pass"
+                "badge_gates_badges_count",
+                "badge_gates_gyms_count",
+                "badge_gates_hms_count",
+                "badge_gates_tms_count",
+                "pokemon_league_badges_count",
+                "pokemon_league_gyms_count",
+                "pokemon_league_hms_count",
+                "pokemon_league_tms_count"
             ],
             [
+                "cynthia_ghetsis_requirement",
+                "cynthia_badges_count",
+                "cynthia_gyms_count",
+                "cynthia_hms_count",
+                "cynthia_tms_count",
+				"add_ssticket",
+                "add_pass",
                 "dreamyard_boulder",
                 "dragonspiral_tower_extra_boulder",
-                "victory_road_4f_boulder",
+                "victory_road_4f_boulder"
+            ],
+            [
                 "pinwheel_forest_access",
                 "add_cave_connection",
                 "dreamyard_basement_rocks",
                 "route_13_roadblocks",
                 "giant_chasm_cut_trees"
-            ],
+            ]
         ]
     },
     "start_town_grid": {
@@ -165,20 +177,18 @@
                 "dark_areas_relic_castle_pre",
  				"dark_areas_relic_castle_post",
                 "dark_areas_cold_storage",
-                "dark_areas_mistralton_cave"
-            ],
-            [
+                "dark_areas_mistralton_cave",
                 "dark_areas_guidance_chamber",
                 "dark_areas_chargestone_cave",
  				"dark_areas_celestial_tower",
-                "dark_areas_twist_mountain",
-                "dark_areas_dragonspiral_tower",
-                "dark_areas_challengers",
-                "dark_areas_victory_road",
- 				"dark_areas_giant_chasm"
+                "dark_areas_twist_mountain"
             ],
             [
 
+                "dark_areas_dragonspiral_tower",
+                "dark_areas_challengers",
+                "dark_areas_victory_road",
+ 				"dark_areas_giant_chasm",
                 "dark_areas_striaton_gym",
                 "dark_areas_nacrene_gym",
                 "dark_areas_castelia_gym",

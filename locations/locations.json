@@ -17965,7 +17965,7 @@
                         "chest_opened_img": "images/locations/cleared/rod_cleared.png",
                         "clear_as_group": false,
                         "access_rules": [
-                            "@Undella Bay Access,superrod,^$season|spring"
+                            "@Undella Bay Shore Access,superrod,^$season|spring"
                         ],
                         "visibility_rules": [
                             "show_mons"
@@ -17978,7 +17978,7 @@
                         "chest_opened_img": "images/locations/cleared/rod_ripple_cleared.png",
                         "clear_as_group": false,
                         "access_rules": [
-                            "@Undella Bay Access,triobadge,superrod,^$season|spring"
+                            "@Undella Bay Shore Access,triobadge,superrod,^$season|spring"
                         ],
                         "visibility_rules": [
                             "show_mons"
@@ -18017,7 +18017,7 @@
                         "chest_opened_img": "images/locations/cleared/rod_cleared.png",
                         "clear_as_group": false,
                         "access_rules": [
-                            "@Undella Bay Access,superrod,^$season|summer"
+                            "@Undella Bay Shore Access,superrod,^$season|summer"
                         ],
                         "visibility_rules": [
                             "show_mons"
@@ -18030,7 +18030,7 @@
                         "chest_opened_img": "images/locations/cleared/rod_ripple_cleared.png",
                         "clear_as_group": false,
                         "access_rules": [
-                            "@Undella Bay Access,triobadge,superrod,^$season|summer"
+                            "@Undella Bay Shore Access,triobadge,superrod,^$season|summer"
                         ],
                         "visibility_rules": [
                             "show_mons"
@@ -18069,7 +18069,7 @@
                         "chest_opened_img": "images/locations/cleared/rod_cleared.png",
                         "clear_as_group": false,
                         "access_rules": [
-                            "@Undella Bay Access,superrod,^$season|autumn"
+                            "@Undella Bay Shore Access,superrod,^$season|autumn"
                         ],
                         "visibility_rules": [
                             "show_mons"
@@ -18082,7 +18082,7 @@
                         "chest_opened_img": "images/locations/cleared/rod_ripple_cleared.png",
                         "clear_as_group": false,
                         "access_rules": [
-                            "@Undella Bay Access,triobadge,superrod,^$season|autumn"
+                            "@Undella Bay Shore Access,triobadge,superrod,^$season|autumn"
                         ],
                         "visibility_rules": [
                             "show_mons"
@@ -18121,7 +18121,7 @@
                         "chest_opened_img": "images/locations/cleared/rod_cleared.png",
                         "clear_as_group": false,
                         "access_rules": [
-                            "@Undella Bay Access,superrod,^$season|winter"
+                            "@Undella Bay Shore Access,superrod,^$season|winter"
                         ],
                         "visibility_rules": [
                             "show_mons"
@@ -18134,7 +18134,7 @@
                         "chest_opened_img": "images/locations/cleared/rod_ripple_cleared.png",
                         "clear_as_group": false,
                         "access_rules": [
-                            "@Undella Bay Access,triobadge,superrod,^$season|winter"
+                            "@Undella Bay Shore Access,triobadge,superrod,^$season|winter"
                         ],
                         "visibility_rules": [
                             "show_mons"

@@ -3027,118 +3027,118 @@
     "name": "Badge Gate 1 Access",
     "access_rules": [
       "@Route 10 Access",
-      "@Behind Badge Gate 1 Access"
+      "@Behind Badge Gate 1 Access,$badge_gates_requirements|triobadge"
     ]
   },
   {
     "name": "Behind Badge Gate 1 Access",
     "access_rules": [
-      "@Badge Gate 1 Access,triobadge",
-      "@Badge Gate 2 Access"
+      "@Badge Gate 1 Access,$badge_gates_requirements|triobadge",
+      "@Badge Gate 2 Access,$badge_gates_requirements|triobadge"
     ]
   },
   {
     "name": "Badge Gate 2 Access",
     "access_rules": [
-      "@Behind Badge Gate 1 Access",
-      "@Behind Badge Gate 2 Access"
+      "@Behind Badge Gate 1 Access,$badge_gates_requirements|triobadge",
+      "@Behind Badge Gate 2 Access,$badge_gates_requirements|basicbadge"
     ]
   },
   {
     "name": "Behind Badge Gate 2 Access",
     "access_rules": [
-      "@Badge Gate 2 Access,basicbadge",
-      "@Badge Gate 3 Access"
+      "@Badge Gate 2 Access,$badge_gates_requirements|basicbadge",
+      "@Badge Gate 3 Access,$badge_gates_requirements|basicbadge"
     ]
   },
   {
     "name": "Badge Gate 3 Access",
     "access_rules": [
-      "@Behind Badge Gate 2 Access",
-      "@Behind Badge Gate 3 Access"
+      "@Behind Badge Gate 2 Access,$badge_gates_requirements|basicbadge",
+      "@Behind Badge Gate 3 Access,$badge_gates_requirements|insectbadge"
     ]
   },
   {
     "name": "Behind Badge Gate 3 Access",
     "access_rules": [
-      "@Badge Gate 3 Access,insectbadge",
-      "@Badge Gate 4 Access"
+      "@Badge Gate 3 Access,$badge_gates_requirements|insectbadge",
+      "@Badge Gate 4 Access,$badge_gates_requirements|insectbadge"
     ]
   },
   {
     "name": "Badge Gate 4 Access",
     "access_rules": [
-      "@Behind Badge Gate 3 Access",
-      "@Behind Badge Gate 4 Access"
+      "@Behind Badge Gate 3 Access,$badge_gates_requirements|insectbadge",
+      "@Behind Badge Gate 4 Access,$badge_gates_requirements|boltbadge"
     ]
   },
   {
     "name": "Behind Badge Gate 4 Access",
     "access_rules": [
-      "@Badge Gate 4 Access,boltbadge",
-      "@Badge Gate 5 Access"
+      "@Badge Gate 4 Access,$badge_gates_requirements|boltbadge",
+      "@Badge Gate 5 Access,$badge_gates_requirements|boltbadge"
     ]
   },
   {
     "name": "Badge Gate 5 Access",
     "access_rules": [
-      "@Behind Badge Gate 4 Access",
-      "@Behind Badge Gate 5 Access"
+      "@Behind Badge Gate 4 Access,$badge_gates_requirements|boltbadge",
+      "@Behind Badge Gate 5 Access,$badge_gates_requirements|quakebadge"
     ]
   },
   {
     "name": "Behind Badge Gate 5 Access",
     "access_rules": [
-      "@Badge Gate 5 Access,quakebadge",
-      "@Badge Gate 6 Access"
+      "@Badge Gate 5 Access,$badge_gates_requirements|quakebadge",
+      "@Badge Gate 6 Access,$badge_gates_requirements|quakebadge"
     ]
   },
   {
     "name": "Badge Gate 6 Access",
     "access_rules": [
-      "@Behind Badge Gate 5 Access",
-      "@Behind Badge Gate 6 Access"
+      "@Behind Badge Gate 5 Access,$badge_gates_requirements|quakebadge",
+      "@Behind Badge Gate 6 Access,$badge_gates_requirements|jetbadge"
     ]
   },
   {
     "name": "Behind Badge Gate 6 Access",
     "access_rules": [
-      "@Badge Gate 6 Access,jetbadge",
-      "@Badge Gate 7 Access"
+      "@Badge Gate 6 Access,$badge_gates_requirements|jetbadge",
+      "@Badge Gate 7 Access,$badge_gates_requirements|jetbadge"
     ]
   },
   {
     "name": "Badge Gate 7 Access",
     "access_rules": [
-      "@Behind Badge Gate 6 Access",
-      "@Behind Badge Gate 7 Access"
+      "@Behind Badge Gate 6 Access,$badge_gates_requirements|jetbadge",
+      "@Behind Badge Gate 7 Access,$badge_gates_requirements|freezebadge"
     ]
   },
   {
     "name": "Behind Badge Gate 7 Access",
     "access_rules": [
-      "@Badge Gate 7 Access,freezebadge",
-      "@Badge Gate 8 Access"
+      "@Badge Gate 7 Access,$badge_gates_requirements|freezebadge",
+      "@Badge Gate 8 Access,$badge_gates_requirements|freezebadge"
     ]
   },
   {
     "name": "Badge Gate 8 Access",
     "access_rules": [
-      "@Behind Badge Gate 7 Access",
-      "@Behind Badge Gate 8 Access"
+      "@Behind Badge Gate 7 Access,$badge_gates_requirements|freezebadge",
+      "@Behind Badge Gate 8 Access,$badge_gates_requirements|legendbadge"
     ]
   },
   {
     "name": "Behind Badge Gate 8 Access",
     "access_rules": [
-      "@Badge Gate 8 Access,legendbadge",
-      "@Victory Road Entrance Access"
+      "@Badge Gate 8 Access,$badge_gates_requirements|legendbadge",
+      "@Victory Road Entrance Access,$badge_gates_requirements|legendbadge"
     ]
   },
   {
     "name": "Victory Road Entrance Access",
     "access_rules": [
-      "@Behind Badge Gate 8 Access,^$dark_area|victory_road",
+      "@Behind Badge Gate 8 Access,^$dark_area|victory_road,$badge_gates_requirements|legendbadge",
       "@Victory Road Outside 1F Center Access"
     ]
   },
@@ -3431,7 +3431,7 @@
   {
     "name": "Pokémon League Main Hall Access",
     "access_rules": [
-      "@Pokémon League Outside Access",
+      "@Pokémon League Outside Access,$pokemon_league_requirements",
       "@Pokémon League Shauntal's Room Access",
       "@Pokémon League Marshal's Room Access",
       "@Pokémon League Grimsley's Room Access",
