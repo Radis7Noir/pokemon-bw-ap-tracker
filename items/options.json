@@ -5404,35 +5404,35 @@
             {
                 "name": "Route 13 Roadblocks - VANILLA",
                 "img": "/images/settings/r13.png",
-				"img_mods": "@disabled,overlay|images/settings/overlays/route_13.png|@disabled",
+				"img_mods": "@disabled",
                 "codes": "route_13_roadblocks,route_13_roadblocks_vanilla,route_13_vanilla_boulder,route_13_no_wingulls",
                 "inherit_codes": false
             },
             {
                 "name": "Route 13 Roadblocks - WINGULLS",
                 "img": "/images/settings/r13.png",
-				"img_mods": "overlay|images/settings/overlays/wingull.png,overlay|images/settings/overlays/route_13.png",
+				"img_mods": "overlay|images/settings/overlays/wingull.png",
                 "codes": "route_13_roadblocks,route_13_roadblocks_wingulls,route_13_wingulls,route_13_vanilla_boulder",
                 "inherit_codes": false
             },
             {
                 "name": "Route 13 Roadblocks - WINGULLS & BOULDER",
                 "img": "/images/settings/r13.png",
-				"img_mods": "overlay|images/settings/overlays/wingull.png,overlay|images/settings/overlays/b.png,overlay|images/settings/overlays/route_13.png",
+				"img_mods": "overlay|images/settings/overlays/wingull.png,overlay|images/settings/overlays/b.png",
                 "codes": "route_13_roadblocks,route_13_roadblocks_wingulls_boulder,route_13_wingulls,route_13_boulder",
                 "inherit_codes": false
             },
             {
                 "name": "Route 13 Roadblocks - WINGULLS & BOULDER & ROCKS",
                 "img": "/images/settings/r13.png",
-				"img_mods": "overlay|images/settings/overlays/rock.png,overlay|images/settings/overlays/wingull.png,overlay|images/settings/overlays/b.png,overlay|images/settings/overlays/route_13.png",
+				"img_mods": "overlay|images/settings/overlays/rock.png,overlay|images/settings/overlays/wingull.png,overlay|images/settings/overlays/b.png",
                 "codes": "route_13_roadblocks,route_13_roadblocks_wingulls_boulder_rocks,route_13_wingulls,route_13_boulder,route_13_rocks",
                 "inherit_codes": false
             },
             {
                 "name": "Route 13 Roadblocks - BOULDER & ROCKS",
                 "img": "/images/settings/r13.png",
-				"img_mods": "overlay|images/settings/overlays/rock.png,overlay|images/settings/overlays/b.png,overlay|images/settings/overlays/route_13.png",
+				"img_mods": "overlay|images/settings/overlays/rock.png,overlay|images/settings/overlays/b.png",
                 "codes": "route_13_roadblocks,route_13_roadblocks_boulder_rocks,route_13_boulder,route_13_rocks,route_13_no_wingulls",
                 "inherit_codes": false
             },

@@ -205,10 +205,7 @@ function badge_gates_requirements(badge)
     local hms_count = Tracker:FindObjectForCode("badge_gates_hms_count").CurrentStage
     local tms_count = Tracker:FindObjectForCode("badge_gates_tms_count").AcquiredCount
     local owned_tms = Tracker:FindObjectForCode("ownedtms").AcquiredCount
-    if not (has("badge_gates_badges_requirement_true")
-        or has("badge_gates_gyms_requirement_true")
-        or has("badge_gates_hms_requirement_true")
-        or has("badge_gates_tms_requirement_true")) then
+    if badge_count == 0 and gym_count == 0 and hms_count == 0 and tms_count == 0 then
         return has(badge)
     end
     if badges() < badge_count then
