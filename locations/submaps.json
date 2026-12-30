@@ -20151,6 +20151,30 @@
                 ]
             },
             {
+                "name": "\u200b\u200bLiberty Garden Black Ferry",
+                "access_rules": [
+                    "c"
+                ],
+                "sections": [
+                    {
+                        "name": "Catch Victini and arrest Team Plasma to unlock the black ferry",
+                        "hosted_item": "catchdefeatvictini",
+                        "visibility_rules": [
+                            "show_items"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "libertygarden",
+                        "x": 648,
+                        "y": 432,
+                        "restrict_visibility_rules": ["add_ssticket_true"],
+                        "force_invisibility_rules": ["catchdefeatvictini"]
+                    }
+                ]
+            },
+            {
                 "name": "\u200bMistralton Cargo Service Plane",
                 "access_rules": [
                     "pass"
