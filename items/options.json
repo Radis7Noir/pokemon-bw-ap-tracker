@@ -1083,12 +1083,12 @@
         "stages": [
             {
                 "name": "Click here to search",
-                "img": "/images/settings/go2.png",
+                "img": "/images/settings/GO2.png",
                 "codes": "go"
             },
             {
                 "name": "Click here to search",
-                "img": "/images/settings/go2.png",
+                "img": "/images/settings/GO2.png",
                 "codes": "search_active",
                 "inherit_codes": "false",
                 "img_mods": "@disabled"
